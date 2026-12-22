@@ -6,7 +6,7 @@ test("R400 R401 home shows the soccer name, footer and data date", async ({ page
   await expect(page.locator("footer")).toContainText("Not affiliated with FIFA, UEFA");
   await expect(page.locator("footer")).toContainText("Data updated");
   await expect(page.locator("body")).not.toContainText(/NFL/i);
-  await expect(page.locator("main").getByRole("link")).toHaveCount(4);
+  await expect(page.locator("main").getByRole("link")).toHaveCount(8);
 });
 
 test("R402 no accessibility violations, no sideways scroll", async ({ page }) => {

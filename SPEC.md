@@ -27,10 +27,10 @@ Every ticked requirement has a test that names its ID.
 - [x] R425 No answer, answer id or answer photo URL is sent before it is earned; give-up pays no streak and no cards.
 
 ## S4 Draft and solo modes
-- [ ] R430 The server picks the wheel result and never one that is impossible (500 spins per pack).
-- [ ] R431 Dream Team: 8 slots GK, DEF, DEF, MID, MID, FWD, FWD, FLEX.
-- [ ] R432 Wheel: SVG, keyboard, reduced motion, readable at 360 px, at most 2.5 s.
-- [ ] R433 Endless with three lives. R434 Daily Challenge. R435 Milestones (season goal thresholds).
+- [x] R430 The server picks the wheel result and never one that is impossible (500 spins per pack).
+- [x] R431 Dream Team: 8 slots GK, DEF, DEF, MID, MID, FWD, FWD, FLEX.
+- [x] R432 Wheel: SVG, keyboard, reduced motion, readable at 360 px, at most 2.5 s.
+- [x] R433 Endless with three lives. R434 Daily Challenge. R435 Milestones (season goal thresholds).
 
 ## S5 Progression
 - [ ] R440 XP, levels, streaks, quests, achievements are computed on the server.

@@ -1,0 +1,25 @@
+/* The prize wheel: original art, one colour per kind, white labels on every colour. */
+.prize { display: flex; flex-direction: column; align-items: center; gap: var(--s-3); min-width: 0; }
+.prize svg { width: min(100%, 420px); height: auto; margin-top: var(--s-2); overflow: visible; }
+.prize .turn { transform-origin: 50% 50%; }
+.prize .wedge path { fill: var(--wedge); stroke: #fff; stroke-width: 2; }
+.prize .wedge.alt path { filter: brightness(1.2); }
+.prize .wedge.dim path { filter: brightness(.55); }
+.prize .wedge.lit path { stroke: #FFD02E; stroke-width: 7; filter: none; }
+.prize text { fill: #fff; font-family: var(--font-display); }
+.prize .lbl { font-size: 19px; font-weight: 800; }
+.prize .tag { font-size: 13px; font-weight: 600; }
+.prize .peg { fill: #FFD02E; stroke: #0C2B1D; stroke-width: 2; }
+.prize .rim { fill: none; stroke: #0C2B1D; stroke-width: 11; }
+.prize .hub { fill: #11402A; stroke: #fff; stroke-width: 3; }
+.prize .halfway { stroke: #fff; stroke-width: 3; }
+.prize .spot { fill: #fff; }
+.prize .pointer { fill: #FFD02E; stroke: #0C2B1D; stroke-width: 4; stroke-linejoin: round; }
+.prize .winner { text-align: center; font: 800 var(--t-h2)/1.2 var(--font-display); }
+.prize .winner:empty { position: absolute; }
+.prize .chip { font: 600 var(--t-small) var(--font-text); background: var(--wedge); color: #fff; padding: 2px 8px; border-radius: 4px; vertical-align: middle; }
+.prize .legend { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s-1) var(--s-3); font-size: var(--t-small); }
+.prize .legend li { display: flex; align-items: center; gap: var(--s-1); }
+.prize .swatch { width: 14px; height: 14px; border-radius: 3px; background: var(--wedge); }
+.g-club { --wedge: #14603A; } .g-country { --wedge: #1D4E89; } .g-league { --wedge: #5B2A86; } .g-letter { --wedge: #94400A; }
+.g-era { --wedge: #0C5259; } .g-position { --wedge: #8A1C1C; } .g-name { --wedge: #5C4D08; } .g-jersey { --wedge: #7A1F5C; }

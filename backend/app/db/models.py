@@ -133,3 +133,11 @@ class UserStats(Base):
     best_streak: Mapped[int]
     correct: Mapped[int]
     attempts: Mapped[int]
+
+
+class DailyPuzzle(Base):
+    """One New York date's rounds, the same for every player. Holds answers."""
+
+    __tablename__ = "daily_puzzles"
+    day: Mapped[date] = mapped_column(Date, primary_key=True)
+    payload: Mapped[dict[str, Any]] = mapped_column(JSONB)

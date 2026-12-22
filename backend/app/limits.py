@@ -18,6 +18,10 @@ NEW_ROUND_PATHS = {
     "/detective/start",
     "/grid/start",
     "/connections/start",
+    "/dreamteam/spin/start",
+    "/endless/next",
+    "/daily/start",
+    "/milestones/start",
 }
 # password hashing: slow to guess and costly to serve
 AUTH_PATHS = {"/account/signup", "/account/login", "/account/password", "/account/delete"}

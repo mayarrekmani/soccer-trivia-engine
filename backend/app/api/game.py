@@ -10,8 +10,8 @@ from app.api.deps import Db
 from app.db.models import GameSession, Player, Question
 from app.engine import clock, rounds
 from app.engine import tuning as t
-from app.engine.scoring import MULTIPLIER
-from app.soccer import detective, identify, names, players
+from app.engine.scoring import BASE, MULTIPLIER, endless_multiplier
+from app.soccer import detective, grid, identify, milestones, names, players
 
 router = APIRouter(prefix="/game")
 
@@ -22,6 +22,9 @@ MESSAGES = {
     "expired": "Time is up.",
 }
 NO_PHOTOS = "No licensed player photos are loaded yet."
+ANSWERABLE = {
+    "player_identification", "career_detective", "connections", "grid_cell", "milestone",
+}  # fmt: skip
 
 
 def _resolve(base: dict[str, Any], over: s.SettingsIn) -> dict[str, Any]:
@@ -49,6 +52,7 @@ def _challenge(db: Session, q: Question) -> s.Challenge:
             "ends_at": q.ends_at,
             "server_now": clock.now(),
             "attempts_left": rounds.attempts_left(db, q),
+            "clue_total": len(q.payload["clues"]) if "clues" in q.payload else None,
         }
     )
 
@@ -77,8 +81,13 @@ def _generate(db: Session, sess: GameSession, over: s.SettingsIn) -> s.Challenge
     want = st["difficulty"]
     levels = random.sample(list(MULTIPLIER), 3) if want == "random" else [want]
     for level in levels:  # random settles on the first level that works
+        seconds = None
+        if st["round_type"] == "timed":
+            seconds = st["time_limit_seconds"]
+            if level == "easy":
+                seconds = max(seconds, t.EASY_MIN_SECONDS)
         try:
-            pub, pid = identify.pick(db, sess, level)
+            q = identify.start(db, sess, level, seconds)
             break
         except players.NoValidCombination as e:
             if level == levels[-1]:
@@ -86,24 +95,8 @@ def _generate(db: Session, sess: GameSession, over: s.SettingsIn) -> s.Challenge
                 if str(e) == "photo":
                     raise HTTPException(503, NO_PHOTOS) from None
                 raise HTTPException(409, "no_valid_combination") from None
-    timed = st["round_type"] == "timed"
-    seconds = st["time_limit_seconds"]
-    if level == "easy":
-        seconds = max(seconds, t.EASY_MIN_SECONDS)
-    pub |= {
-        "mode": sess.mode,
-        "difficulty": level,
-        "round_type": st["round_type"],
-        "prompt": "Who is this player?",
-        "rules_text": "Name the player. You have three attempts.",
-    }
-    payload = {
-        "public": pub,
-        "target_player_id": pid,
-        "round": {"max_attempts": 3, "ends_on_correct": True},
-    }
-    q = rounds.new_question(db, sess, sess.mode, payload, seconds if timed else None)
-    q.payload = payload | {"public": pub | {"headshot_url": f"/photo/{q.id}"}}
+    # the chosen round type is echoed, also when it is not timed
+    q.payload = q.payload | {"public": q.payload["public"] | {"round_type": st["round_type"]}}
     out = _challenge(db, q)
     db.commit()
     return out
@@ -158,9 +151,9 @@ def _locked(db: Session, challenge_id: uuid.UUID) -> Question:
 
 
 def _answerable(db: Session, challenge_id: uuid.UUID) -> Question:
-    """A locked round that takes single answers; the grid has its own endpoints."""
+    """A locked round that takes single answers; grid and Dream Team have their own endpoints."""
     q = _locked(db, challenge_id)
-    if q.mode == "grid":
+    if q.mode not in ANSWERABLE:
         db.rollback()
         raise HTTPException(422, "this round belongs to another mode")
     return q
@@ -171,6 +164,12 @@ def _reveal(db: Session, q: Question) -> s.Reveal:
     if "reveal" not in q.payload:
         if q.mode == "connections":
             built = s.Reveal(connection=q.payload["connection"])
+        elif q.mode == "milestone":
+            built = s.Reveal(examples=milestones.examples(db, q.payload["rule"]))
+        elif q.mode == "grid_cell":
+            r, c = q.payload["square"]
+            found = grid.examples(db, q.payload["grid"], [(r, c)], 5)
+            built = s.Reveal(examples=found[f"{r},{c}"])
         else:
             found = players.detail(db, q.payload["target_player_id"])
             built = s.Reveal.model_validate({"player": found})
@@ -184,9 +183,17 @@ def _evaluate(db: Session, q: Question, body: s.ValidateIn) -> rounds.Outcome:
     ids = names.resolve(db, body.answer, body.player_id)
     if not ids:
         return rounds.Outcome("unknown_player")
-    target = str(q.payload["target_player_id"])
-    if target in ids:
-        return rounds.Outcome("correct", target)
+    if q.mode == "milestone":
+        reached = milestones.eligible(db, q.payload["rule"])
+        fits = [i for i in ids if int(i) in reached]
+    elif q.mode == "grid_cell":
+        want = grid.keys_of(q.payload["grid"], *q.payload["square"])
+        member = grid.memberships(db, [int(i) for i in ids])
+        fits = [i for i in ids if want <= member.get(int(i), set())]
+    else:
+        fits = [i for i in ids if i == str(q.payload["target_player_id"])]
+    if fits:
+        return rounds.Outcome("correct", fits[0])
     return rounds.Outcome("incorrect", ids[0])
 
 
@@ -207,6 +214,10 @@ def validate(body: s.ValidateIn, db: Db) -> s.ValidateOut:
                 len(q.payload["public"]["clues"]),
                 rounds.incorrect_count(db, q),
             )
+        if db.get_one(GameSession, q.session_id).mode == "endless":
+            base = worth or BASE * MULTIPLIER[q.payload["public"]["difficulty"]]
+            streak = rounds.stats_of(db, q.session_id).streak
+            worth = round(base * endless_multiplier(streak))
         result, points, out = rounds.submit(
             db, q, body.answer or body.player_id or "", lambda: _evaluate(db, q, body), worth
         )

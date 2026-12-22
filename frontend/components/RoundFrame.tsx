@@ -1,5 +1,6 @@
 import type { PlayerDetail } from "@/lib/api";
 import type { Round } from "@/lib/useRound";
+import Challenge from "./Challenge";
 import { ErrorPanel, FocusHeading, Photo, Scorebar, Setup } from "./Game";
 
 const season = (y: number) => `${y}/${String((y + 1) % 100).padStart(2, "0")}`;
@@ -29,20 +30,23 @@ function Player({ player: p }: { player: PlayerDetail }) {
   );
 }
 
-/** Title, score, setup, the round itself and the reveal: the parts every single-answer mode shares. */
-export default function RoundFrame({ round: r, title, intro, children }: { round: Round; title: string; intro: string; children: React.ReactNode }) {
+/** Title, score, setup, the round itself and the reveal: the parts every single-answer mode shares.
+ *  `top`, `setup` and `actions` replace the score, the start form and the buttons after a round. */
+export default function RoundFrame({ round: r, title, intro = "", top, setup, actions, pass }: {
+  round: Round; title: string; intro?: string; top?: React.ReactNode; setup?: React.ReactNode; actions?: React.ReactNode; pass?: string;
+}) {
   const c = r.challenge;
   return (
     <>
       <h1>{title}</h1>
-      <Scorebar stats={r.stats} />
+      {top === undefined ? <Scorebar stats={r.stats} /> : top}
       <ErrorPanel error={r.error} />
-      {!c && <Setup intro={intro} level={r.level} onLevel={r.setLevel} onStart={r.start} busy={r.busy} />}
+      {!c && (setup ?? <Setup intro={intro} level={r.level} onLevel={r.setLevel} onStart={r.start} busy={r.busy} />)}
       {c && !r.reveal?.player && (
         <article className="card" key={c.challenge_id}>
           <FocusHeading>{c.prompt}</FocusHeading>
           <p className="muted small">{c.difficulty[0].toUpperCase() + c.difficulty.slice(1)}. {c.rules_text}</p>
-          {children}
+          <Challenge round={r} pass={pass} />
         </article>
       )}
       <p role="status" className={`status ${r.note ? (r.note.ok ? "ok" : "bad") : ""}`}>{r.note?.text}</p>
@@ -50,9 +54,12 @@ export default function RoundFrame({ round: r, title, intro, children }: { round
         <section className="card over" aria-label="Round over">
           <FocusHeading>Round over</FocusHeading>
           {r.reveal.connection && <p>The connection: <strong>{r.reveal.connection}</strong></p>}
+          {!!r.reveal.examples?.length && <p>Some who fit: <strong>{r.reveal.examples.join(", ")}</strong></p>}
           <div className="row">
-            <button type="button" className="btn" onClick={r.start} disabled={r.busy}>Next round</button>
-            <button type="button" className="btn ghost" onClick={r.reset}>Change difficulty</button>
+            {actions ?? <>
+              <button type="button" className="btn" onClick={r.start} disabled={r.busy}>Next round</button>
+              <button type="button" className="btn ghost" onClick={r.reset}>Change difficulty</button>
+            </>}
           </div>
           {r.reveal.player && <Player player={r.reveal.player} />}
         </section>

@@ -17,8 +17,8 @@ export function useAction() {
   return { busy, error, act };
 }
 
-/** One round at a time for the photo, detective and connections modes. */
-export function useRound(mode: string, path: string) {
+/** One round at a time. `begin` replaces the plain start call (endless runs, daily rounds). */
+export function useRound(mode: string, path: string, begin?: (level: Level) => Promise<Challenge | null>) {
   const [level, setLevel] = useState<Level>("medium");
   const [challenge, setChallenge] = useState<Challenge | null>(null);
   const [reveal, setReveal] = useState<Reveal | null>(null);
@@ -40,7 +40,8 @@ export function useRound(mode: string, path: string) {
   };
 
   const start = () => act(async () => {
-    const c = await startRound<Challenge>(mode, path, { difficulty: level, ...(path === "/game/generate" ? { mode } : {}) });
+    const c = begin ? await begin(level) : await startRound<Challenge>(mode, path, { difficulty: level, ...(path === "/game/generate" ? { mode } : {}) });
+    if (!c) return; // nothing left to start: what is on screen stays
     setChallenge(c); setReveal(null); setNote(null);
     await refresh(c.session_id);
   });

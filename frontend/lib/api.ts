@@ -7,7 +7,7 @@ export type Clue = { kind: string; title: string; lines: string[]; image: string
 export type Challenge = {
   challenge_id: string; session_id: string; prompt: string; rules_text: string; difficulty: Level; attempts_left: number | null;
   headshot_url: string | null; photo_credit: Credit | null; choices: string[] | null;
-  clues: Clue[] | null; players: Face[] | null; options: string[] | null;
+  clues: Clue[] | null; clue_total: number | null; players: Face[] | null; options: string[] | null;
 };
 export type PlayerDetail = {
   name: string; position: string; birth_date: string | null; nationality: string | null; caps: number | null;
@@ -15,7 +15,7 @@ export type PlayerDetail = {
   teams: { season: number; team_id: string; team: string; games: number }[];
   career: Record<string, number>;
 };
-export type Reveal = { player: PlayerDetail | null; connection: string | null };
+export type Reveal = { player: PlayerDetail | null; connection: string | null; examples: string[] | null };
 export type Verdict = { result: string; message: string; points: number; stats: Stats; attempts_left: number | null; round_over: boolean; player: { name: string } | null; reveal: Reveal | null };
 export type Hit = { player_id: string; name: string; position: string; first_season: number; last_season: number };
 export type Answer = { answer?: string; player_id?: string; label: string };
@@ -24,6 +24,18 @@ export type Grid = { rules_text: string;
   cells: { row: number; col: number; player_id: string | null; name: string | null; points: number; eligible: number | null; examples: string[] | null }[];
   guesses_left: number; over: boolean; stats: Stats; result?: string; message?: string;
 };
+
+export type Run = { session_id: string; challenge: Challenge | null; step: number; lives: number; score: number; correct: number; best_streak: number; multiplier: number };
+export type DailyState = { date: string; seconds_to_next: number; rounds: { done: boolean; solved: boolean }[]; stats: Stats | null };
+export type SlotName = "GK" | "DEF1" | "DEF2" | "MID1" | "MID2" | "FWD1" | "FWD2" | "FLEX";
+export type Wedge = { tag: string; group: string; label: string; full: string };
+export type Spin = {
+  challenge_id: string; session_id: string; constraint: { label: string } | null; wheel: { wedges: Wedge[]; landed: number } | null;
+  picks: Partial<Record<SlotName, { name: string }>>; respins: number; rules_text: string;
+};
+export type SpinPick = Spin & { ok: boolean; reason: string | null; value: number | null; share: number | null };
+export type LineupRow = { slot: SlotName; name: string | null; value: number };
+export type LineupResult = { percent: number; grade: string; points: number; lineup: LineupRow[]; optimal: LineupRow[] };
 
 export const BASE = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000";
 

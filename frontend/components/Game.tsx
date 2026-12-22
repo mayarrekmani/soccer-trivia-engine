@@ -20,19 +20,22 @@ export function Scorebar({ stats, streak = true }: { stats: Stats | null; streak
   );
 }
 
-export function Setup({ intro, level, onLevel, onStart, busy }: { intro: string; level: Level; onLevel: (l: Level) => void; onStart: () => void; busy: boolean }) {
+export function Setup({ intro, level, onLevel, onStart, busy, legend = "Difficulty", start = "Start round", children }: {
+  intro: string; level: Level; onLevel: (l: Level) => void; onStart: () => void; busy: boolean; legend?: string; start?: string; children?: React.ReactNode;
+}) {
   return (
     <form className="card" onSubmit={(e) => { e.preventDefault(); onStart(); }}>
       <p>{intro}</p>
+      {children}
       <fieldset>
-        <legend>Difficulty</legend>
+        <legend>{legend}</legend>
         <div className="radios">
           {(["easy", "medium", "hard"] as const).map((d) => (
             <label key={d}><input type="radio" name="level" checked={level === d} onChange={() => onLevel(d)} />{d[0].toUpperCase() + d.slice(1)}</label>
           ))}
         </div>
       </fieldset>
-      <div><button type="submit" className="btn" disabled={busy}>{busy ? "Starting" : "Start round"}</button></div>
+      <div><button type="submit" className="btn" disabled={busy}>{busy ? "Starting" : start}</button></div>
     </form>
   );
 }

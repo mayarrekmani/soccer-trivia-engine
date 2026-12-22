@@ -7,7 +7,10 @@ from typing import Annotated, Literal
 from pydantic import AfterValidator, BaseModel, Field, model_validator
 
 Mode = Literal["player_identification"]  # what /game/generate makes
-AnyMode = Literal["player_identification", "career_detective", "grid", "connections"]
+AnyMode = Literal[
+    "player_identification", "career_detective", "grid", "connections",
+    "grid_cell", "milestone", "dream_team", "endless", "daily",
+]  # fmt: skip
 Level = Literal["easy", "medium", "hard"]
 Difficulty = Literal["easy", "medium", "hard", "random"]
 RoundType = Literal["single", "unlimited", "timed"]
@@ -125,6 +128,7 @@ class Challenge(BaseModel):
     choices: list[str] | None = None  # easy: four names, one right
     # career detective: only the clues released so far
     clues: list[Clue] | None = None
+    clue_total: int | None = None
     # connections: who they are and what might link them
     players: list[Face] | None = None
     options: list[str] | None = None
@@ -185,6 +189,7 @@ class PlayerHit(BaseModel):
 class Reveal(BaseModel):
     player: PlayerDetail | None = None
     connection: str | None = None
+    examples: list[str] | None = None  # milestone and grid square
 
 
 class ValidateOut(BaseModel):

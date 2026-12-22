@@ -6,7 +6,8 @@ from typing import Any
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from app.db.models import GameSession, Player, PlayerPhoto
+from app.db.models import GameSession, Player, PlayerPhoto, Question
+from app.engine import rounds
 from app.engine import tuning as t
 from app.soccer import players
 from app.soccer.names import names_player
@@ -50,6 +51,27 @@ def pick(db: Session, session: GameSession, difficulty: str) -> tuple[dict[str, 
     if difficulty == "easy" and famous is not None:
         pub["choices"] = _choices(db, pid, famous)
     return pub, pid
+
+
+def start(
+    db: Session, session: GameSession, difficulty: str, seconds: int | None = None
+) -> Question:
+    pub, pid = pick(db, session, difficulty)
+    pub |= {
+        "mode": "player_identification",
+        "difficulty": difficulty,
+        "round_type": "timed" if seconds else "single",
+        "prompt": "Who is this player?",
+        "rules_text": "Name the player. You have three attempts.",
+    }
+    payload = {
+        "public": pub,
+        "target_player_id": pid,
+        "round": {"max_attempts": 3, "ends_on_correct": True},
+    }
+    q = rounds.new_question(db, session, "player_identification", payload, seconds)
+    q.payload = payload | {"public": pub | {"headshot_url": f"/photo/{q.id}"}}
+    return q
 
 
 def _choices(db: Session, pid: int, famous: set[int]) -> list[str]:

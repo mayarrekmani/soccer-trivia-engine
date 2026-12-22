@@ -3,7 +3,9 @@ import { useEffect, useId, useRef, useState } from "react";
 import { api, type Answer, type Hit } from "@/lib/api";
 
 /** Accessible combobox (ARIA 1.2 list autocomplete). Enter submits the highlighted player, or the typed text. */
-export default function AnswerInput({ onSubmit, busy, label = "Your answer" }: { onSubmit: (a: Answer) => void; busy?: boolean; label?: string }) {
+export default function AnswerInput({ onSubmit, busy, label = "Your answer", search = api.search, min = 2 }: {
+  onSubmit: (a: Answer) => void; busy?: boolean; label?: string; search?: (q: string, signal: AbortSignal) => Promise<Hit[]>; min?: number;
+}) {
   const id = useId();
   const [text, setText] = useState("");
   const [hits, setHits] = useState<Hit[]>([]);
@@ -17,10 +19,10 @@ export default function AnswerInput({ onSubmit, busy, label = "Your answer" }: {
 
   const change = (v: string) => {
     setText(v); setActive(-1); setOpen(true); stop();
-    if (v.trim().length < 2) { setHits([]); setNote(""); return; }
+    if (v.trim().length < min) { setHits([]); setNote(""); return; }
     timer.current = setTimeout(() => {
       const ctl = (abort.current = new AbortController());
-      api.search(v.trim(), ctl.signal).then(
+      search(v.trim(), ctl.signal).then(
         (h) => { setHits(h); setNote(h.length ? "" : "No players match. You can still submit the name."); },
         () => { if (!ctl.signal.aborted) { setHits([]); setNote("Suggestions are unavailable. You can still submit the name."); } },
       );

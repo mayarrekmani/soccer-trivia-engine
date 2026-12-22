@@ -8,7 +8,7 @@ import pandas as pd
 from ingest.transform import LEAGUES
 
 FIRST = (
-    "Alo Bero Cade Dario Emun Falk Gino Hale Ivo Juno Kito Lorin Maro Nilo Osk Pavo Quin Rafe "
+    "Alo Bero Cade Dario King Falk Gino Hale Ivo Juno Fox Lorin Maro Nilo Osk Pavo Quin Rafe "
     "Soren Tavi"
 ).split()
 LAST = ["Fennimore", "Castellan", "Marrowick", "Veltrame", "Ashgrove",
@@ -72,7 +72,8 @@ def raw() -> dict[str, pd.DataFrame]:
                         "player_id": pid,
                         "player_club_id": club,
                         "competition_id": LEAGUES[club % 5],
-                        "goals": 1 if i % 8 == 7 else 0,
+                        # every 16th has a season worth a milestone question
+                        "goals": (3 if i % 16 == 15 else 1) if i % 8 == 7 else 0,
                         "assists": i % 2,
                         "minutes_played": 90,
                     }

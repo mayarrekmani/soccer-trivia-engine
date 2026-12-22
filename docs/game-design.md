@@ -8,3 +8,6 @@ Soccer specifics:
 - Fame tiers: Easy top 300, Medium next 900, Hard the rest.
 - Positions: GK, CB, FB, DM, CM, AM, W, ST. Squad slots: GK, DEF, DEF, MID, MID, FWD, FWD, FLEX (outfield).
 - Wheel: clubs, countries, leagues, last-name letters, decades, positions, name themes, jersey ranges; spin at most 2.5 s.
+
+The draft's player score and every other S4 number live in the code (`backend/app/soccer/`) until S5 moves them
+into the tuning module.

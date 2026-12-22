@@ -8,7 +8,19 @@ from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.orm import Session
 
-from app.api import connections, detective, game, grid, meta, photo, reference
+from app.api import (
+    connections,
+    daily,
+    detective,
+    dreamteam,
+    endless,
+    game,
+    grid,
+    meta,
+    milestones,
+    photo,
+    reference,
+)
 from app.config import settings
 from app.db.session import get_session
 from app.limits import RateLimit
@@ -21,7 +33,19 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],  # no credentials: cookies only travel through the website
 )
-for module in (meta, game, detective, grid, connections, reference, photo):
+for module in (
+    meta,
+    game,
+    detective,
+    grid,
+    connections,
+    dreamteam,
+    endless,
+    daily,
+    milestones,
+    reference,
+    photo,
+):
     app.include_router(module.router)
 
 
