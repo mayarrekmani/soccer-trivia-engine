@@ -19,12 +19,12 @@ Every ticked requirement has a test that names its ID.
 - [x] R417 A hand-made fixture of about 200 players lets every test run without the dataset.
 
 ## S3 Core modes
-- [ ] R420 Who's That Player: photo shown with author and license; only players with a free photo.
-- [ ] R421 Career Detective: clues revealed one at a time.
-- [ ] R422 Grid: club x club, club x nationality, club x league; every cell has an answer.
-- [ ] R423 Connections: what links four players.
-- [ ] R424 Easy, Medium, Hard limit which players are shown, never which answers are accepted.
-- [ ] R425 No answer, answer id or answer photo URL is sent before it is earned; give-up pays no streak and no cards.
+- [x] R420 Who's That Player: photo shown with author and license; only players with a free photo. (Real photos await D8.)
+- [x] R421 Career Detective: clues revealed one at a time.
+- [x] R422 Grid: club x club, club x nationality, club x league; every cell has an answer.
+- [x] R423 Connections: what links four players.
+- [x] R424 Easy, Medium, Hard limit which players are shown, never which answers are accepted.
+- [x] R425 No answer, answer id or answer photo URL is sent before it is earned; give-up pays no streak and no cards.
 
 ## S4 Draft and solo modes
 - [ ] R430 The server picks the wheel result and never one that is impossible (500 spins per pack).

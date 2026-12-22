@@ -18,6 +18,8 @@ class Settings(BaseSettings):
     client_ip_header: str = ""
     # Shared with the website's server, which forwards signed-in requests and the visitor address.
     proxy_secret: str = ""
+    # sent to Wikimedia when fetching a photo; empty: no photo is fetched
+    wikimedia_contact: str = ""
     features: str = ""  # names from FEATURES, or "everything"
 
     @field_validator("database_url")

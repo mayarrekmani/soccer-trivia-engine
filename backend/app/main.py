@@ -8,7 +8,7 @@ from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.orm import Session
 
-from app.api import meta
+from app.api import connections, detective, game, grid, meta, photo, reference
 from app.config import settings
 from app.db.session import get_session
 from app.limits import RateLimit
@@ -21,7 +21,8 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],  # no credentials: cookies only travel through the website
 )
-app.include_router(meta.router)
+for module in (meta, game, detective, grid, connections, reference, photo):
+    app.include_router(module.router)
 
 
 @app.exception_handler(RequestValidationError)

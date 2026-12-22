@@ -54,7 +54,8 @@ def raw() -> dict[str, pd.DataFrame]:
                 "position": "Attack",
                 "sub_position": SUB[i % 8],
                 "date_of_birth": f"{1990 + i % 12}-03-15",
-                "country_of_citizenship": NATIONS[i % 4],
+                # the second term mixes the nations within each club, so a grid can be built
+                "country_of_citizenship": NATIONS[(i + i // 20) % 4],
                 "international_caps": i % 90,
                 "international_goals": i % 9,
                 "height_in_cm": 170 + i % 25,

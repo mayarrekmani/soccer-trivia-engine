@@ -1,7 +1,10 @@
+import uuid
 from datetime import date, datetime
 from decimal import Decimal
+from typing import Any
 
 from sqlalchemy import CheckConstraint, Date, DateTime, ForeignKey, Numeric, String, func
+from sqlalchemy.dialects.postgresql import JSONB
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
 
 
@@ -86,3 +89,47 @@ class PlayerPhoto(Base):
     author: Mapped[str]
     license: Mapped[str]
     page_url: Mapped[str]
+
+
+# Game tables. Player IDs in them have no foreign key: a data reload never touches play history.
+
+
+class GameSession(Base):
+    __tablename__ = "game_sessions"
+    id: Mapped[uuid.UUID] = mapped_column(primary_key=True)
+    mode: Mapped[str]
+    settings: Mapped[dict[str, Any]] = mapped_column(JSONB)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+
+
+class Question(Base):
+    __tablename__ = "questions"
+    id: Mapped[uuid.UUID] = mapped_column(primary_key=True)
+    session_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("game_sessions.id"), index=True)
+    mode: Mapped[str]
+    payload: Mapped[dict[str, Any]] = mapped_column(JSONB)  # holds the answer: never sent as is
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+    started_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+    ends_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    revealed_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+
+
+class UserAnswer(Base):
+    __tablename__ = "user_answers"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    question_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("questions.id"), index=True)
+    submitted: Mapped[str]
+    player_id: Mapped[str | None]
+    result: Mapped[str]
+    points: Mapped[int]
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+
+
+class UserStats(Base):
+    __tablename__ = "user_stats"
+    session_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("game_sessions.id"), primary_key=True)
+    score: Mapped[int]
+    streak: Mapped[int]
+    best_streak: Mapped[int]
+    correct: Mapped[int]
+    attempts: Mapped[int]

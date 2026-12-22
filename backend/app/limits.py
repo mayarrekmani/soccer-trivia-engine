@@ -12,7 +12,13 @@ from starlette.types import ASGIApp, Receive, Scope, Send
 from app.config import settings
 
 # the expensive calls
-NEW_ROUND_PATHS: set[str] = set()  # each game mode adds its start route
+NEW_ROUND_PATHS = {
+    "/game/generate",
+    "/game/next",
+    "/detective/start",
+    "/grid/start",
+    "/connections/start",
+}
 # password hashing: slow to guess and costly to serve
 AUTH_PATHS = {"/account/signup", "/account/login", "/account/password", "/account/delete"}
 AUTH_PER_MINUTE = 10
