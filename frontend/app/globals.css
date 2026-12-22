@@ -66,7 +66,8 @@ main > .wrap, .stack { display: flex; flex-direction: column; gap: var(--s-4); }
   .menu { display: none; }
   .nav-wide { display: flex; justify-content: space-between; order: 1; width: 100%; }
   .nav-you { display: flex; font-size: var(--t-small); }
-  .nav-wide a, .nav-you a { padding-inline: var(--s-2); }
+  .nav-wide a { padding-inline: var(--s-2); }
+  .nav-you a { padding-inline: var(--s-1); }
 }
 .iconbtn { background: none; border: 2px solid currentColor; color: inherit; width: 44px; height: 44px; display: inline-grid; place-items: center; cursor: pointer; border-radius: 4px; }
 
@@ -223,7 +224,7 @@ a.btn { text-decoration: none; }
 .tablewrap tr.mine > * { font-weight: 800; border-bottom-color: var(--accent); }
 @media (max-width: 479px) { .tablewrap th, .tablewrap td { padding-inline: var(--s-1) !important; } }
 
-/* Ultimate Team: a plain card face; the rarity is written, the edge colour only echoes it */
+/* Card lists: the rarity is written, the edge color only echoes it */
 [data-rarity=Uncommon] { --edge: var(--ok); }
 [data-rarity=Rare] { --edge: var(--focus); }
 [data-rarity=Elite] { --edge: #8B5CF6; }
@@ -232,19 +233,14 @@ a.btn { text-decoration: none; }
 .utiles { grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); }
 .packs { grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); }
 .utile { width: 100%; min-height: 56px; background: var(--surface); color: var(--ink); border: 2px solid var(--rule); border-left: 6px solid var(--edge, var(--border)); border-radius: 4px; padding: var(--s-2) var(--s-3); font: inherit; text-align: left; overflow-wrap: anywhere; }
-button.utile, .utile summary { cursor: pointer; }
+button.utile { cursor: pointer; }
 button.utile, li.utile { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 var(--s-2); align-items: baseline; align-content: center; }
 .utile b { font: 800 1.5rem/1.2 var(--font-display); font-variant-numeric: tabular-nums; }
 .utile .small { grid-column: 1 / -1; }
-.utile summary { min-height: 44px; }
-.utile summary .small { display: block; }
-.utile[open] > * + * { margin-top: var(--s-2); }
 .utile.down { border-style: dashed; place-content: center; grid-template-columns: auto; }
 .zoom { width: min(100% - 2 * var(--s-4), 360px); padding: var(--s-4); background: var(--surface); color: var(--ink); border: 2px solid var(--border); border-radius: 4px; }
 .zoom::backdrop { background: rgb(0 0 0 / .6); }
 .zoom form { text-align: right; }
-.ucard { display: flex; flex-direction: column; gap: var(--s-3); margin-top: var(--s-3); border-top: 8px solid var(--edge, var(--border)); padding-top: var(--s-3); }
-.ucard-rating b { font: 800 3rem/1 var(--font-display); font-variant-numeric: tabular-nums; }
 .has-card { margin-left: var(--s-2); border: 2px solid currentColor; border-radius: 2px; padding: 0 var(--s-1); }
 .card-bonus { font-weight: 700; }
 .hud-coins { font-weight: 700; }

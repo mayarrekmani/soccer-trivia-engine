@@ -1,0 +1,78 @@
+/* The card: a club-color frame around a full-bleed picture. --c1, --c2 and --on-c1 come from the club. */
+.ucard { display: flex; flex-direction: column; align-items: center; gap: var(--s-3); margin-top: var(--s-3); }
+.ucard-turn { width: min(100%, 320px); aspect-ratio: 5 / 8; position: relative; transform-style: preserve-3d; transition: transform 600ms var(--ease); cursor: pointer; }
+.ucard { perspective: 1200px; }
+.ucard-turn.flipped { transform: rotateY(180deg); }
+.ucard-side { position: absolute; inset: 0; backface-visibility: hidden; display: flex; flex-direction: column; background: var(--c1); color: var(--on-c1); border: 8px solid var(--c1); outline: 2px solid var(--c2); outline-offset: -5px; border-radius: 16px 16px 16px 40px; overflow: hidden; }
+.ucard-back { transform: rotateY(180deg); }
+.ucard-window { flex: 1; min-height: 0; position: relative; background: repeating-linear-gradient(115deg, var(--c1) 0 28px, color-mix(in srgb, var(--c1) 78%, var(--c2)) 28px 56px); }
+.ucard-window img, .ucard-window svg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.ucard-window svg { fill: var(--on-c1); opacity: .4; inset: 14% 0 0; height: 86%; }
+.ucard-rating, .ucard-series { position: absolute; background: var(--c1); color: var(--on-c1); }
+.ucard-rating { top: 0; left: 0; display: flex; flex-direction: column; align-items: center; padding: var(--s-1) var(--s-3) var(--s-5); clip-path: polygon(0 0,100% 0,100% 72%,50% 100%,0 72%); border-top: 4px solid var(--c2); }
+.ucard-rating b { font: 800 3rem/1 var(--font-display); font-variant-numeric: tabular-nums; }
+.ucard-rating span { font: 800 1.125rem/1 var(--font-display); }
+.ucard-series { top: var(--s-2); right: 0; font-size: var(--t-small); font-weight: 700; padding: var(--s-1) var(--s-2) var(--s-1) var(--s-4); clip-path: polygon(12px 0,100% 0,100% 100%,0 100%); }
+.ucard-banner { position: relative; text-align: center; padding: var(--s-4) var(--s-2) var(--s-1); margin-top: -12px; background: var(--c1); clip-path: polygon(0 12px,100% 0,100% 100%,0 100%); }
+.ucard-banner::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 18px; background: var(--c2); clip-path: polygon(0 12px,100% 0,100% 6px,0 18px); }
+.ucard-banner h2 { font-size: 2.25rem; line-height: 1; overflow-wrap: anywhere; }
+.ucard-banner h2.long { font-size: 1.625rem; }
+.ucard-banner p { margin-inline: auto; font-size: var(--t-small); font-weight: 600; }
+.ucard-credit { font-size: .75rem; line-height: 1.3; text-align: center; margin-inline: auto; padding: var(--s-1) var(--s-4) 2px; overflow-wrap: anywhere; }
+.ucard-credit a { color: inherit; }
+.ucard-back h2 { font-size: 1.625rem; padding: var(--s-1) var(--s-2) var(--s-3); text-align: center; }
+.ucard-scroll { flex: 1; min-height: 0; overflow: auto; background: var(--surface); color: var(--ink); border-radius: 4px 4px 4px 28px; padding: var(--s-3); display: flex; flex-direction: column; gap: var(--s-3); font-size: var(--t-small); }
+.ucard-scroll > * { flex: none; }
+.ucard-scroll table.data th, .ucard-scroll table.data td { padding-inline: 2px; font-size: .75rem; }
+.ucard-attrs { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-2); }
+.ucard-attrs li { display: grid; grid-template-columns: 1fr auto; font-weight: 600; }
+.ucard-attrs i { grid-column: 1 / -1; height: 6px; background: var(--accent); }
+
+/* Foil: a band of light that crosses Elite and Iconic cards */
+.foil::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(115deg, transparent 38%, rgb(255 255 255 / .45) 47%, rgb(255 208 46 / .35) 51%, rgb(125 178 255 / .35) 55%, transparent 64%) 0 0 / 300% 100%; mix-blend-mode: overlay; animation: foil 4s linear infinite; }
+@keyframes foil { from { background-position: 100% 0; } to { background-position: 0 0; } }
+@media (prefers-reduced-motion: reduce) { .foil::after { display: none; } }
+
+/* Sticker: the small face */
+.sticker-face { position: relative; display: flex; flex-direction: column; justify-content: flex-end; width: 100%; aspect-ratio: 3 / 4; overflow: hidden; padding: var(--s-1); background: var(--c1, var(--surface)); color: var(--on-c1, var(--ink)); border: 4px solid var(--c2, var(--rule)); outline: 1px solid var(--border); border-radius: 6px; text-align: center; }
+.sticker-face svg { position: absolute; left: 14%; right: 14%; top: 14%; width: 72%; fill: currentColor; opacity: .25; }
+.sticker-rating { position: absolute; left: var(--s-2); top: var(--s-1); font: 800 1.75rem/1 var(--font-display); }
+.sticker-name { position: relative; font: 800 1rem/1.05 var(--font-display); overflow-wrap: anywhere; }
+@media (max-width: 420px) { .sticker-name { font-size: .8125rem; } }
+/* a solid strip, so the drawing never lowers the text contrast */
+.sticker-face :is(.sticker-name, .sticker-meta) { background: var(--c1); margin-inline: calc(-1 * var(--s-1)); }
+.sticker-meta { position: relative; font-size: .6875rem; line-height: 1.3; }
+.sticker-face[data-rarity=Elite], .sticker-face[data-rarity=Iconic] { box-shadow: inset 0 0 0 2px var(--hl); }
+.vacant { justify-content: center; align-items: center; border-style: dashed; font: 800 1.5rem var(--font-display); }
+
+/* Album */
+.album-page { background: var(--surface); border: 2px solid var(--rule); border-left: 14px solid var(--chyron); border-radius: 4px 12px 12px 4px; padding: var(--s-4) var(--s-3); display: flex; flex-direction: column; gap: var(--s-2); transform-origin: left; animation: leaf 420ms var(--ease) both; touch-action: pan-y; }
+.album-page.back { transform-origin: right; animation-name: leaf-back; }
+.album-page.done { border-color: var(--accent); border-left-color: var(--hl); }
+.album-page progress { width: 100%; accent-color: var(--accent); }
+@keyframes leaf { from { transform: perspective(1400px) rotateY(-55deg); opacity: .2; } }
+@keyframes leaf-back { from { transform: perspective(1400px) rotateY(55deg); opacity: .2; } }
+.sticker-slots { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-4) var(--s-2); }
+@media (min-width: 768px) { .sticker-slots { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--s-5) var(--s-3); } }
+.sticker-slot { display: flex; flex-direction: column; gap: 2px; }
+.slot-no { font: 800 .875rem/1 var(--font-display); color: var(--muted); }
+.slot-open { position: relative; display: block; width: 100%; padding: 0; background: none; border: 0; color: inherit; font: inherit; cursor: pointer; rotate: -1.2deg; transition: rotate var(--dur) var(--ease), scale var(--dur) var(--ease); }
+.sticker-slot:nth-child(even) .slot-open { rotate: 1.2deg; }
+.slot-open:hover, .slot-open:focus-visible { rotate: 0deg; scale: 1.04; }
+.slot-dup { position: absolute; right: -4px; top: -6px; background: var(--hl); color: #000; font-weight: 700; font-size: .75rem; padding: 0 var(--s-1); border-radius: 2px; }
+.slot-empty { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; aspect-ratio: 3 / 4; padding: var(--s-1); border: 2px dashed var(--border); border-radius: 6px; background: color-mix(in srgb, var(--rule) 45%, var(--surface)); color: var(--muted); text-align: center; }
+.slot-empty svg { width: 60%; min-height: 0; flex: 1; fill: var(--rule); }
+.sticker-slot.fresh .slot-open { animation: fly 700ms var(--ease) both; animation-delay: calc(var(--i) * 90ms); }
+@keyframes fly { from { translate: 0 30vh; scale: 1.3; opacity: 0; } 30% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .sticker-slot.fresh .slot-open { animation: none; } }
+.album-nav { display: flex; justify-content: space-between; align-items: center; gap: var(--s-2); }
+.album-nav .btn { padding-inline: var(--s-3); }
+.check { display: inline-flex; align-items: center; gap: var(--s-2); min-height: 44px; }
+.check input { width: 20px; height: 20px; accent-color: var(--accent); }
+
+/* Squad pitch */
+.squad-pitch { display: flex; flex-direction: column; gap: var(--s-4); padding: var(--s-4) var(--s-2); border-radius: 8px; color: #F3F6F1; background: repeating-linear-gradient(180deg, #11402A 0 90px, #0C2B1D 90px 180px); border: 4px solid #7FA58D; }
+.squad-row { list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; gap: var(--s-4); }
+.squad-row li { width: min(46%, 180px); display: flex; flex-direction: column; gap: var(--s-1); }
+.squad-pitch .vacant { background: rgb(0 0 0 / .25); color: inherit; border-color: #7FA58D; }
+.squad-pitch label { display: flex; flex-direction: column; font-size: var(--t-small); }

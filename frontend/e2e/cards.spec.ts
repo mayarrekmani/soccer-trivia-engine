@@ -1,8 +1,8 @@
 import { clean, expect, start, test } from "./helpers";
 
 test("R450 a new player has no cards; the free Starter waits until it is opened", async ({ page }) => {
-  await page.goto("/cards");
-  await expect(page.getByRole("heading", { name: "My cards: 0" })).toBeVisible();
+  await page.goto("/collection");
+  await expect(page.getByRole("heading", { name: /^Album: 0 of \d+ cards$/ })).toBeVisible();
   await page.goto("/");
   await page.getByRole("link", { name: "Open your first pack!" }).click();
   await page.getByRole("button", { name: "Open your Starter pack" }).click();
@@ -11,8 +11,8 @@ test("R450 a new player has no cards; the free Starter waits until it is opened"
   await page.getByRole("button", { name: "Skip" }).click();
   const names = await page.locator(".pack-card").evaluateAll((els) => els.map((e) => e.getAttribute("data-name")!));
   await clean(page);
-  await page.goto("/cards");
-  await expect(page.locator(".utile")).toHaveCount(new Set(names).size);
+  await page.goto("/collection");
+  await expect(page.getByRole("heading", { name: new RegExp(`^Album: ${new Set(names).size} of`) })).toBeVisible();
   await clean(page);
 
   await start(page, "/who"); // suggestions mark the players whose card you own

@@ -53,17 +53,22 @@ export type Reward = {
 };
 export type CardSummary = {
   card_id: string; player_id: string; display_name: string; position: string; team: string | null;
-  series: string; season_year: number | null; rating: number; rarity: string;
+  series: string; season_year: number | null; rating: number; rarity: string; colors: string[];
 };
 export type StatLine = { label: string; value: number };
 export type CardDetail = CardSummary & {
-  team_name: string | null; attributes: StatLine[]; career_line: StatLine[]; history: string; rating_source: string; formula: string;
+  attributes: StatLine[]; career_line: StatLine[]; history: string; rating_source: string; formula: string;
   photo: (Credit & { url: string; page_url: string }) | null;
+  columns: { label: string; key: string }[]; table: ({ season: string } & Record<string, number | string>)[];
 };
+export type AlbumSlot = { no: number; card_id: string; display_name: string; position: string };
+export type AlbumPage = { key: string; title: string; series: string; reward: number; slots: AlbumSlot[] };
+export type Squad = { overall: number; slots: { slot: string; accepts: string[]; card: (CardSummary & { shown: number }) | null }[] };
 export type OwnedCard = CardSummary & { quantity: number; level: number; shown: number; used: number };
 export type Collection = {
   cards: OwnedCard[]; unique: number; copies: number; training: number; coins: number; cap: number; left: number;
   costs: { points: number[]; coins: number[]; per_duplicate: Record<string, number> };
+  pages: AlbumPage[]; rewards: { coins: number; packs: string[]; pages: string[] };
 };
 export type Pack = { pack: string; title: string; price: number; size: number; guarantee: string; series: string; rarities: string[]; odds: number[]; first_card_odds: number[] };
 export type Shop = { coins: number; cap: number; left: number; waiting?: { id: string; title: string; size: number }[]; packs: Pack[] };
@@ -204,6 +209,8 @@ export const api = {
   card: (id: string) => request<CardDetail>(`/ultimate/cards/${encodeURIComponent(id)}`),
   collection: () => mine<Collection>("/ultimate/collection", {}),
   owned: () => mine<string[]>("/ultimate/owned"),
+  squad: () => mine<Squad>("/ultimate/squad", {}),
+  saveSquad: (slots: Record<string, string | null>) => mine<Squad>("/ultimate/squad", { slots }),
   shop: () => mine<Shop>("/packs"),
   /** Through this website's proxy. `key` makes a retry safe: it never charges or grants twice. */
   buyPack: (pack: string, key: string) =>

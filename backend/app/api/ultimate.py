@@ -3,15 +3,17 @@
 from typing import Any
 
 from fastapi import APIRouter, HTTPException
+from pydantic import BaseModel
 from sqlalchemy import select
 
+from app.api import schemas as s
 from app.api.deps import Db, User
 from app.api.progress import Anon, _row
 from app.db.models import Card, CardInventory, PlayerProgress
 from app.engine import clock
 from app.engine import daily as calendar
 from app.engine import tuning as t
-from app.soccer import album, cardview, inventory, packs, upgrades
+from app.soccer import album, cardview, inventory, packs, squad, upgrades
 
 router = APIRouter(prefix="/ultimate")
 
@@ -66,5 +68,23 @@ def collection(db: Db, user: User, x_player: Anon = None) -> dict[str, Any]:
             "per_duplicate": dict(zip(t.RARITIES, t.TRAINING_POINTS, strict=True)),
         },
     }  # fmt: skip
+    db.commit()
+    return out
+
+
+class SquadIn(BaseModel):
+    slots: dict[s.Clean, s.Clean | None] | None = None  # absent: only look
+
+
+@router.post("/squad")
+def my_squad(body: SquadIn, db: Db, user: User, x_player: Anon = None) -> dict[str, Any]:
+    row = _row(db, user, x_player)
+    if body.slots is not None:
+        try:
+            squad.save(db, row, body.slots)
+        except packs.PackError as e:
+            db.rollback()
+            raise HTTPException(e.status, e.message) from None
+    out = squad.view(db, row)
     db.commit()
     return out

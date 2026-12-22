@@ -358,6 +358,10 @@ def import_local(
         "waiting": sorted({*mine.state.get("waiting", []), *other.state.get("waiting", [])}),
         "training": mine.state.get("training", 0) + other.state.get("training", 0),
         "used": used,
+        # a squad saved empty must not hide the browser's
+        "squad": mine.state.get("squad")
+        if any((mine.state.get("squad") or {}).values())
+        else other.state.get("squad"),
     }
     other.state = other.state | {"merged": True}
     out = snapshot(mine.state)

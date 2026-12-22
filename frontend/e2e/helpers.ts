@@ -16,6 +16,7 @@ export const test = base.extend<{ noPhotos: void }>({
 export { expect };
 
 export async function clean(page: Page) {
+  await page.evaluate(() => Promise.all(document.getAnimations().filter((a) => a.effect?.getTiming().iterations !== Infinity).map((a) => a.finished.catch(() => {}))));
   await page.addScriptTag({ content: axe });
   const found = await page.evaluate(async () => (await (window as unknown as { axe: { run(): Promise<{ violations: { id: string }[] }> } }).axe.run()).violations.map((v) => v.id));
   expect(found).toEqual([]);

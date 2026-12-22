@@ -79,7 +79,7 @@ def settle(db: Session, row: PlayerProgress, day: date) -> dict[str, Any]:
         WalletEntry.progress_id == pid, WalletEntry.reason == "page")))  # fmt: skip
     for page in album.pages(db):
         if page["key"] not in done and all(s["card_id"] in owned for s in page["slots"]):
-            coins = t.ALBUM_SLOT_COINS * len(page["slots"])
+            coins = page["reward"]
             db.add(WalletEntry(progress_id=pid, amount=coins, reason="page",
                                ref=page["key"], day=day))  # fmt: skip
             out["coins"] += coins

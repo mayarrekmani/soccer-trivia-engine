@@ -7,6 +7,7 @@ from sqlalchemy.orm import Session
 
 from app.db.models import Card, Club, Player, PlayerPhoto, SeasonStats
 from app.soccer import positions
+from app.soccer.clubcolors import colors
 from app.soccer.players import season_label
 
 COLUMNS = ("appearances", "goals", "assists", "minutes")
@@ -30,6 +31,7 @@ def summary(c: Card, names: dict[int, str]) -> dict[str, Any]:
         "position": c.position, "group": positions.group(c.position),
         "team": names.get(c.team_at_edition or 0), "series": c.card_series,
         "season_year": c.season_year, "rating": c.overall_rating, "rarity": c.rarity,
+        "colors": colors(c.team_at_edition),
     }  # fmt: skip
 
 
@@ -82,9 +84,6 @@ def detail(db: Session, c: Card) -> dict[str, Any]:
         return [{"label": lab, "value": row[k]} for lab, k in columns] if row else []
 
     return summary(c, names) | {
-        "team_name": names.get(c.team_at_edition or 0),
-        "team_color": None,  # shortcut: no club color table yet, S7 adds one
-        "team_color2": None,
         "attributes": c.attributes,
         "season_line": lines(this),
         "career_line": lines(total if seasons else None),

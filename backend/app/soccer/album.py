@@ -34,5 +34,6 @@ def pages(db: Session) -> list[dict[str, Any]]:
                               "position": c.position})  # fmt: skip
             slug = SERIES[s].lower().replace(" ", "-")
             out.append({"key": f"{order[g]}-{slug}-{n}", "title": f"{order[g]}, {SERIES[s]} {n}",
-                        "series": SERIES[s], "slots": slots})  # fmt: skip
+                        "series": SERIES[s], "slots": slots,
+                        "reward": t.ALBUM_SLOT_COINS * len(slots)})  # fmt: skip
     return out

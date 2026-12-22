@@ -56,7 +56,6 @@ def open_book(db: Session, row: Any) -> list[dict[str, Any]]:
     return [
         {
             **cardview.summary(c, clubs),
-            "colors": None,  # shortcut: no club color table yet, S7 adds one
             "quantity": i.quantity, "level": i.level, "source": i.source,
             "used": used.get(c.card_id, 0),
             "shown": min(t.MAX_RATING, c.overall_rating + i.level),

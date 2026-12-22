@@ -46,8 +46,8 @@ Every ticked requirement has a test that names its ID.
 - [x] R455 Duplicates become training points; upgrades are capped; card bonus XP is server-only and capped.
 
 ## S7 Album and squad
-- [ ] R460 Card front and back, flip by click or F. R461 Sticker album with numbered slots and page rewards.
-- [ ] R462 Squad builder and a squad image drawn in code. All art original.
+- [x] R460 Card front and back, flip by click or F. R461 Sticker album with numbered slots and page rewards.
+- [x] R462 Squad builder and a squad image drawn in code. All art original.
 
 ## S8 and S9
 - [ ] R470 Local QA run has no open CRITICAL, HIGH or MEDIUM findings; each fix has a regression test.

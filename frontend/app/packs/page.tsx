@@ -63,12 +63,12 @@ export default function Packs() {
           <h2>Your pack</h2>
           <ul className="utiles">
             {opened.cards.map((c, i) => i < shown
-              ? <li key={i} className="utile pack-card" data-rarity={c.rarity} data-name={c.display_name}><b>{c.rating}</b> <span>{c.display_name}</span> <span className="small muted">{c.position}, {c.rarity}, {c.series}</span></li>
+              ? <li key={i} className="utile pack-card" data-rarity={c.rarity} data-card={c.card_id} data-name={c.display_name}><b>{c.rating}</b> <span>{c.display_name}</span> <span className="small muted">{c.position}, {c.rarity}, {c.series}</span></li>
               : <li key={i} className="utile pack-card down">Face down</li>)}
           </ul>
           {left > 0
             ? <p className="row"><button type="button" className="btn" onClick={next}>Turn over next card</button> <button type="button" className="btn ghost" onClick={() => setShown(opened.cards.length)}>Skip</button></p>
-            : <p>All cards are yours. <a href="/cards">See your cards</a>.</p>}
+            : <p>All cards are yours. <a href="/collection">Stick them in your album</a>.</p>}
         </section>
       )}
       <ul className="packs">

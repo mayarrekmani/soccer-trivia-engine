@@ -47,9 +47,9 @@ test("R451 R452 a double-clicked buy through the site proxy charges once and the
   expect(request.headers()["idempotency-key"]).toBeTruthy();
   await expect(page.getByRole("heading", { name: "Your pack" })).toBeVisible();
   await page.getByRole("button", { name: "Skip" }).click();
-  const names = await page.locator(".pack-card").evaluateAll((els) => els.map((e) => e.getAttribute("data-name")!));
-  expect(names).toHaveLength(3);
-  expect(names.every(Boolean)).toBe(true);
+  const ids = await page.locator(".pack-card").evaluateAll((els) => els.map((e) => e.getAttribute("data-card")!));
+  expect(ids).toHaveLength(3);
+  expect(ids.every(Boolean)).toBe(true);
   await expect.poll(() => balance(page)).toBe(before - 100);
   await clean(page);
 
@@ -59,8 +59,8 @@ test("R451 R452 a double-clicked buy through the site proxy charges once and the
   const poor = await page.request.post("/api/packs/legend/buy", { headers: { ...headers, "idempotency-key": "too-poor-to-buy-1" }, data: {} });
   expect(poor.status()).toBe(402);
 
-  await page.goto("/cards");
-  for (const name of names) await expect(page.locator(".utile", { hasText: name }).first()).toBeVisible();
+  await page.goto("/collection");
+  await expect(page.getByRole("heading", { name: new RegExp(`^Album: ${new Set(ids).size} of`) })).toBeVisible();
 });
 
 const PACK = { pack: "standard", title: "Standard", price: 100, size: 3, guarantee: "The first card is Uncommon or better", series: "All series",
@@ -68,7 +68,7 @@ const PACK = { pack: "standard", title: "Standard", price: 100, size: 3, guarant
 const SHOP = { coins: 500, cap: 1500, left: 1500, waiting: [], packs: [PACK] };
 /** Answers API calls only; the page itself is also at /packs. */
 const api = (json: unknown) => (r: Route) => (r.request().resourceType() === "fetch" ? r.fulfill({ json }) : r.fallback());
-const CARDS = [1, 2, 3].map((i) => ({ card_id: `c${i}`, player_id: `${i}`, display_name: `Test Player ${i}`, position: "ST", team: null, series: "Base", season_year: 2023, rating: 80 + i, rarity: "Rare" }));
+const CARDS = [1, 2, 3].map((i) => ({ card_id: `c${i}`, player_id: `${i}`, display_name: `Test Player ${i}`, position: "ST", team: null, series: "Base", season_year: 2023, rating: 80 + i, rarity: "Rare", colors: ["#034694", "#FFFFFF"] }));
 
 test("R452 the pack page shows price, guarantee and odds first, and the reveal can be skipped", async ({ page }) => {
   let bought = 0;

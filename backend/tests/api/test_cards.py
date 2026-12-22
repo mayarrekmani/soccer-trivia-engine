@@ -14,6 +14,8 @@ from sqlalchemy.orm import Session
 from app.db.models import Card, CardInventory, PlayerFame, PlayerProgress, WalletEntry
 from app.engine import progress
 from app.engine import tuning as t
+from app.soccer import clubcolors
+from app.soccer.dreamteam import SLOTS
 from catalogue.build import build, validate
 from ingest.load import CARDS
 from tests.api.test_modes import payload
@@ -182,3 +184,68 @@ def test_R450_cards_and_coins_follow_a_sign_up_and_leave_with_the_account(
     assert web.get("/packs").json()["waiting"] == []
     gone = web.post("/account/delete", json={"password": "correct horse battery"})
     assert gone.status_code == 204
+
+
+def give(db: Engine, pid: uuid.UUID, ids: list[str]) -> None:
+    with Session(db) as s, s.begin():
+        s.add_all(CardInventory(progress_id=pid, card_id=c, source="pack") for c in ids)
+
+
+def test_R460_a_card_has_club_colors_history_and_stats(
+    client: TestClient, db_engine: Engine
+) -> None:
+    real = json.loads(CARDS.read_text(encoding="utf-8"))
+    assert {int(c["team_at_edition"]) for c in real} <= set(clubcolors.COLORS)
+    assert clubcolors.colors(None) == list(clubcolors.NEUTRAL)
+    one = client.get("/ultimate/cards").json()[0]
+    got = client.get(f"/ultimate/cards/{one['card_id']}").json()
+    assert len(got["colors"]) == 2 and got["history"].startswith(got["display_name"])
+    assert got["career_line"] and got["table"] and got["photo"]["author"]
+
+
+def test_R461_slots_are_numbered_and_a_full_page_pays_once(
+    client: TestClient, db_engine: Engine
+) -> None:
+    who = me()
+    pid = fund(db_engine, who, 0)
+    pages = client.post("/ultimate/collection", headers=who).json()["pages"]
+    numbers = [s["no"] for p in pages for s in p["slots"]]
+    assert numbers == list(range(1, len(numbers) + 1))
+    page = pages[0]
+    assert page["reward"] == t.ALBUM_SLOT_COINS * len(page["slots"])
+    give(db_engine, pid, [s["card_id"] for s in page["slots"]])
+    first = client.post("/ultimate/collection", headers=who).json()
+    again = client.post("/ultimate/collection", headers=who).json()
+    assert page["title"] in first["rewards"]["pages"] and first["coins"] >= page["reward"]
+    assert again["rewards"]["pages"] == [] and again["coins"] == first["coins"]
+
+
+def test_R462_a_squad_takes_only_owned_cards_in_the_right_slot(
+    client: TestClient, db_engine: Engine
+) -> None:
+    who = me()
+    pid = fund(db_engine, who, 0)
+    with Session(db_engine) as s:
+        cards = list(s.scalars(select(Card).order_by(Card.card_id)))
+    keeper = next(c for c in cards if c.position == "GK")
+    other = next(c for c in cards if c.position == "ST")
+
+    def save(slots: dict[str, str | None]) -> Any:
+        return client.post("/ultimate/squad", headers=who, json={"slots": slots})
+
+    empty = client.post("/ultimate/squad", headers=who, json={}).json()
+    assert [x["slot"] for x in empty["slots"]] == list(SLOTS) and empty["overall"] == 0
+    assert save({"GK": keeper.card_id}).json()["detail"] == "you do not own that card"
+    give(db_engine, pid, [keeper.card_id, other.card_id])
+    assert save({"GK": other.card_id}).status_code == 422
+    assert save({"FLEX": keeper.card_id}).status_code == 422
+    assert save({"BENCH": other.card_id}).status_code == 422
+    assert save({"GK": "a\x00b"}).status_code == 422
+    assert save({"FWD1": other.card_id, "FLEX": other.card_id}).status_code == 422
+    got = save({"GK": keeper.card_id, "FLEX": other.card_id}).json()
+    assert got["overall"] == round((keeper.overall_rating + other.overall_rating) / 8, 1)
+    assert client.post("/ultimate/squad", headers=who, json={}).json() == got
+    web = signup("Squad_Owner")
+    assert web.post("/ultimate/squad", json={"slots": {}}).status_code == 200  # saved empty
+    assert web.post("/progress/import", json={"player": who["x-player"]}).status_code == 200
+    assert web.post("/ultimate/squad", json={}).json() == got
