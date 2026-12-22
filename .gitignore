@@ -1,0 +1,45 @@
+# secrets
+.env
+.env.*
+!.env.example
+# builds and tools
+node_modules
+dist
+build
+.next
+.next-e2e
+coverage
+.coverage
+__pycache__
+.pytest_cache
+.ruff_cache
+.mypy_cache
+.venv
+*.tsbuildinfo
+next-env.d.ts
+test-results
+test-results-*
+playwright-report
+.playwright-mcp
+.claude/settings.local.json
+.scratch*
+frontend/AGENTS.md
+frontend/CLAUDE.md
+# local only: prompts, run scripts, logs, raw data, QA output
+*PROMPT*.md
+run-*.ps1
+DONE*
+logs/
+*.log
+qa-output/
+data/raw
+data/processed
+*.db
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.parquet
+*.csv.gz
