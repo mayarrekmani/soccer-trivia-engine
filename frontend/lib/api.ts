@@ -47,7 +47,27 @@ export type Progress = {
   modes: Record<string, { rounds: number; correct: number; best_xp: number; best_streak: number }>; imported: boolean;
   avatar?: Look | null; next_unlock?: number | null; quests?: Quest[]; difficulty?: Level;
 };
-export type Reward = { xp: number; correct: number; level_up: boolean; progress: Progress; achievements?: string[]; quests?: string[] };
+export type Reward = {
+  xp: number; correct: number; level_up: boolean; progress: Progress; achievements?: string[]; quests?: string[];
+  card_bonus?: { player: string; rarity: string; xp: number }[]; coins?: number; coins_left?: number | null; coins_total?: number | null; pack_price?: number | null;
+};
+export type CardSummary = {
+  card_id: string; player_id: string; display_name: string; position: string; team: string | null;
+  series: string; season_year: number | null; rating: number; rarity: string;
+};
+export type StatLine = { label: string; value: number };
+export type CardDetail = CardSummary & {
+  team_name: string | null; attributes: StatLine[]; career_line: StatLine[]; history: string; rating_source: string; formula: string;
+  photo: (Credit & { url: string; page_url: string }) | null;
+};
+export type OwnedCard = CardSummary & { quantity: number; level: number; shown: number; used: number };
+export type Collection = {
+  cards: OwnedCard[]; unique: number; copies: number; training: number; coins: number; cap: number; left: number;
+  costs: { points: number[]; coins: number[]; per_duplicate: Record<string, number> };
+};
+export type Pack = { pack: string; title: string; price: number; size: number; guarantee: string; series: string; rarities: string[]; odds: number[]; first_card_odds: number[] };
+export type Shop = { coins: number; cap: number; left: number; waiting?: { id: string; title: string; size: number }[]; packs: Pack[] };
+export type Opened = { coins: number; replay: boolean; cards: CardSummary[] };
 export type Trophy = { group: string; title: string; text: string; earned: string | null; rarity: number | null };
 export type AvatarState = { avatar: Look; level: number; locks: Record<string, (number | null)[]>; favorite_team: string | null };
 export type Team = { team_id: string; name: string };
@@ -70,7 +90,16 @@ export class ApiError extends Error {
 }
 
 // What a player reads when the API refuses something; its developer strings never show.
+const KNOWN: Record<string, string> = {
+  "not enough coins": "You do not have enough coins for that yet. Nothing was charged.",
+  "not enough training points": "You need more training points for that upgrade.",
+  "this pack has no cards yet": "This pack has no cards yet. Nothing was charged.",
+  "you do not own that card": "You do not own that card.",
+  "this card is at its top level": "This card is already at its top level.",
+  "this card changed; reload and try again": "This card changed. Reload the page and try again.",
+};
 function friendly(detail: unknown, status: number): string {
+  if (typeof detail === "string" && KNOWN[detail]) return KNOWN[detail];
   if (detail === "No licensed player photos are loaded yet.") return "Photo rounds are not open yet because no licensed player photos are loaded. Try another mode.";
   if (detail === "no_valid_combination") return "No round fits this difficulty. Choose another one and start again.";
   if (detail === "round already over") return "That round is already over. Start the next one.";
@@ -171,6 +200,17 @@ export const api = {
   logout: () => request<void>("/account/logout", {}),
   changePassword: (password: string, new_password: string) => request<Profile>("/account/password", { password, new_password }),
   deleteAccount: (password: string) => request<void>("/account/delete", { password }),
+  cards: () => request<CardSummary[]>("/ultimate/cards"),
+  card: (id: string) => request<CardDetail>(`/ultimate/cards/${encodeURIComponent(id)}`),
+  collection: () => mine<Collection>("/ultimate/collection", {}),
+  owned: () => mine<string[]>("/ultimate/owned"),
+  shop: () => mine<Shop>("/packs"),
+  /** Through this website's proxy. `key` makes a retry safe: it never charges or grants twice. */
+  buyPack: (pack: string, key: string) =>
+    request<Opened>(`/packs/${encodeURIComponent(pack)}/buy`, {}, { headers: { "x-player": playerId(), "idempotency-key": key }, viaSite: true }),
+  openFree: (id: string) => mine<Opened>(`/packs/open/${encodeURIComponent(id)}`, {}),
+  convertCard: (id: string) => mine<{ gained: number; training: number }>(`/ultimate/cards/${encodeURIComponent(id)}/convert`, {}),
+  upgradeCard: (id: string, to_level: number) => mine<{ level: number }>(`/ultimate/cards/${encodeURIComponent(id)}/upgrade`, { to_level }),
   board: (mode: string, period: string) => request<Board>(`/boards?${new URLSearchParams({ mode, period })}`),
 };
 

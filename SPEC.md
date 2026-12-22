@@ -38,12 +38,12 @@ Every ticked requirement has a test that names its ID.
 - [x] R442 Hub, reward screens, sound and haptics, Hall of Fame, accounts and leaderboards.
 
 ## S6 Cards
-- [ ] R450 Cards come only from packs; a free Starter pack waits unopened.
-- [ ] R451 Coins are server-side with a ledger and a shown daily cap.
-- [ ] R452 Pack opening is atomic and idempotent, tested through the real frontend proxy.
-- [ ] R453 Own versioned position-aware rating; no third-party rating data; about 300 curated cards with a report.
-- [ ] R454 Every Easy-tier player has a card; no Hard-tier player is Legend or Iconic.
-- [ ] R455 Duplicates become training points; upgrades are capped; card bonus XP is server-only and capped.
+- [x] R450 Cards come only from packs; a free Starter pack waits unopened.
+- [x] R451 Coins are server-side with a ledger and a shown daily cap.
+- [x] R452 Pack opening is atomic and idempotent, tested through the real frontend proxy.
+- [x] R453 Own versioned position-aware rating; no third-party rating data; about 300 curated cards with a report.
+- [x] R454 Every Easy-tier player has a card; no Hard-tier player is Legend or Iconic.
+- [x] R455 Duplicates become training points; upgrades are capped; card bonus XP is server-only and capped.
 
 ## S7 Album and squad
 - [ ] R460 Card front and back, flip by click or F. R461 Sticker album with numbered slots and page rewards.

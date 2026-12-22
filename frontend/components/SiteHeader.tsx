@@ -9,6 +9,7 @@ import { modes } from "@/lib/modes";
 import { cue, isMuted, setMuted } from "@/lib/sound";
 
 const YOU = [
+  { href: "/packs", title: "Packs" }, { href: "/cards", title: "My cards" }, { href: "/ultimate", title: "Card list" },
   { href: "/profile", title: "Profile" }, { href: "/hall", title: "Hall of Fame" }, { href: "/leaderboard", title: "Leaderboard" },
   { href: "/history", title: "History" }, { href: "/account", title: "Account" },
 ];

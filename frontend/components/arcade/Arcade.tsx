@@ -37,7 +37,7 @@ function confetti(canvas: HTMLCanvasElement) {
 
 /** Progress strip, banners, confetti and the "Enter for next" key. */
 export default function Arcade() {
-  const { progress: p, reward } = useArcade();
+  const { progress: p, reward, shop } = useArcade();
   const [toasts, setToasts] = useState<string[]>([]);
   useEffect(() => {
     const got = [...(reward?.achievements ?? []).map((a) => `Achievement: ${a}`), ...(reward?.quests ?? []).map((q) => `Quest done: ${q}`)];
@@ -90,6 +90,7 @@ export default function Arcade() {
                 <progress max={3} value={p.quests.filter((q) => !q.weekly && q.value >= q.goal).length} aria-label="Daily quests done" />
               </Link>
             )}
+            {shop && <Link href="/packs" className="hud-coins num"><Icon name="coin" /> {shop.coins}<span className="hud-title"> coins</span><span className="sr-only"> coins, open packs</span></Link>}
             <button type="button" className="hud-buzz" aria-pressed={!noBuzz} onClick={() => { setHapticsOff(!noBuzz); setNoBuzz(!noBuzz); }}>Vibrate</button>
           </div>
         </section>

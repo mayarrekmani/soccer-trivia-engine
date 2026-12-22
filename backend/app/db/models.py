@@ -3,7 +3,19 @@ from datetime import date, datetime
 from decimal import Decimal
 from typing import Any
 
-from sqlalchemy import CheckConstraint, Date, DateTime, ForeignKey, Index, Numeric, String, func
+from sqlalchemy import (
+    BigInteger,
+    CheckConstraint,
+    Date,
+    DateTime,
+    ForeignKey,
+    Identity,
+    Index,
+    Numeric,
+    String,
+    UniqueConstraint,
+    func,
+)
 from sqlalchemy.dialects.postgresql import JSONB
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
 
@@ -191,4 +203,75 @@ class XpAward(Base):
     mode: Mapped[str]
     xp: Mapped[int]
     correct: Mapped[int]
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+
+class Card(Base):
+    """One collectible version of a player, loaded from backend/catalogue/cards.json."""
+
+    __tablename__ = "cards"
+    card_id: Mapped[str] = mapped_column(primary_key=True)  # permanent, never deleted
+    player_id: Mapped[int] = mapped_column(ForeignKey("players.player_id"), index=True)
+    display_name: Mapped[str]
+    position: Mapped[str] = mapped_column(String(2))
+    team_at_edition: Mapped[int | None] = mapped_column(ForeignKey("clubs.club_id"))
+    card_series: Mapped[str] = mapped_column(String(12))  # Base, Peak Season, Legend, Special
+    season_year: Mapped[int | None]
+    overall_rating: Mapped[int]
+    rating_source: Mapped[str] = mapped_column(String(16))
+    rating_formula_version: Mapped[str] = mapped_column(String(8))
+    source_reference: Mapped[str]
+    rarity: Mapped[str] = mapped_column(String(10))
+    artwork_key: Mapped[str]
+    attributes: Mapped[list[Any]] = mapped_column(JSONB)
+    inputs: Mapped[dict[str, Any]] = mapped_column(JSONB)
+
+
+class CardInventory(Base):
+    """A card a player owns: quantity, and where the first copy came from."""
+
+    __tablename__ = "card_inventory"
+    __table_args__ = (
+        CheckConstraint("quantity >= 1", name="ck_inventory_quantity"),
+        CheckConstraint("level BETWEEN 0 AND 3", name="ck_inventory_level"),
+    )
+    progress_id: Mapped[uuid.UUID] = mapped_column(
+        ForeignKey("player_progress.id"), primary_key=True
+    )
+    card_id: Mapped[str] = mapped_column(ForeignKey("cards.card_id"), primary_key=True)
+    quantity: Mapped[int] = mapped_column(default=1, server_default="1")
+    source: Mapped[str] = mapped_column(String(16))  # starter, pack, goal
+    level: Mapped[int] = mapped_column(default=0, server_default="0")  # upgrades
+    acquired_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now()
+    )
+
+
+class WalletEntry(Base):
+    """One coin movement. The balance is the sum of a player's rows; nothing is ever edited."""
+
+    __tablename__ = "wallet_ledger"
+    __table_args__ = (
+        UniqueConstraint("progress_id", "reason", "ref", name="uq_wallet_ref"),
+        Index("ix_wallet_progress_day", "progress_id", "day"),
+    )
+    id: Mapped[int] = mapped_column(BigInteger, Identity(), primary_key=True)
+    progress_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("player_progress.id"))
+    amount: Mapped[int]
+    reason: Mapped[str] = mapped_column(String(16))
+    ref: Mapped[str] = mapped_column(String(64))
+    day: Mapped[date] = mapped_column(Date)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+
+class PackOpening(Base):
+    """A pack opened with this idempotency key; a replay returns it instead of charging again."""
+
+    __tablename__ = "pack_openings"
+    progress_id: Mapped[uuid.UUID] = mapped_column(
+        ForeignKey("player_progress.id"), primary_key=True
+    )
+    idem_key: Mapped[str] = mapped_column(String(64), primary_key=True)
+    pack: Mapped[str] = mapped_column(String(16))
+    card_ids: Mapped[list[str]] = mapped_column(JSONB)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())

@@ -12,8 +12,7 @@ Progression (S5):
 - Day streak: every 7 days played earns a freeze (at most 3); a missed day spends one.
 - Quests: three daily (150 XP each) and one weekly (600 XP). Achievement rarity shows from 20 players.
 - Avatar parts unlock at levels 2-10, then every third level; five come from achievements.
-- Coins and packs arrive in S6: coins 20% of XP with a daily cap of 1,500, packs Starter 0,
-  Standard 100, Premium 300, Legend 500.
+- Coins: 20% of the XP the server paid for a round, at most 1,500 a day.
 
 Other numbers:
 - Endless: 3 lives, +0.25 points multiplier per correct answer (at most x5), medium from step 3,
@@ -29,3 +28,24 @@ Soccer specifics:
 - Fame tiers: Easy top 300, Medium next 900, Hard the rest.
 - Positions: GK, CB, FB, DM, CM, AM, W, ST. Squad slots: GK, DEF, DEF, MID, MID, FWD, FWD, FLEX (outfield).
 - Wheel: clubs, countries, leagues, last-name letters, decades, positions, name themes, jersey ranges; spin at most 2.5 s.
+
+Cards (S6):
+- Cards come only from packs. Rarity follows the rating: Common below 81, Uncommon 81, Rare 87, Elite 92, Iconic 96.
+
+| Pack | Price | Cards | First card | Odds per card (C / U / R / E / I, %) |
+|---|---|---|---|---|
+| Starter (once, free) | 0 | 5 | | fixed: 3 Common, 1 Uncommon, 1 Rare |
+| Standard | 100 | 3 | Uncommon+ | 60 / 28 / 9 / 2.5 / 0.5 |
+| Premium | 300 | 5 | Rare+ | 35 / 35 / 22 / 6.5 / 1.5 |
+| Legend Series (Legend cards) | 500 | 3 | Elite+ | 0 / 0 / 60 / 32 / 8 |
+
+- Duplicates convert by choice into training points (10, 20, 40, 80, 160 by rarity). Upgrades 1-3 cost
+  40/80/160 points and 50/100/200 coins, +1 shown rating each, never above 99. Every 5 levels pays
+  100 coins, every 25 different cards an unopened Standard pack, a full album page 5 coins per slot.
+- Card bonus: naming a player you own pays 5/10/15/20/30 XP by rarity, at most 60 a round and 300 a day.
+- Rating v1: up to six stored stats per position as percentiles. Overall = 55 + round(44 x m^2.5), where
+  m = 0.40 x season (or career) mean percentile + 0.35 x career volume + 0.25 x fame squared. The data has
+  no saves, tackles or clean sheets, so goalkeepers and defenders rest on games, minutes, caps and value.
+- Series: Base (active: a season in the newest two), Peak Season, Legend (no top-five season lately,
+  career 90+), Special (30+ league goals or 18+ assists in a season). Every Easy-tier player has a card.
+  A Hard-tier player is capped at 84. A rebuild (`python -m catalogue`) keeps card IDs.

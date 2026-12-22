@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useId, useRef, useState } from "react";
 import { api, type Answer, type Hit } from "@/lib/api";
+import { useOwned } from "@/lib/useOwned";
 
 /** Accessible combobox (ARIA 1.2 list autocomplete). Enter submits the highlighted player, or the typed text. */
 export default function AnswerInput({ onSubmit, busy, label = "Your answer", search = api.search, min = 2 }: {
@@ -14,6 +15,7 @@ export default function AnswerInput({ onSubmit, busy, label = "Your answer", sea
   const [active, setActive] = useState(-1);
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
   const abort = useRef<AbortController>(undefined);
+  const owned = useOwned(hits.length > 0);
   const stop = () => { clearTimeout(timer.current); abort.current?.abort(); };
   useEffect(() => stop, []);
 
@@ -54,7 +56,7 @@ export default function AnswerInput({ onSubmit, busy, label = "Your answer", sea
           <ul id={`${id}-list`} role="listbox" aria-label="Matching players" hidden={!show}>
             {hits.map((h, i) => (
               <li key={h.player_id} id={`${id}-o${i}`} role="option" aria-selected={i === active} onMouseDown={(e) => { e.preventDefault(); pick(h); }}>
-                <span>{h.name}</span><span className="small">{h.position}, {h.first_season}-{h.last_season + 1}</span>
+                <span>{h.name}{owned.has(h.player_id) && <span className="has-card small">Card</span>}</span><span className="small">{h.position}, {h.first_season}-{h.last_season + 1}</span>
               </li>
             ))}
           </ul>

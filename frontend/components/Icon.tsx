@@ -15,6 +15,7 @@ const paths = {
   warning: "M12 4l10 17H2zM12 10v5M12 18v.5",
   spinner: "M12 3a9 9 0 019 9",
   menu: "M4 7h16M4 12h16M4 17h16",
+  coin: "M12 3a9 9 0 100 18 9 9 0 000-18zM12 8v8",
 } as const;
 export type IconName = keyof typeof paths;
 

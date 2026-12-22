@@ -2,7 +2,7 @@
 
 import uuid
 from datetime import date, timedelta
-from typing import Annotated
+from typing import Annotated, Any
 
 from fastapi import APIRouter, Depends, Header, HTTPException
 from pydantic import BaseModel
@@ -27,7 +27,7 @@ from app.db.models import (
 from app.engine import avatar, clock, progress, quests, rounds
 from app.engine import daily as calendar
 from app.engine import tuning as t
-from app.soccer import completion, daily, dreamteam
+from app.soccer import cardbonus, completion, daily, dreamteam, inventory, packs
 
 router = APIRouter(prefix="/progress")
 
@@ -76,12 +76,12 @@ class Reward(BaseModel):
     level_up: bool
     progress: Snapshot
     achievements: list[str] = []  # just earned, by title
-    card_bonus: list[CardBonus] = []  # cards, coins and packs: empty until they exist
+    card_bonus: list[CardBonus] = []  # for named players whose card is owned
     quests: list[str] = []  # just finished
-    coins: int = 0
-    coins_left: int | None = None
+    coins: int = 0  # paid for this round
+    coins_left: int | None = None  # of today's cap
     coins_total: int | None = None
-    pack_price: int | None = None
+    pack_price: int | None = None  # of a Standard pack
 
 
 def snapshot(state: progress.State) -> Snapshot:
@@ -269,7 +269,18 @@ def claim(body: s.RevealIn, db: Db, user: User, x_player: Anon = None) -> Reward
         row.state, earned, finished = quests.apply(row.state, event, today, quests.ALL)
     else:
         row.state = quests.broke(row.state)
+    bonus: list[dict[str, Any]] = []
+    if correct:
+        db.flush()
+        bonus = cardbonus.award(db, row, q, today)
+    coins = packs.earn(db, row.id, xp, str(q.id), today)
+    db.flush()
     out = Reward(
+        coins=coins,
+        coins_left=packs.left_today(db, row.id, today),
+        coins_total=packs.balance(db, row.id),
+        pack_price=t.PACKS["standard"]["price"],
+        card_bonus=[CardBonus.model_validate(b) for b in bonus],
         achievements=[quests.FLAT[a][1] for a in earned],
         quests=finished,
         xp=xp,
@@ -336,7 +347,18 @@ def import_local(
     if mine.state.get("imported"):
         raise HTTPException(409, "this account has already imported progress")
     db.execute(update(XpAward).where(XpAward.progress_id == other.id).values(progress_id=mine.id))
-    mine.state = progress.merge(mine.state, other.state) | {"imported": True}
+    inventory.move(db, other.id, mine.id)
+    packs.move(db, other.id, mine.id)
+    used = mine.state.get("used", {})
+    for card, n in other.state.get("used", {}).items():
+        used = used | {card: used.get(card, 0) + n}
+    mine.state = progress.merge(mine.state, other.state) | {
+        "imported": True,
+        "starter": bool(mine.state.get("starter") or other.state.get("starter")),
+        "waiting": sorted({*mine.state.get("waiting", []), *other.state.get("waiting", [])}),
+        "training": mine.state.get("training", 0) + other.state.get("training", 0),
+        "used": used,
+    }
     other.state = other.state | {"merged": True}
     out = snapshot(mine.state)
     db.commit()

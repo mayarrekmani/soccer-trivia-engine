@@ -20,10 +20,13 @@ from app.api import (
     grid,
     meta,
     milestones,
+    packs,
     photo,
     progress,
     quests,
     reference,
+    ultimate,
+    upgrades,
 )
 from app.config import settings
 from app.db.session import get_session
@@ -53,6 +56,9 @@ for module in (
     progress,
     avatar,
     quests,
+    ultimate,
+    packs,
+    upgrades,
 ):
     app.include_router(module.router)
 app.include_router(accounts.public)

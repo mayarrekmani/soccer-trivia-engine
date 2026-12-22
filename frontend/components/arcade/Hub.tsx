@@ -13,7 +13,7 @@ const RANDOM = ["/who", "/detective", "/connections", "/milestones"];
 
 /** The player's part of the home page: play, level, streaks, quests, and the eight modes. */
 export default function Hub() {
-  const { progress: p } = useArcade();
+  const { progress: p, shop } = useArcade();
   const router = useRouter();
   const [daily, setDaily] = useState<number | null>(null); // rounds done today
   const [recent, setRecent] = useState<string[]>([]);
@@ -31,6 +31,7 @@ export default function Hub() {
   return (
     <>
       <section className="card" aria-label="Your game">
+        {shop?.waiting?.some((w) => w.id === "starter") && <p><Link href="/packs">Open your first pack!</Link> A free Starter pack is waiting.</p>}
         <button type="button" className="btn play-random" onClick={play}>Play random</button>
         <DifficultyPicker />
         {daily !== null && <p><Link href="/daily">Daily Challenge</Link>: {daily} of 3 rounds done today.</p>}

@@ -18,12 +18,15 @@ from sqlalchemy.orm import Session
 from app.db.models import (
     Account,
     AccountSession,
+    CardInventory,
     GameSession,
+    PackOpening,
     PlayerProgress,
     Question,
     SessionOwner,
     UserAnswer,
     UserStats,
+    WalletEntry,
     XpAward,
 )
 from app.engine import clock
@@ -139,6 +142,7 @@ def delete_account(db: Session, user: Account) -> None:
     db.execute(delete(GameSession).where(GameSession.id.in_(ids)))
     db.execute(delete(AccountSession).where(AccountSession.account_id == user.id))
     mine = select(PlayerProgress.id).where(PlayerProgress.account_id == user.id)
-    db.execute(delete(XpAward).where(XpAward.progress_id.in_(mine)))
+    for table in (XpAward, CardInventory, WalletEntry, PackOpening):
+        db.execute(delete(table).where(table.progress_id.in_(mine)))
     db.execute(delete(PlayerProgress).where(PlayerProgress.account_id == user.id))
     db.execute(delete(Account).where(Account.id == user.id))

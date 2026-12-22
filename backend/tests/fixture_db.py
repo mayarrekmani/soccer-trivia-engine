@@ -3,11 +3,15 @@
 import csv
 import tempfile
 from pathlib import Path
+from typing import Any
 
 from sqlalchemy import create_engine, make_url, text
-from sqlalchemy.engine import Engine
+from sqlalchemy.engine import Connection, Engine
+from sqlalchemy.orm import Session
 
-from app.db.models import Base
+from app.db.models import Base, Card
+from app.engine import tuning as t
+from catalogue import build as catalogue
 from ingest.load import load
 from ingest.transform import transform
 from tests.fixture import raw
@@ -33,6 +37,17 @@ def _csv(path: Path, rows: list[dict[str, object]]) -> Path:
     return path
 
 
+def cards(conn: Connection) -> list[dict[str, Any]]:
+    """The fixture's own catalogue, with all rarities and some Legends so every pack opens."""
+    out = catalogue.build(conn)
+    for n, c in enumerate(out):
+        i = n % len(t.RARITIES)
+        c["overall_rating"], c["rarity"] = max(60, t.RARITY_FLOORS[i]), t.RARITIES[i]
+        if i >= 2 and n % 2:
+            c["card_series"] = "Legend"
+    return out
+
+
 def build(url: str, name: str) -> Engine:
     engine = empty(url, name)
     Base.metadata.create_all(engine)
@@ -56,5 +71,7 @@ def build(url: str, name: str) -> Engine:
                 for p in ids
             ],
         )  # fmt: skip
-        load(engine, tables, "fixture", fame, photos)
+        load(engine, tables, "fixture", fame, photos, Path(tmp) / "no-cards.json")
+    with Session(engine) as s, s.begin():
+        s.add_all(Card(**c) for c in cards(s.connection()))
     return engine

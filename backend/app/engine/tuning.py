@@ -1,5 +1,7 @@
 """Tuning numbers. docs/game-design.md explains them; change both together."""
 
+from typing import Any
+
 from app.engine.scoring import MULTIPLIER as DIFFICULTY
 
 __all__ = ["DIFFICULTY"]
@@ -67,3 +69,48 @@ GRADES = ((97, "A+"), (90, "A"), (80, "B"), (65, "C"), (50, "D"), (0, "F"))
 COMMON_LETTER = 0.04  # easy: only letters at least this share of players have
 # a player's score: per appearance 1; goalkeepers and defenders also 1 per 90 minutes
 GOAL_VALUE, ASSIST_VALUE = 3, 2
+
+# cards (R453, R454): docs/game-design.md
+RATING_VERSION = "v1"
+RATING_BASE, RATING_SPAN = 55, 44  # overall = base + span x weighted mean
+RATING_WEIGHTS = (0.40, 0.35, 0.25)  # season or career percentile, career volume, fame squared
+RATING_CURVE = 2.5  # spreads the stars apart: the mean of an Easy player sits close to 1
+CAREER_FULL = 0.98  # a career stat at this quantile of the position counts as all of it
+RARITIES = ("Common", "Uncommon", "Rare", "Elite", "Iconic")
+RARITY_FLOORS = (0, 81, 87, 92, 96)  # rating needed for each of RARITIES
+HARD_TIER_CAP = 84  # a Hard-tier player is never a Legend or an Iconic card
+LEGEND_MIN = 90  # an inactive player whose career rates at least this is a Legend
+CARD_MIN_GAMES = 10  # a season counts toward the percentile pool from this many games
+ACTIVE_SEASONS = 2  # a season among the newest this many gets a Base card
+CATALOGUE_DOUBLE = 12  # the most famous active players also get a Peak Season card
+SPECIAL_GOALS, SPECIAL_ASSISTS = 30, 18  # a league season this good gets a Special card
+
+# starter pack, as (rarity, copies); positions are spread
+STARTER = (("Common", 3), ("Uncommon", 1), ("Rare", 1))
+
+# card-use bonus (R455): XP for naming a player you own a card of, by the best rarity owned
+CARD_BONUS = dict(zip(RARITIES, (5, 10, 15, 20, 30), strict=True))
+CARD_BONUS_ROUND_CAP, CARD_BONUS_DAILY_CAP = 60, 300
+
+# coins and packs (R450-R452): coins are a share of the XP the server paid, capped per day
+COIN_RATE = 0.2
+COIN_DAILY_CAP = 1_500
+# name -> price, cards, the rarity the first card is at least, odds per rarity (RARITIES order,
+# percent), and the series the cards come from (None = all). Starter is not for sale.
+PACKS: dict[str, dict[str, Any]] = {
+    "standard": {"title": "Standard", "price": 100, "size": 3, "min": "Uncommon",
+                 "odds": (60, 28, 9, 2.5, 0.5), "series": None},
+    "premium": {"title": "Premium", "price": 300, "size": 5, "min": "Rare",
+                "odds": (35, 35, 22, 6.5, 1.5), "series": None},
+    "legend": {"title": "Legend Series", "price": 500, "size": 3, "min": "Elite",
+               "odds": (0, 0, 60, 32, 8), "series": "Legend"},
+}  # fmt: skip
+
+# duplicates and upgrades (R455)
+TRAINING_POINTS = (10, 20, 40, 80, 160)  # one converted duplicate, by RARITIES order
+UPGRADE_POINTS = (40, 80, 160)  # to level 1, 2, 3
+UPGRADE_COINS = (50, 100, 200)
+MAX_RATING = 99
+GOAL_LEVELS, GOAL_LEVEL_COINS = 5, 100  # every 5 levels across all cards
+ALBUM_PAGE, ALBUM_SLOT_COINS = 12, 5  # slots per album page; a finished page pays per slot
+GOAL_UNIQUE, GOAL_UNIQUE_PACK = 25, "standard"  # every 25 different cards

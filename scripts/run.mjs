@@ -55,10 +55,10 @@ const parts = {
     ["npm run lint", frontend],
   ],
   typecheck: () => [
-    [cmd(py, "-m", "mypy", "app", "ingest", "fame", "photos"), backend],
+    [cmd(py, "-m", "mypy", "app", "ingest", "fame", "photos", "catalogue"), backend],
     ["npm run typecheck", frontend],
   ],
-  test: () => [[cmd(py, "-m", "pytest", "-q", "-n", "4", "--cov=app", "--cov=ingest", "--cov=fame", "--cov=photos", "--cov-report=term:skip-covered"), backend]],
+  test: () => [[cmd(py, "-m", "pytest", "-q", "-n", "4", "--cov=app", "--cov=ingest", "--cov=fame", "--cov=photos", "--cov=catalogue", "--cov-report=term:skip-covered"), backend]],
   build: () => [["npm run build", frontend]],
   e2e: () => [["npm run e2e", frontend]],
 };

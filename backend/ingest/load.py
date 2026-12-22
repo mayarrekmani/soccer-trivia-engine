@@ -2,6 +2,7 @@
 deleted, so anything a visitor owns keeps pointing at them."""
 
 import csv
+import json
 from pathlib import Path
 from typing import Any
 
@@ -13,6 +14,7 @@ from sqlalchemy.orm import Session
 
 from app.db.models import (
     Base,
+    Card,
     Club,
     DataImport,
     Player,
@@ -25,6 +27,7 @@ from app.db.models import (
 BACKEND = Path(__file__).resolve().parents[1]
 FAME = BACKEND / "fame" / "fame.csv"
 PHOTOS = BACKEND / "photos" / "photos.csv"
+CARDS = BACKEND / "catalogue" / "cards.json"
 BATCH = 2000
 
 
@@ -56,12 +59,26 @@ def _csv(path: Path, players: set[int]) -> list[dict[str, Any]]:
         return [dict(r) for r in csv.DictReader(f) if int(r["player_id"]) in players]
 
 
+def load_cards(s: Session, path: Path, players: set[int], clubs: set[int]) -> None:
+    """The committed catalogue. Cards are permanent: added or re-rated, never removed."""
+    if not path.exists():
+        return
+    cards = [
+        c
+        for c in json.loads(path.read_text(encoding="utf-8"))
+        if c["player_id"] in players and c["team_at_edition"] in clubs
+    ]
+    if cards:
+        _write(s, Card, cards, update=True)
+
+
 def load(
     engine: Engine,
     tables: dict[str, pd.DataFrame],
     source: str,
     fame: Path = FAME,
     photos: Path = PHOTOS,
+    cards: Path = CARDS,
 ) -> dict[str, int]:
     players = {int(i) for i in tables["players"].player_id}
     with Session(engine) as s, s.begin():
@@ -78,6 +95,7 @@ def load(
         for table, rows in extra.items():
             if rows:
                 _write(s, table, rows)
+        load_cards(s, cards, players, {int(i) for i in tables["clubs"].club_id})
         counts = {name: len(df) for name, df in tables.items()}
         counts |= {table.__tablename__: len(rows) for table, rows in extra.items()}
         s.add(DataImport(source=source, row_count=counts["players"]))
