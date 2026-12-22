@@ -9,6 +9,8 @@ from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.orm import Session
 
 from app.api import (
+    accounts,
+    avatar,
     connections,
     daily,
     detective,
@@ -19,6 +21,8 @@ from app.api import (
     meta,
     milestones,
     photo,
+    progress,
+    quests,
     reference,
 )
 from app.config import settings
@@ -45,8 +49,13 @@ for module in (
     milestones,
     reference,
     photo,
+    accounts,
+    progress,
+    avatar,
+    quests,
 ):
     app.include_router(module.router)
+app.include_router(accounts.public)
 
 
 @app.exception_handler(RequestValidationError)

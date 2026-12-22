@@ -15,6 +15,7 @@ from sqlalchemy import func, select, text
 from sqlalchemy.orm import Session
 
 from app.db.models import DataImport
+from app.engine.tuning import ASSIST_VALUE, COMMON_LETTER, GOAL_VALUE
 from app.soccer import connections, grid
 from app.soccer.names import normalize
 from app.soccer.players import LEAGUES
@@ -40,7 +41,6 @@ TAGS = {  # wedge tag and colour group per type
     "letter": ("LAST", "letter"), "decade": ("DECADE", "era"), "position": ("PLAYS", "position"),
     "theme": ("WORD", "name"), "shirts": ("SHIRT", "jersey"),
 }  # fmt: skip
-COMMON_LETTER = 0.04  # easy: only letters at least this share of players have
 _CLUB_WORDS = re.compile(
     r"\b(Football Club|1\. Fußballclub|Società Sportiva|Associazione (Sportiva|Calcio)|"
     r"Futbol Club|Club de Fútbol|Calcio|(?<!1\.)FC|CF|AFC|SC|AC)\b|S\.p\.A\."
@@ -86,7 +86,7 @@ def roster(db: Session) -> Roster:
         if position in ("GK", "CB", "FB"):
             value = apps + minutes / 90
         else:
-            value = apps + 3 * goals + 2 * assists
+            value = apps + GOAL_VALUE * goals + ASSIST_VALUE * assists
         norm = normalize(name)
         words = norm.split() or [""]
         keys = {k for k in member[pid] if not k.startswith("number:")}

@@ -3,9 +3,9 @@ import { useEffect, useRef } from "react";
 import type { Credit, Level, Stats } from "@/lib/api";
 import Icon from "./Icon";
 
-export function ErrorPanel({ error }: { error: Error | null }) {
+export function ErrorPanel({ error, onRetry }: { error: Error | null; onRetry?: () => void }) {
   if (!error) return null;
-  return <div className="error" role="alert"><Icon name="warning" /><p>{error.message}</p></div>;
+  return <div className="error" role="alert"><Icon name="warning" /><p>{error.message}</p>{onRetry && <button type="button" className="btn" onClick={onRetry}>Try again</button>}</div>;
 }
 
 /** `streak` is off for the grid, which does not keep one. */

@@ -7,8 +7,8 @@ from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel
 
 from app.api import schemas as s
-from app.api.deps import Db
-from app.api.game import _challenge, _locked, _session
+from app.api.deps import Db, User
+from app.api.game import _challenge, _locked, _new_session, _playable
 from app.engine import rounds
 from app.engine.scoring import MULTIPLIER
 from app.soccer import detective, players
@@ -29,15 +29,15 @@ class ClueOut(BaseModel):
 
 
 @router.post("/start", response_model=s.Challenge, status_code=201)
-def start(body: StartIn, db: Db) -> s.Challenge:
+def start(body: StartIn, db: Db, user: User) -> s.Challenge:
     if body.session_id:
-        sess = _session(db, body.session_id, MODE)
+        sess = _playable(db, body.session_id, user, MODE)
     else:
-        sess = rounds.create_session(
+        sess = _new_session(
             db,
-            MODE,
             {"mode": MODE, "difficulty": "medium", "round_type": "single",
              "time_limit_seconds": 60},
+            user,
         )  # fmt: skip
     want = body.difficulty or sess.settings["difficulty"]
     sess.settings = sess.settings | {"difficulty": want}  # the next round keeps it

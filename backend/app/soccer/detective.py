@@ -8,11 +8,13 @@ from sqlalchemy.orm import Session
 
 from app.db.models import GameSession, Player, PlayerPhoto, Question, SeasonStats
 from app.engine import rounds
+from app.engine import tuning as t
 from app.soccer import players
 from app.soccer.names import names_player
 from app.soccer.players import FIRST_SEASON, season_label
 
-BASE, CLUE_COST, WRONG_COST, FLOOR, MAX_WRONG = 100, 15, 10, 10, 5
+BASE, FLOOR = t.CLUE_BASE, t.CLUE_FLOOR
+CLUE_COST, WRONG_COST, MAX_WRONG = t.CLUE_COST, t.WRONG_COST, t.MAX_WRONG
 POSITION_NAMES = {
     "GK": "Goalkeeper", "CB": "Centre-back", "FB": "Full-back", "DM": "Defensive midfielder",
     "CM": "Central midfielder", "AM": "Attacking midfielder", "W": "Winger", "ST": "Striker",

@@ -6,6 +6,15 @@ from zoneinfo import ZoneInfo
 NEW_YORK = ZoneInfo("America/New_York")
 
 
+def streak(played: set[date], today: date) -> int:
+    """Consecutive days ending today, or yesterday while today is still to be played."""
+    day = today if today in played else today - timedelta(days=1)
+    n = 0
+    while day in played:
+        n, day = n + 1, day - timedelta(days=1)
+    return n
+
+
 def puzzle_date(now: datetime) -> date:
     return now.astimezone(NEW_YORK).date()
 

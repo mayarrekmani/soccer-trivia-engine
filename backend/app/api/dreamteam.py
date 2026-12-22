@@ -9,8 +9,8 @@ from sqlalchemy import delete, select
 from sqlalchemy.orm import Session
 
 from app.api import schemas as s
-from app.api.deps import Db
-from app.api.game import _locked, _session
+from app.api.deps import Db, User
+from app.api.game import _locked, _new_session, _playable
 from app.db.models import Player, Question, UserAnswer
 from app.engine import clock, rounds
 from app.soccer import dreamteam as dt
@@ -153,15 +153,15 @@ def _open(db: Session, challenge_id: uuid.UUID) -> Question:
 
 
 @router.post("/spin/start", response_model=SpinState, status_code=201)
-def spin_start(body: SpinIn, db: Db) -> SpinState:
+def spin_start(body: SpinIn, db: Db, user: User) -> SpinState:
     if body.session_id:
-        sess = _session(db, body.session_id, MODE)
+        sess = _playable(db, body.session_id, user, MODE)
     else:
-        sess = rounds.create_session(
+        sess = _new_session(
             db,
-            MODE,
             {"mode": MODE, "difficulty": "medium", "round_type": "single",
              "time_limit_seconds": 60},
+            user,
         )  # fmt: skip
     payload = {
         "public": {"prompt": "Dream Team spin draft", "difficulty": body.difficulty or "medium"},

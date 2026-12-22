@@ -3,7 +3,7 @@ from datetime import date, datetime
 from decimal import Decimal
 from typing import Any
 
-from sqlalchemy import CheckConstraint, Date, DateTime, ForeignKey, Numeric, String, func
+from sqlalchemy import CheckConstraint, Date, DateTime, ForeignKey, Index, Numeric, String, func
 from sqlalchemy.dialects.postgresql import JSONB
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
 
@@ -141,3 +141,54 @@ class DailyPuzzle(Base):
     __tablename__ = "daily_puzzles"
     day: Mapped[date] = mapped_column(Date, primary_key=True)
     payload: Mapped[dict[str, Any]] = mapped_column(JSONB)
+
+
+class Account(Base):
+    """A username and a password hash. No email or other personal data."""
+
+    __tablename__ = "accounts"
+    id: Mapped[uuid.UUID] = mapped_column(primary_key=True)
+    username: Mapped[str] = mapped_column(String(20))
+    skeleton: Mapped[str] = mapped_column(String(20), unique=True)  # refuses look-alike names
+    password_hash: Mapped[str]
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+
+class AccountSession(Base):
+    __tablename__ = "account_sessions"
+    token_hash: Mapped[str] = mapped_column(String(64), primary_key=True)
+    account_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("accounts.id"), index=True)
+    csrf: Mapped[str]
+    expires_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+
+
+class SessionOwner(Base):
+    """Which account a game session was started by."""
+
+    __tablename__ = "session_owners"
+    session_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("game_sessions.id"), primary_key=True)
+    account_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("accounts.id"), index=True)
+
+
+class PlayerProgress(Base):
+    """XP and records. `id` is the anonymous browser's secret; account rows never reveal theirs."""
+
+    __tablename__ = "player_progress"
+    id: Mapped[uuid.UUID] = mapped_column(primary_key=True)
+    account_id: Mapped[uuid.UUID | None] = mapped_column(ForeignKey("accounts.id"), unique=True)
+    state: Mapped[dict[str, Any]] = mapped_column(JSONB)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+
+class XpAward(Base):
+    """One per paid round: the primary key stops replays, the rows drive caps."""
+
+    __tablename__ = "xp_awards"
+    __table_args__ = (Index("ix_xp_awards_progress_day", "progress_id", "day"),)
+    question_id: Mapped[uuid.UUID] = mapped_column(primary_key=True)
+    progress_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("player_progress.id"))
+    day: Mapped[date] = mapped_column(Date)
+    mode: Mapped[str]
+    xp: Mapped[int]
+    correct: Mapped[int]
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())

@@ -1,16 +1,18 @@
 "use client";
 import { useState } from "react";
+import RewardSlot from "@/components/arcade/RewardSlot";
 import AnswerInput from "@/components/AnswerInput";
 import { ErrorPanel, FocusHeading, Scorebar, Setup } from "@/components/Game";
-import { api, startRound, type Answer, type Grid, type Level } from "@/lib/api";
+import { api, startRound, type Answer, type Grid } from "@/lib/api";
 import { cue } from "@/lib/sound";
+import { useLevel } from "@/lib/useLevel";
 import { useAction } from "@/lib/useRound";
 
 // on a phone the answer box opens below the board
 const inView = (el: HTMLElement | null) => el?.scrollIntoView({ block: "nearest" });
 
 export default function GridPage() {
-  const [level, setLevel] = useState<Level>("medium");
+  const [level, setLevel] = useLevel();
   const [grid, setGrid] = useState<Grid | null>(null);
   const [at, setAt] = useState<[number, number] | null>(null);
   const { busy, error, act } = useAction();
@@ -71,8 +73,9 @@ export default function GridPage() {
           {grid.over && (
             <section className="card over" aria-label="Round over">
               <FocusHeading>Round over</FocusHeading>
+              <RewardSlot id={grid.challenge_id} />
               <div className="row">
-                <button type="button" className="btn" onClick={start} disabled={busy}>New grid</button>
+                <button type="button" className="btn" data-next onClick={start} disabled={busy}>New grid</button>
                 <button type="button" className="btn ghost" onClick={() => setGrid(null)}>Change difficulty</button>
               </div>
               {missed.length > 0 && <h3>Some who fit</h3>}

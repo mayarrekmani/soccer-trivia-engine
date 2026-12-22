@@ -1,11 +1,12 @@
 from typing import Annotated, Any
 
 from fastapi import APIRouter, Query
+from pydantic import BaseModel
 from sqlalchemy import select
 
 from app.api import schemas as s
 from app.api.deps import Db
-from app.db.models import Player
+from app.db.models import Club, Player
 from app.soccer import names
 
 router = APIRouter()
@@ -22,3 +23,19 @@ def search(db: Db, q: Annotated[s.Clean, Query(min_length=2)]) -> list[dict[str,
         }
         for i in ids
     ]  # fmt: skip
+
+
+class TeamOut(BaseModel):
+    team_id: str
+    name: str
+    nickname: str | None = None
+    logo_url: str | None = None  # no badges, kits or club colours
+    color: str | None = None
+    color2: str | None = None
+
+
+@router.get("/teams", response_model=list[TeamOut])
+def teams(db: Db) -> list[TeamOut]:
+    """The clubs a favorite club is picked from: every club of the five leagues."""
+    found = db.scalars(select(Club).where(Club.league.is_not(None)).order_by(Club.name))
+    return [TeamOut(team_id=str(c.club_id), name=c.name) for c in found]

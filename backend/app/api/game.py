@@ -5,9 +5,10 @@ from typing import Any, get_args
 from fastapi import APIRouter, HTTPException
 from sqlalchemy.orm import Session
 
+from app.accounts import service as accounts
 from app.api import schemas as s
-from app.api.deps import Db
-from app.db.models import GameSession, Player, Question
+from app.api.deps import Db, User
+from app.db.models import Account, GameSession, Player, Question
 from app.engine import clock, rounds
 from app.engine import tuning as t
 from app.engine.scoring import BASE, MULTIPLIER, endless_multiplier
@@ -75,6 +76,22 @@ def _session(db: Session, session_id: uuid.UUID, mode: str | None = None) -> Gam
     return sess
 
 
+def _playable(
+    db: Session, session_id: uuid.UUID, user: Account | None, mode: str | None = None
+) -> GameSession:
+    """A session this request may add rounds to; 404 makes the browser start a fresh one."""
+    sess = _session(db, session_id, mode)
+    if not accounts.may_play(db, sess.id, user):
+        raise HTTPException(404, "unknown session")
+    return sess
+
+
+def _new_session(db: Session, st: dict[str, Any], user: Account | None) -> GameSession:
+    sess = rounds.create_session(db, st["mode"], st)
+    accounts.own(db, sess.id, user)
+    return sess
+
+
 def _generate(db: Session, sess: GameSession, over: s.SettingsIn) -> s.Challenge:
     st = _resolve(sess.settings, over)
     sess.settings = st
@@ -102,14 +119,9 @@ def _generate(db: Session, sess: GameSession, over: s.SettingsIn) -> s.Challenge
     return out
 
 
-def _create(db: Session, body: s.SettingsIn) -> GameSession:
-    st = _resolve({}, body)
-    return rounds.create_session(db, st["mode"], st)
-
-
 @router.post("/session", response_model=s.SessionOut, status_code=201)
-def create_session(body: s.SettingsIn, db: Db) -> s.SessionOut:
-    sess = _create(db, body)
+def create_session(body: s.SettingsIn, db: Db, user: User) -> s.SessionOut:
+    sess = _new_session(db, _resolve({}, body), user)
     db.commit()
     return s.SessionOut(
         session_id=sess.id, settings=s.SettingsOut(**sess.settings), stats=_stats(db, sess.id)
@@ -130,16 +142,17 @@ def get_session_detail(session_id: uuid.UUID, db: Db) -> s.SessionDetail:
 
 
 @router.post("/generate", response_model=s.Challenge, status_code=201)
-def generate(body: s.GenerateIn, db: Db) -> s.Challenge:
+def generate(body: s.GenerateIn, db: Db, user: User) -> s.Challenge:
     if body.session_id:
-        sess = _session(db, body.session_id, body.mode or get_args(s.Mode)[0])
+        sess = _playable(db, body.session_id, user, body.mode or get_args(s.Mode)[0])
         return _generate(db, sess, body)
-    return _generate(db, _create(db, body), s.SettingsIn())
+    return _generate(db, _new_session(db, _resolve({}, body), user), s.SettingsIn())
 
 
 @router.post("/next", response_model=s.Challenge, status_code=201)
-def next_challenge(body: s.NextIn, db: Db) -> s.Challenge:
-    return _generate(db, _session(db, body.session_id, get_args(s.Mode)[0]), s.SettingsIn())
+def next_challenge(body: s.NextIn, db: Db, user: User) -> s.Challenge:
+    sess = _playable(db, body.session_id, user, get_args(s.Mode)[0])
+    return _generate(db, sess, s.SettingsIn())
 
 
 def _locked(db: Session, challenge_id: uuid.UUID) -> Question:

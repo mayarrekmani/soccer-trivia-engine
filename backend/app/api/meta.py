@@ -11,6 +11,11 @@ from app.db.session import get_session
 from app.soccer.players import FIRST_SEASON, LEAGUES, season_label
 
 router = APIRouter()
+# what the web app may show; finished work, so never switched off
+BUILT = (
+    "accounts", "arcade", "avatar", "quests", "difficulty",
+    "connections", "daily", "detective", "dreamteam", "endless", "grid",
+)  # fmt: skip
 
 
 class Meta(BaseModel):
@@ -42,5 +47,5 @@ def meta(session: Annotated[Session, Depends(get_session)]) -> Meta:
         ),
         imported_at=latest.isoformat(),
         players=session.scalar(select(func.count()).select_from(Player)) or 0,
-        features=[f for f in FEATURES if settings.enabled(f)],
+        features=[*BUILT, *(f for f in FEATURES if settings.enabled(f))],
     )

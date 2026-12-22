@@ -36,7 +36,7 @@ export default function Daily() {
       title="Daily Challenge"
       top={state && (
         <>
-          <p>{state.date}. Score <strong>{state.stats?.score ?? 0}</strong>.</p>
+          <p>{state.date}. Score <strong>{state.stats?.score ?? 0}</strong>.{!!state.streak && <> Daily streak <strong>{state.streak}</strong>.</>}</p>
           <ol className="days" aria-label="Today's rounds">
             {state.rounds.map((x, i) => <li key={i} className={x.done ? (x.solved ? "won" : "lost") : ""}>Round {i + 1}<strong>{x.done ? (x.solved ? "Solved" : "Missed") : "To play"}</strong></li>)}
           </ol>
@@ -63,7 +63,7 @@ export default function Daily() {
           )}
         </>
       }
-      actions={<button type="button" className="btn" onClick={r.reset}>Continue</button>}
+      actions={<button type="button" className="btn" data-next onClick={r.reset}>Continue</button>}
     />
   );
 }

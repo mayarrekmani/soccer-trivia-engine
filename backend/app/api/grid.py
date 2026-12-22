@@ -7,8 +7,8 @@ from pydantic import BaseModel, Field
 from sqlalchemy.orm import Session
 
 from app.api import schemas as s
-from app.api.deps import Db
-from app.api.game import _locked, _session, _stats
+from app.api.deps import Db, User
+from app.api.game import _locked, _new_session, _playable, _stats
 from app.db.models import Question, UserAnswer
 from app.engine import clock, rounds
 from app.soccer import grid as g
@@ -96,15 +96,15 @@ def _end(db: Session, q: Question) -> None:
 
 
 @router.post("/start", response_model=GridOut, status_code=201)
-def start(body: StartIn, db: Db) -> GridOut:
+def start(body: StartIn, db: Db, user: User) -> GridOut:
     if body.session_id:
-        sess = _session(db, body.session_id, MODE)
+        sess = _playable(db, body.session_id, user, MODE)
     else:
-        sess = rounds.create_session(
+        sess = _new_session(
             db,
-            MODE,
             {"mode": MODE, "difficulty": "medium", "round_type": "unlimited",
              "time_limit_seconds": 60},
+            user,
         )  # fmt: skip
     level = body.difficulty or "medium"
     try:

@@ -14,11 +14,11 @@ from sqlalchemy import select, text
 from sqlalchemy.orm import Session
 
 from app.db.models import Player
+from app.engine.tuning import GRID_GUESSES, MIN_CELL
 from app.soccer import players
 from app.soccer.players import FIRST_SEASON, LEAGUES
 
-MIN_CELL = 3
-GUESSES = 9
+GUESSES = GRID_GUESSES
 TRIES = 3000
 
 

@@ -55,7 +55,7 @@ main > .wrap, .stack { display: flex; flex-direction: column; gap: var(--s-4); }
 .menu summary { list-style: none; cursor: pointer; }
 .menu summary::-webkit-details-marker { display: none; }
 .menu .nav { position: absolute; right: var(--gutter); top: 100%; z-index: 20; background: var(--chyron); display: flex; flex-direction: column; min-width: 220px; padding: var(--s-2); border-top: 3px solid var(--hl); }
-.nav-wide { display: none; }
+.nav-wide, .nav-you { display: none; }
 @media (min-width: 768px) {
   .brand { font-size: 1.5rem; }
   .bar .wrap { gap: var(--s-2); }
@@ -64,9 +64,9 @@ main > .wrap, .stack { display: flex; flex-direction: column; gap: var(--s-4); }
 @media (min-width: 992px) {
   .bar .wrap { flex-wrap: wrap; padding-top: var(--s-2); }
   .menu { display: none; }
-  .nav-wide { display: block; order: 1; width: 100%; }
-  .nav-wide .nav { display: flex; justify-content: space-between; }
-  .nav-wide .nav a { padding-inline: var(--s-2); }
+  .nav-wide { display: flex; justify-content: space-between; order: 1; width: 100%; }
+  .nav-you { display: flex; font-size: var(--t-small); }
+  .nav-wide a, .nav-you a { padding-inline: var(--s-2); }
 }
 .iconbtn { background: none; border: 2px solid currentColor; color: inherit; width: 44px; height: 44px; display: inline-grid; place-items: center; cursor: pointer; border-radius: 4px; }
 
@@ -177,3 +177,48 @@ table.data .n { text-align: right; }
 .days li { display: flex; flex-direction: column; padding: var(--s-2) var(--s-3); background: var(--surface); border: 2px solid var(--rule); border-radius: 4px; font-size: var(--t-small); }
 .days .won { border-color: var(--ok); } .days .lost { border-color: var(--bad); }
 .scorebug { flex-wrap: wrap; row-gap: var(--s-2); }
+
+/* Progression: the strip under the header, the reward line, the hub and the profile */
+.hud { background: var(--surface); border-bottom: 2px solid var(--rule); }
+.hud .wrap { display: flex; align-items: center; gap: var(--s-3); min-height: 52px; }
+.hud a { color: inherit; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; gap: var(--s-1); white-space: nowrap; }
+.hud-me { justify-content: center; min-width: 44px; }
+.hud-level { font: 800 1.25rem/1 var(--font-display); }
+.hud .xp { flex: 1; max-width: 320px; }
+.hud .icon { vertical-align: -.2em; }
+.hud progress { width: 48px; accent-color: var(--accent); }
+.hud-buzz { margin-left: auto; background: none; border: 2px solid var(--border); border-radius: 4px; color: inherit; font: 600 var(--t-small) var(--font-text); min-height: 44px; padding-inline: var(--s-2); cursor: pointer; }
+.hud-buzz[aria-pressed=false] { text-decoration: line-through; }
+@media (max-width: 599px) { .hud .wrap { gap: var(--s-2); } .hud-title, .hud-day, .hud progress, .hud-me span { display: none; } .hud .xp { min-width: 0; } }
+.num { font-variant-numeric: tabular-nums; }
+.xp { display: block; height: 12px; min-width: 40px; background: var(--rule); border: 2px solid var(--border); border-radius: 2px; overflow: hidden; }
+.xp > span { display: block; height: 100%; background: var(--accent); transition: width 600ms var(--ease); }
+.reward { display: flex; flex-direction: column; gap: var(--s-2); animation: pop var(--dur) var(--ease) both; }
+.reward-xp { align-self: flex-start; background: var(--chyron); color: var(--hl); font: 800 3rem/1 var(--font-display); padding: var(--s-2) var(--s-6) var(--s-2) var(--s-4); clip-path: var(--cut); }
+/* no fade: the text is readable from the first frame */
+@keyframes pop { from { scale: .94; } }
+.banner { position: fixed; left: 0; right: 0; top: 28vh; z-index: 40; pointer-events: none; text-align: center; background: var(--chyron); color: var(--on-chyron); border-block: 6px solid var(--hl); font: 800 var(--t-h1)/1 var(--font-display); padding: var(--s-4); animation: banner 1100ms var(--ease) both; }
+@keyframes banner { 0% { clip-path: inset(0 100% 0 0); } 18% { clip-path: inset(0); translate: -8px 0; } 26% { translate: 8px 0; } 34% { translate: 0; } 85% { opacity: 1; } 100% { opacity: 0; clip-path: inset(0); } }
+@media (prefers-reduced-motion: reduce) { .banner { animation: none; } }
+.confetti { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 41; }
+.toasts { position: fixed; right: var(--s-3); bottom: var(--s-4); left: var(--s-3); z-index: 30; display: grid; justify-items: end; gap: var(--s-2); pointer-events: none; }
+.toast { background: var(--chyron); color: var(--on-chyron); border-left: 6px solid var(--hl); padding: var(--s-3); font-weight: 700; }
+.play-random { align-self: stretch; justify-content: center; min-height: 72px; font: 800 var(--t-h2)/1 var(--font-display); }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: var(--s-3); margin: 0; }
+.stats dt { color: var(--muted); font-size: var(--t-small); }
+.stats dd { margin: 0; font: 800 var(--t-h2)/1.1 var(--font-display); font-variant-numeric: tabular-nums; }
+.quests, .trophies, .lineups { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-3); }
+.quests li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: var(--s-1) var(--s-3); }
+.quests progress { grid-column: 1 / -1; width: 100%; accent-color: var(--accent); }
+.trophies { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
+.trophies li { display: flex; flex-direction: column; gap: var(--s-1); padding: var(--s-3); border: 2px dashed var(--border); border-radius: 4px; }
+.trophies li.got { border: 2px solid var(--accent); border-top-width: 6px; }
+.avatar { flex: none; vertical-align: middle; }
+.who { flex-direction: row; flex-wrap: wrap; align-items: center; gap: var(--s-4) var(--s-6); }
+.who > .stack { flex: 1 1 240px; }
+.field { display: flex; flex-direction: column; gap: var(--s-1); max-width: 360px; }
+input[type=password] { font: 1rem var(--font-text); min-height: 44px; padding: 0 var(--s-3); background: var(--surface); color: var(--ink); border: 2px solid var(--border); border-radius: 4px; width: 100%; }
+a.btn { text-decoration: none; }
+.tablewrap { overflow-x: auto; }
+.tablewrap tr.mine > * { font-weight: 800; border-bottom-color: var(--accent); }
+@media (max-width: 479px) { .tablewrap th, .tablewrap td { padding-inline: var(--s-1) !important; } }

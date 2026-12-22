@@ -8,8 +8,8 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.api import schemas as s
-from app.api.deps import Db
-from app.api.game import _challenge, _session, _stats
+from app.api.deps import Db, User
+from app.api.game import _challenge, _new_session, _playable, _stats
 from app.db.models import GameSession, Question, UserAnswer
 from app.engine import rounds, scoring
 from app.engine import tuning as t
@@ -70,17 +70,17 @@ def _run(db: Session, sess: GameSession, challenge: s.Challenge | None = None) -
 
 
 @router.post("/next", response_model=RunOut)
-def next_step(body: RunIn, db: Db) -> RunOut:
+def next_step(body: RunIn, db: Db, user: User) -> RunOut:
     if body.session_id:
-        sess = _session(db, body.session_id, MODE)
+        sess = _playable(db, body.session_id, user, MODE)
         # two requests at once must not both see the last life
         db.execute(select(GameSession.id).where(GameSession.id == sess.id).with_for_update())
     else:
-        sess = rounds.create_session(
+        sess = _new_session(
             db,
-            MODE,
             {"mode": MODE, "difficulty": body.difficulty or "hard", "round_type": "single",
              "time_limit_seconds": 60},
+            user,
         )  # fmt: skip
     steps = _steps(db, sess.id)
     for q in steps:
@@ -106,7 +106,7 @@ def next_step(body: RunIn, db: Db) -> RunOut:
 
 
 @router.post("/state", response_model=RunOut)
-def state(body: RunIn, db: Db) -> RunOut:
+def state(body: RunIn, db: Db, user: User) -> RunOut:
     if not body.session_id:
         raise HTTPException(422, "session_id is required")
-    return _run(db, _session(db, body.session_id, MODE))
+    return _run(db, _playable(db, body.session_id, user, MODE))

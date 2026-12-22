@@ -33,9 +33,9 @@ Every ticked requirement has a test that names its ID.
 - [x] R433 Endless with three lives. R434 Daily Challenge. R435 Milestones (season goal thresholds).
 
 ## S5 Progression
-- [ ] R440 XP, levels, streaks, quests, achievements are computed on the server.
-- [ ] R441 Favorite club ("None" allowed) and jersey number 00 or 0-99, validated on the server, persisted.
-- [ ] R442 Hub, reward screens, sound and haptics, Hall of Fame, accounts and leaderboards.
+- [x] R440 XP, levels, streaks, quests, achievements are computed on the server.
+- [x] R441 Favorite club ("None" allowed) and jersey number 00 or 0-99, validated on the server, persisted.
+- [x] R442 Hub, reward screens, sound and haptics, Hall of Fame, accounts and leaderboards.
 
 ## S6 Cards
 - [ ] R450 Cards come only from packs; a free Starter pack waits unopened.

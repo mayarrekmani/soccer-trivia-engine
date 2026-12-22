@@ -14,3 +14,4 @@
 | D10 | A re-import updates players and clubs in place and never deletes them | Truncate and reload | Cards and history will point at them |
 | D11 | Round photos are fetched by the API and served from an opaque per-round route with metadata stripped, because Wikimedia file names contain the player's name. The API host needs `WIKIMEDIA_CONTACT` | Send the upload.wikimedia.org URL | No answer before the reveal |
 | D12 | Grid keeps no streak; it scores per square | Add one | Same as the source project |
+| D13 | Known limit: a finished round counts toward the personal XP streak only when the page claims it, so closing the tab after a loss keeps the streak. Scores and leaderboards are unaffected | Settle every open session per player (anonymous sessions are not linked to players) | Cosmetic, same as the source project |

@@ -3,14 +3,24 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import Icon from "./Icon";
+import { remember, signedIn } from "@/lib/account";
+import { api, ApiError } from "@/lib/api";
 import { modes } from "@/lib/modes";
 import { cue, isMuted, setMuted } from "@/lib/sound";
+
+const YOU = [
+  { href: "/profile", title: "Profile" }, { href: "/hall", title: "Hall of Fame" }, { href: "/leaderboard", title: "Leaderboard" },
+  { href: "/history", title: "History" }, { href: "/account", title: "Account" },
+];
 
 export default function SiteHeader() {
   const path = usePathname();
   const [theme, setTheme] = useState<"light" | "dark" | null>(null);
   const [muted, setMute] = useState(false);
   useEffect(() => { setMute(isMuted()); }, []); // eslint-disable-line react-hooks/set-state-in-effect
+  useEffect(() => { // a sign-in that ended elsewhere or expired must not look signed in
+    if (signedIn()) api.me().catch((e) => { if (e instanceof ApiError && e.status === 401) remember(null); });
+  }, []);
   const toggleSound = () => { setMuted(!muted); setMute(!muted); if (muted) cue("correct"); };
   useEffect(() => {
     const t = document.documentElement.dataset.theme;
@@ -22,19 +32,17 @@ export default function SiteHeader() {
     try { localStorage.setItem("theme", n); } catch { /* private mode: theme just won't persist */ }
     setTheme(n);
   };
-  const nav = (
-    <nav aria-label="Modes" className="nav">
-      {modes.map((m) => <Link key={m.href} href={m.href} aria-current={path === m.href ? "page" : undefined}>{m.title}</Link>)}
-    </nav>
-  );
+  const links = (list: { href: string; title: string }[]) =>
+    list.map((l) => <Link key={l.href} href={l.href} aria-current={path === l.href ? "page" : undefined}>{l.title}</Link>);
   return (
     <header className="bar">
       <div className="wrap">
         <Link href="/" className="brand">Soccer Trivia Engine</Link>
-        <div className="nav-wide">{nav}</div>
+        <nav aria-label="Modes" className="nav nav-wide">{links(modes)}</nav>
+        <nav aria-label="Your game" className="nav nav-you">{links(YOU)}</nav>
         <details className="menu" key={path}>
           <summary className="iconbtn" aria-label="Menu"><Icon name="menu" /></summary>
-          {nav}
+          <nav aria-label="All pages" className="nav">{links([...modes, ...YOU])}</nav>
         </details>
         <button type="button" className="iconbtn" onClick={toggleSound} aria-label="Sound" aria-pressed={!muted}>
           <Icon name={muted ? "mute" : "sound"} />

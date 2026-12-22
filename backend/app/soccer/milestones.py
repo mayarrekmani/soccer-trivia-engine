@@ -8,13 +8,12 @@ from sqlalchemy.orm import Session
 
 from app.db.models import DataImport, GameSession, Question
 from app.engine import rounds
+from app.engine.tuning import MILESTONE_FAMOUS_MIN, MILESTONE_MOST, MILESTONE_STEPS
 from app.soccer import grid, players
 from app.soccer.players import FIRST_SEASON, LEAGUES, NoValidCombination, season_label
 
-STEPS = (5, 10, 15, 20, 25, 30, 35, 40)
-# easy and medium: well-known players who must fit. medium and hard: most players who may fit
-FAMOUS_MIN = {"easy": 3, "medium": 2}
-MOST = {"medium": 100, "hard": 30}
+STEPS = MILESTONE_STEPS
+FAMOUS_MIN, MOST = MILESTONE_FAMOUS_MIN, MILESTONE_MOST
 
 _cache: tuple[object, dict[tuple[str, int], frozenset[int]]] | None = None
 

@@ -1,6 +1,7 @@
 import type { PlayerDetail } from "@/lib/api";
 import type { Round } from "@/lib/useRound";
 import Challenge from "./Challenge";
+import RewardSlot from "./arcade/RewardSlot";
 import { ErrorPanel, FocusHeading, Photo, Scorebar, Setup } from "./Game";
 
 const season = (y: number) => `${y}/${String((y + 1) % 100).padStart(2, "0")}`;
@@ -53,11 +54,12 @@ export default function RoundFrame({ round: r, title, intro = "", top, setup, ac
       {r.reveal && (
         <section className="card over" aria-label="Round over">
           <FocusHeading>Round over</FocusHeading>
+          <RewardSlot id={c?.challenge_id} />
           {r.reveal.connection && <p>The connection: <strong>{r.reveal.connection}</strong></p>}
           {!!r.reveal.examples?.length && <p>Some who fit: <strong>{r.reveal.examples.join(", ")}</strong></p>}
           <div className="row">
             {actions ?? <>
-              <button type="button" className="btn" onClick={r.start} disabled={r.busy}>Next round</button>
+              <button type="button" className="btn" data-next onClick={r.start} disabled={r.busy}>Next round</button>
               <button type="button" className="btn ghost" onClick={r.reset}>Change difficulty</button>
             </>}
           </div>

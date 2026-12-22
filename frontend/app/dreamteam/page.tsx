@@ -1,10 +1,12 @@
 "use client";
 import { useState } from "react";
+import RewardSlot from "@/components/arcade/RewardSlot";
 import AnswerInput from "@/components/AnswerInput";
 import { ErrorPanel, FocusHeading, Setup } from "@/components/Game";
 import PrizeWheel from "@/components/PrizeWheel";
-import { api, BASE, startRound, type Answer, type Hit, type Level, type LineupResult, type LineupRow, type SlotName, type Spin, type SpinPick } from "@/lib/api";
+import { api, startRound, type Answer, type LineupResult, type LineupRow, type SlotName, type Spin, type SpinPick } from "@/lib/api";
 import { cue } from "@/lib/sound";
+import { useLevel } from "@/lib/useLevel";
 import { useAction } from "@/lib/useRound";
 
 const PACKS = [["club", "Clubs"], ["country", "Countries"], ["league", "Leagues"], ["letter", "Last name letters"], ["decade", "Decades"], ["position", "Positions"], ["theme", "Name themes"], ["number", "Shirt numbers"], ["mixed", "Mixed"]];
@@ -23,7 +25,7 @@ function Table({ title, rows }: { title: string; rows: LineupRow[] }) {
 
 export default function DreamTeam() {
   const [pack, setPack] = useState("club");
-  const [level, setLevel] = useState<Level>("medium");
+  const [level, setLevel] = useLevel();
   const [game, setGame] = useState<Spin | null>(null);
   const [slot, setSlot] = useState<SlotName>("GK");
   const [note, setNote] = useState<{ ok: boolean; text: string } | null>(null);
@@ -42,7 +44,7 @@ export default function DreamTeam() {
   });
   const finish = () => void act(async () => {
     if (!game) return;
-    setResult(await api.start<LineupResult>("/dreamteam/finish", { challenge_id: game.challenge_id }));
+    setResult(await api.dreamFinish(game.challenge_id));
     cue("end");
   });
   const pick = (a: Answer) => void act(async () => {
@@ -60,9 +62,7 @@ export default function DreamTeam() {
     const next = await api.start<Spin>("/dreamteam/spin/respin", { challenge_id: game.challenge_id });
     setAuto(true); setGame(next); setNote(null);
   });
-  const search = (q: string, signal: AbortSignal) =>
-    fetch(`${BASE}/dreamteam/search?challenge_id=${game?.challenge_id}&slot=${slot}&q=${encodeURIComponent(q)}`, { signal })
-      .then((x) => { if (!x.ok) throw new Error(); return x.json() as Promise<Hit[]>; });
+  const search = (q: string, signal: AbortSignal) => api.dreamSearch(game!.challenge_id, slot, q, signal);
 
   return (
     <>
@@ -113,9 +113,10 @@ export default function DreamTeam() {
       {result && (
         <section className="card over" aria-label="Draft result">
           <FocusHeading>Grade {result.grade}: {result.percent}% of the best lineup</FocusHeading>
+          <RewardSlot id={game?.challenge_id} />
           <p className="muted small">The best lineup takes one player from each of your spins, in the slots that add up highest.</p>
           <div className="row">
-            <button type="button" className="btn" onClick={() => { setGame(null); setResult(null); setNote(null); }}>Play again</button>
+            <button type="button" className="btn" data-next onClick={() => { setGame(null); setResult(null); setNote(null); }}>Play again</button>
           </div>
           <Table title="Your lineup" rows={result.lineup} />
           <Table title="Best possible lineup" rows={result.optimal} />

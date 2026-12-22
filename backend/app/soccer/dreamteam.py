@@ -11,6 +11,8 @@ from typing import Any
 
 from sqlalchemy.orm import Session
 
+from app.engine.tuning import FAMOUS_SLOT, GRADES, MAX_WEDGES, MIN_WEDGES, MIXED_EACH
+from app.engine.tuning import RESPINS as DRAFT_RESPINS
 from app.soccer import players, wheel
 from app.soccer.positions import POSITIONS
 from app.soccer.wheel import Man
@@ -20,10 +22,9 @@ SLOTS: dict[str, tuple[str, ...]] = {
     "GK": ("GK",), "DEF1": _DEF, "DEF2": _DEF, "MID1": _MID, "MID2": _MID,
     "FWD1": _FWD, "FWD2": _FWD, "FLEX": tuple(p for p in POSITIONS if p != "GK"),
 }  # fmt: skip
-MIN_WEDGES, MAX_WEDGES, MIXED_EACH = 8, 12, 3
-RESPINS = 2
-FAMOUS_SLOT = 3  # easy: well-known players each empty slot should have
-GRADES = ((97, "A+"), (90, "A"), (80, "B"), (65, "C"), (50, "D"), (0, "F"))
+
+
+RESPINS = DRAFT_RESPINS
 
 
 class NoValidConstraint(Exception):

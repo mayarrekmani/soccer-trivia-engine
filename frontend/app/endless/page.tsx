@@ -39,10 +39,10 @@ export default function Endless() {
       actions={over ? (
         <>
           <p><strong>Run over: {run.score} points.</strong> {run.correct} correct, longest streak {run.best_streak}.</p>
-          <button type="button" className="btn" onClick={r.start} disabled={r.busy}>New run</button>
+          <button type="button" className="btn" data-next onClick={r.start} disabled={r.busy}>New run</button>
           <button type="button" className="btn ghost" onClick={() => { setRun(null); r.reset(); }}>Change difficulty</button>
         </>
-      ) : <button type="button" className="btn" onClick={r.start} disabled={r.busy}>Next question</button>}
+      ) : <button type="button" className="btn" data-next onClick={r.start} disabled={r.busy}>Next question</button>}
     />
   );
 }

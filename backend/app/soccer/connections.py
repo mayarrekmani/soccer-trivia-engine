@@ -12,11 +12,10 @@ from sqlalchemy.orm import Session
 
 from app.db.models import GameSession, Player, PlayerPhoto, Question
 from app.engine import rounds
+from app.engine.tuning import CONNECTION_NEAR as NEAR
 from app.soccer import grid, players
 from app.soccer.detective import POSITION_NAMES
 from app.soccer.players import COVERAGE_RULE, LEAGUES, NoValidCombination
-
-NEAR = {"easy": 1, "medium": 2, "hard": 3}  # players a wrong option may hold for
 
 
 def label(key: str, clubs: dict[int, tuple[str, set[str]]]) -> str:
