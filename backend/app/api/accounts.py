@@ -19,7 +19,7 @@ Password = Annotated[str, Field(min_length=8, max_length=128)]
 
 
 class Credentials(BaseModel):
-    username: Annotated[str, Field(max_length=40)]
+    username: Annotated[s.Clean, Field(max_length=40)]
     password: Password
 
 

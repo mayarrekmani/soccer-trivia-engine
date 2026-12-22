@@ -24,7 +24,7 @@ def catalogue(db: Db) -> list[dict[str, Any]]:
 
 
 @router.get("/cards/{card_id}")
-def card(card_id: str, db: Db) -> dict[str, Any]:
+def card(card_id: s.Clean, db: Db) -> dict[str, Any]:
     c = db.get(Card, card_id)
     if c is None:
         raise HTTPException(404, "no such card")

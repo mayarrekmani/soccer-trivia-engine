@@ -25,6 +25,9 @@ export default function Hub() {
     api.trophies().then((all) => setRecent(all.filter((a) => a.earned)
       .sort((a, b) => b.earned!.localeCompare(a.earned!)).slice(0, 3).map((a) => a.title)), () => {});
   }, []);
+  // the card arrives after the page, so the browser's own jump to it finds nothing
+  const loaded = !!p;
+  useEffect(() => { if (loaded && location.hash === "#progress") document.getElementById("progress")?.scrollIntoView(); }, [loaded]);
   const best = Math.max(0, ...Object.values(p?.modes ?? {}).map((m) => m.best_xp));
   // a first visit starts on the photo round, the quickest first reward
   const play = () => router.push(`${p?.rounds ? RANDOM[Math.floor(Math.random() * RANDOM.length)] : RANDOM[0]}?play=1`);
@@ -35,20 +38,6 @@ export default function Hub() {
         <button type="button" className="btn play-random" onClick={play}>Play random</button>
         <DifficultyPicker />
         {daily !== null && <p><Link href="/daily">Daily Challenge</Link>: {daily} of 3 rounds done today.</p>}
-        {p && (
-          <>
-            <h2>Level {p.level}, {p.title}</h2>
-            <XpBar p={p} />
-            <dl className="stats">
-              <div><dt>Day streak</dt><dd>{p.day_streak}</dd></div>
-              <div><dt>Streak freezes</dt><dd>{p.freezes}</dd></div>
-              <div><dt>Best round</dt><dd>{best} XP</dd></div>
-              <div><dt>Best run</dt><dd>{p.best_streak}</dd></div>
-            </dl>
-            {!!p.quests?.length && <><h3>Quests</h3><Quests quests={p.quests} /></>}
-            {recent.length > 0 && <p>Latest achievements: {recent.join(", ")}. <Link href="/profile">Trophy case</Link></p>}
-          </>
-        )}
       </section>
       <ul className="modes">
         {modes.map((m) => (
@@ -60,6 +49,21 @@ export default function Hub() {
           </li>
         ))}
       </ul>
+      {/* below the modes: it loads late and would push them down */}
+      {p && (
+        <section className="card" id="progress" aria-label="Your progress details">
+          <h2>Level {p.level}, {p.title}</h2>
+          <XpBar p={p} />
+          <dl className="stats">
+            <div><dt>Day streak</dt><dd>{p.day_streak}</dd></div>
+            <div><dt>Streak freezes</dt><dd>{p.freezes}</dd></div>
+            <div><dt>Best round</dt><dd>{best} XP</dd></div>
+            <div><dt>Best run</dt><dd>{p.best_streak}</dd></div>
+          </dl>
+          {!!p.quests?.length && <><h3>Quests</h3><Quests quests={p.quests} /></>}
+          {recent.length > 0 && <p>Latest achievements: {recent.join(", ")}. <Link href="/profile">Trophy case</Link></p>}
+        </section>
+      )}
     </>
   );
 }

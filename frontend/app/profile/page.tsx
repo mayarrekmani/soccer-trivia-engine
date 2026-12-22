@@ -4,18 +4,21 @@ import DifficultyPicker from "@/components/DifficultyPicker";
 import Avatar, { PARTS } from "@/components/avatar/Avatar";
 import XpBar from "@/components/arcade/XpBar";
 import { ErrorPanel } from "@/components/Game";
-import { api, ApiError, type AvatarState, type Team, type Trophy } from "@/lib/api";
+import { api, ApiError, type AvatarState, type Progress, type Team, type Trophy } from "@/lib/api";
 import { useArcade } from "@/lib/arcade";
 
 export default function Profile() {
-  const { progress: p } = useArcade();
+  const live = useArcade().progress;
+  const [first, setFirst] = useState<Progress | null>(null);
+  const p = live ?? first;
   const [data, setData] = useState<AvatarState | null>(null);
   const [look, setLook] = useState<AvatarState["avatar"] | null>(null);
   const [note, setNote] = useState("");
   const [error, setError] = useState<ApiError | null>(null);
   const [teams, setTeams] = useState<Team[]>([]);
   const [trophies, setTrophies] = useState<Trophy[]>([]);
-  const load = () => api.avatar().then((d) => { setData(d); setLook(d.avatar); setError(null); }, (e: ApiError) => setError(e));
+  // both before anything shows: a card filling in late would push the rest of the page down
+  const load = () => Promise.all([api.avatar(), api.progress()]).then(([d, mine]) => { setData(d); setLook(d.avatar); setFirst(mine); setError(null); }, (e: ApiError) => setError(e));
   useEffect(() => {
     void load();
     api.teams().then((t) => setTeams([...t].sort((a, b) => a.name.localeCompare(b.name))), () => {});
@@ -27,27 +30,25 @@ export default function Profile() {
     try { const d = await api.saveAvatar(look!); setData(d); setLook(d.avatar); setNote("Saved."); window.dispatchEvent(new CustomEvent("look", { detail: d.avatar })); }
     catch (x) { setError(x as ApiError); }
   };
-  if (!data || !look) return <><h1>Profile</h1>{error ? <ErrorPanel error={error} onRetry={load} /> : <p className="muted">Loading</p>}</>;
+  if (!data || !look || !p) return <><h1>Profile</h1>{error ? <ErrorPanel error={error} onRetry={load} /> : <p className="muted">Loading</p>}</>;
 
   return (
     <>
       <h1>{data.avatar.nickname || "Profile"}</h1>
       <section className="card who" aria-label="Your player">
         <Avatar look={look} size={200} label="Your player" />
-        {p && (
-          <div className="stack">
-            <h2>Level {p.level}, {p.title}</h2>
-            <XpBar p={p} />
-            {p.next_unlock && <p className="small">Next new part at level {p.next_unlock}.</p>}
-            <dl className="stats">
-              <div><dt>Rounds</dt><dd>{p.rounds}</dd></div>
-              <div><dt>Correct</dt><dd>{p.correct}</dd></div>
-              <div><dt>Best run</dt><dd>{p.best_streak}</dd></div>
-              <div><dt>Jersey number</dt><dd>#{data.avatar.number}</dd></div>
-            </dl>
-            <p>Favorite club: <strong>{data.favorite_team ?? "None"}</strong></p>
-          </div>
-        )}
+        <div className="stack">
+          <h2>Level {p.level}, {p.title}</h2>
+          <XpBar p={p} />
+          {p.next_unlock && <p className="small">Next new part at level {p.next_unlock}.</p>}
+          <dl className="stats">
+            <div><dt>Rounds</dt><dd>{p.rounds}</dd></div>
+            <div><dt>Correct</dt><dd>{p.correct}</dd></div>
+            <div><dt>Best run</dt><dd>{p.best_streak}</dd></div>
+            <div><dt>Jersey number</dt><dd>#{data.avatar.number}</dd></div>
+          </dl>
+          <p>Favorite club: <strong>{data.favorite_team ?? "None"}</strong></p>
+        </div>
       </section>
       <section className="card"><DifficultyPicker /></section>
       <form className="card" onSubmit={save}>

@@ -5,6 +5,7 @@ from typing import Annotated, Any
 from fastapi import APIRouter, Header, HTTPException
 from sqlalchemy import select
 
+from app.api import schemas as s
 from app.api.deps import Db, User
 from app.api.progress import Anon, _row
 from app.db.models import Card, PlayerProgress
@@ -49,7 +50,7 @@ def _opened(db: Db, got: dict[str, Any]) -> dict[str, Any]:
 
 
 @router.post("/open/{key}")
-def open_free(key: str, db: Db, user: User, x_player: Anon = None) -> dict[str, Any]:
+def open_free(key: s.Clean, db: Db, user: User, x_player: Anon = None) -> dict[str, Any]:
     """Open a waiting pack (the Starter or a goal reward). Opening it again shows the same cards."""
     row = _row(db, user, x_player)
     try:
@@ -64,7 +65,7 @@ def open_free(key: str, db: Db, user: User, x_player: Anon = None) -> dict[str, 
 
 @router.post("/{pack}/buy")
 def buy(
-    pack: str,
+    pack: s.Clean,
     db: Db,
     user: User,
     x_player: Anon = None,

@@ -16,7 +16,7 @@ test("R440 R442 a new player: play random, first reward, then Enter for the next
 
 test("R442 the hub shows level, stats and new-mode tags", async ({ page }) => {
   await page.goto("/");
-  await expect(page.getByRole("region", { name: "Your game" })).toContainText("Level 1, Rookie");
+  await expect(page.getByRole("region", { name: "Your progress details" })).toContainText("Level 1, Rookie");
   await expect(page.getByText("New!").first()).toBeVisible();
   await clean(page);
 });

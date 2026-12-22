@@ -50,5 +50,5 @@ Every ticked requirement has a test that names its ID.
 - [x] R462 Squad builder and a squad image drawn in code. All art original.
 
 ## S8 and S9
-- [ ] R470 Local QA run has no open CRITICAL, HIGH or MEDIUM findings; each fix has a regression test.
+- [x] R470 Local QA run has no open CRITICAL, HIGH or MEDIUM findings; each fix has a regression test.
 - [ ] R480 A fresh clone passes setup and the whole gate; deploy steps complete; v1.0.0 released.

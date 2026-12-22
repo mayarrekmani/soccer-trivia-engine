@@ -249,3 +249,14 @@ def test_R462_a_squad_takes_only_owned_cards_in_the_right_slot(
     assert web.post("/ultimate/squad", json={"slots": {}}).status_code == 200  # saved empty
     assert web.post("/progress/import", json={"player": who["x-player"]}).status_code == 200
     assert web.post("/ultimate/squad", json={}).json() == got
+
+
+def test_R470_a_nul_byte_is_refused_and_never_reaches_the_database(client: TestClient) -> None:
+    who = me() | {"Idempotency-Key": "k" * 20, "x-requested-with": "soccer-trivia"}
+    assert client.get("/ultimate/cards/a%00b").status_code == 422
+    for path in ("ultimate/cards/a%00b/convert", "packs/open/a%00b", "packs/a%00b/buy"):
+        assert client.post(f"/{path}", headers=who).status_code == 422, path
+    up = client.post("/ultimate/cards/a%00b/upgrade", headers=who, json={"to_level": 1})
+    login = {"username": "a\x00b", "password": "correct horse battery"}
+    assert up.status_code == 422
+    assert client.post("/account/login", headers=who, json=login).status_code == 422

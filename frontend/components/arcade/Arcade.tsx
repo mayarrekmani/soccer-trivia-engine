@@ -73,28 +73,29 @@ export default function Arcade() {
 
   return (
     <>
-      {p && (
-        <section className="hud" aria-label="Your progress">
-          <div className="wrap">
+      {/* always there, so the page below does not jump when progress arrives */}
+      <section className="hud" aria-label="Your progress" aria-busy={!p}>
+        <div className="wrap">
+          {p && <>
             <Link href="/profile" className="hud-me num" title={`Edit profile${p.avatar?.team_name ? `: ${p.avatar.team_name}` : ""}`}>
               <Avatar look={p.avatar} size={40} />
               <span>#{p.avatar?.number ?? 0}<span className="sr-only"> Edit profile</span></span>
             </Link>
-            <Link href="/" className="hud-level num">Lv {p.level}<span className="hud-title"> {p.title}</span></Link>
+            <Link href="/#progress" className="hud-level num">Lv {p.level}<span className="hud-title"> {p.title}</span></Link>
             <XpBar p={p} />
             <span className="num" title="Correct rounds in a row"><Icon name="flame" /> <span className="sr-only">Streak </span>{p.streak}</span>
             <span className="num hud-day">{p.day_streak}<span className="sr-only"> days played in a row</span><span aria-hidden="true">d</span></span>
             {p.quests && p.quests.length > 0 && (
-              <Link href="/" className="hud-quests num" aria-label={`Quests: ${p.quests.filter((q) => !q.weekly && q.value >= q.goal).length}/3 done today`}>
+              <Link href="/#progress" className="hud-quests num" aria-label={`Quests: ${p.quests.filter((q) => !q.weekly && q.value >= q.goal).length}/3 done today`}>
                 <span className="hud-title">Quests </span>{p.quests.filter((q) => !q.weekly && q.value >= q.goal).length}/3
                 <progress max={3} value={p.quests.filter((q) => !q.weekly && q.value >= q.goal).length} aria-label="Daily quests done" />
               </Link>
             )}
             {shop && <Link href="/packs" className="hud-coins num"><Icon name="coin" /> {shop.coins}<span className="hud-title"> coins</span><span className="sr-only"> coins, open packs</span></Link>}
             <button type="button" className="hud-buzz" aria-pressed={!noBuzz} onClick={() => { setHapticsOff(!noBuzz); setNoBuzz(!noBuzz); }}>Vibrate</button>
-          </div>
-        </section>
-      )}
+          </>}
+        </div>
+      </section>
       <div className="toasts" role="status">{toasts.map((t) => <p key={t} className="toast">{t}</p>)}</div>
       {banner && <div key={banner.n} className="banner" aria-hidden="true">{banner.text}</div>}
       <canvas ref={canvas} className="confetti" aria-hidden="true" />

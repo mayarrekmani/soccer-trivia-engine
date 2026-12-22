@@ -5,6 +5,7 @@ from typing import Any
 from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel
 
+from app.api import schemas as s
 from app.api.deps import Db, User
 from app.api.progress import Anon, _row
 from app.engine import clock
@@ -23,7 +24,7 @@ def _day() -> Any:
 
 
 @router.post("/{card_id}/convert")
-def convert(card_id: str, db: Db, user: User, x_player: Anon = None) -> dict[str, Any]:
+def convert(card_id: s.Clean, db: Db, user: User, x_player: Anon = None) -> dict[str, Any]:
     row = _row(db, user, x_player)
     try:
         gained = upgrades.convert(db, row, card_id)
@@ -37,7 +38,7 @@ def convert(card_id: str, db: Db, user: User, x_player: Anon = None) -> dict[str
 
 @router.post("/{card_id}/upgrade")
 def upgrade(
-    card_id: str, body: UpgradeIn, db: Db, user: User, x_player: Anon = None
+    card_id: s.Clean, body: UpgradeIn, db: Db, user: User, x_player: Anon = None
 ) -> dict[str, Any]:
     row = _row(db, user, x_player)
     try:
