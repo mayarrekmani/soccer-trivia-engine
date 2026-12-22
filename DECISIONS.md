@@ -8,3 +8,7 @@
 | D4 | Positions GK, CB, FB, DM, CM, AM, W, ST; squad of 8 slots; no image blur; Statistical and NFL Roulette not ported | | Owner's accepted defaults |
 | D5 | README screenshots are attached to the GitHub release and linked, never committed | docs/screenshots in git | The repository holds no image files |
 | D6 | Commits use the GitHub noreply address | Personal address | Git history is public |
+| D7 | S2 coverage check: the dataset lists MLS but has no MLS appearances, so MLS is dropped. Season totals cover league matches of England, Spain, Germany, Italy and France from 2012/13. National teams are represented by nationality, caps and goals | Invent or scrape MLS | Never invent data |
+| D8 | Blocked for the owner: Wikimedia's robot policy refuses requests without contact details, and the only contact available identifies the owner. Nothing was sent. `photos` and `fame` read `WIKIMEDIA_CONTACT`; until the owner runs them there are no real photos and fame uses peak value, caps and career length only | Send the owner's details without asking, or a made-up contact | Personal data is sent only with the owner's say-so |
+| D9 | Players and Wikidata are matched by the Transfermarkt player id (property P2446), never by name | Name search | No wrong-person photos or views |
+| D10 | A re-import updates players and clubs in place and never deletes them | Truncate and reload | Cards and history will point at them |

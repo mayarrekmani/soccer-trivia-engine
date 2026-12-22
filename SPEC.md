@@ -9,14 +9,14 @@ Every ticked requirement has a test that names its ID.
 - [x] R403 Requests are limited per visitor; a forwarded address counts only with the proxy secret. Tests: `test_limits.py`.
 
 ## S2 Data
-- [ ] R410 `python -m ingest` builds players, clubs, transfers, national teams and per-season per-club totals from the open dataset; no per-match rows are stored; row counts are printed.
-- [ ] R411 Identity is the dataset's player_id; duplicates and impossible values are rejected; unknown clubs are handled.
-- [ ] R412 Positions are normalized to GK, CB, FB, DM, CM, AM, W, ST in one function.
-- [ ] R413 Only competitions present in the data are offered (top five leagues, MLS if present, men's national teams).
+- [x] R410 `python -m ingest` builds players, clubs, transfers, national teams and per-season per-club totals from the open dataset; no per-match rows are stored; row counts are printed.
+- [x] R411 Identity is the dataset's player_id; duplicates and impossible values are rejected; unknown clubs are handled.
+- [x] R412 Positions are normalized to GK, CB, FB, DM, CM, AM, W, ST in one function.
+- [x] R413 Only competitions present in the data are offered (top five leagues, MLS if present, men's national teams).
 - [ ] R414 Fame blends peak value, caps, career length and Wikipedia pageviews; about 300 Easy, 900 Medium, rest Hard; top 50 per tier in docs/fame-tiers.md.
-- [ ] R415 Photos are metadata only: upload.wikimedia.org URL, author, free license, Commons page; non-free licenses are refused.
-- [ ] R416 The schema is built by Alembic migrations; the database stays well under 300 MB.
-- [ ] R417 A hand-made fixture of about 200 players lets every test run without the dataset.
+- [ ] R415 Photos are metadata only: upload.wikimedia.org URL, author, free license, Commons page; non-free licenses are refused. (Code and tests done; no live data yet, D8.)
+- [x] R416 The schema is built by Alembic migrations; the database stays well under 300 MB.
+- [x] R417 A hand-made fixture of about 200 players lets every test run without the dataset.
 
 ## S3 Core modes
 - [ ] R420 Who's That Player: photo shown with author and license; only players with a free photo.

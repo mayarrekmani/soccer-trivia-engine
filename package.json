@@ -3,6 +3,7 @@
   "private": true,
   "scripts": {
     "setup": "node scripts/run.mjs setup",
+    "ingest": "node scripts/run.mjs ingest",
     "dev": "node scripts/run.mjs dev",
     "check": "node scripts/run.mjs check",
     "lint": "node scripts/run.mjs lint",

@@ -31,8 +31,8 @@ jobs:
       - run: pip install -r requirements.txt
       - run: ruff check .
       - run: ruff format --check .
-      - run: mypy app
-      - run: pytest -q -n 4 --cov=app --cov-report=term:skip-covered
+      - run: mypy app ingest fame photos
+      - run: pytest -q -n 4 --cov=app --cov=ingest --cov=fame --cov=photos --cov-report=term:skip-covered
   frontend:
     runs-on: ubuntu-latest
     defaults:

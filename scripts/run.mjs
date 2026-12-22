@@ -55,10 +55,10 @@ const parts = {
     ["npm run lint", frontend],
   ],
   typecheck: () => [
-    [cmd(py, "-m", "mypy", "app"), backend],
+    [cmd(py, "-m", "mypy", "app", "ingest", "fame", "photos"), backend],
     ["npm run typecheck", frontend],
   ],
-  test: () => [[cmd(py, "-m", "pytest", "-q", "-n", "4", "--cov=app", "--cov-report=term:skip-covered"), backend]],
+  test: () => [[cmd(py, "-m", "pytest", "-q", "-n", "4", "--cov=app", "--cov=ingest", "--cov=fame", "--cov=photos", "--cov-report=term:skip-covered"), backend]],
   build: () => [["npm run build", frontend]],
   e2e: () => [["npm run e2e", frontend]],
 };
@@ -106,6 +106,10 @@ const tasks = {
       part("database", () => steps([["docker compose up -d --wait", root]], cap)),
     ]);
     return codes.some(Boolean) ? 1 : 0;
+  },
+  async ingest(args) {
+    const m = await run(cmd(py, "-m", "alembic", "upgrade", "head"), backend);
+    return m.code || (await run(cmd(py, "-m", "ingest", ...args), backend)).code;
   },
   async dev() {
     process.env.FEATURES ||= "everything";
