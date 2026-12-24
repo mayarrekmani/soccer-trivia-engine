@@ -44,6 +44,7 @@ def test_R415_only_free_credited_wikimedia_photos() -> None:
     assert record(_info("CC0", "", "https://img.example.com/a.jpg")) is None
     assert record(_info("CC0", ""))["author"] == "Unknown author"  # type: ignore[index]
     assert is_free("Public domain")
+    assert record(_info("CC0", "", "https://thumb.wikimedia.org/a/500px-a.jpg"))
 
 
 def test_R414_tiers_work_without_pageviews() -> None:

@@ -6,163 +6,163 @@ The top 50 of each tier, for the owner to review.
 
 | # | Player | Fame |
 |---|---|---|
-| 1 | Cristiano Ronaldo | 99.8 |
-| 2 | Lionel Messi | 99.8 |
-| 3 | Harry Kane | 99.7 |
-| 4 | Antoine Griezmann | 99.5 |
-| 5 | Kevin De Bruyne | 99.4 |
-| 6 | Robert Lewandowski | 99.3 |
-| 7 | Virgil van Dijk | 99.3 |
-| 8 | Thomas Müller | 99.2 |
-| 9 | Romelu Lukaku | 99.2 |
-| 10 | Heung-min Son | 99.1 |
-| 11 | Bruno Fernandes | 99.0 |
-| 12 | Alexis Sánchez | 98.9 |
-| 13 | James Rodríguez | 98.9 |
-| 14 | David Alaba | 98.8 |
-| 15 | Luka Modrić | 98.8 |
-| 16 | Bernardo Silva | 98.8 |
-| 17 | Pierre-Emerick Aubameyang | 98.8 |
-| 18 | Joshua Kimmich | 98.7 |
-| 19 | Christian Eriksen | 98.7 |
-| 20 | Leroy Sané | 98.6 |
-| 21 | Paul Pogba | 98.5 |
-| 22 | Ivan Rakitic | 98.5 |
-| 23 | Thibaut Courtois | 98.4 |
-| 24 | Granit Xhaka | 98.4 |
-| 25 | Leon Goretzka | 98.4 |
-| 26 | Serge Gnabry | 98.3 |
-| 27 | Sergio Ramos | 98.3 |
-| 28 | Karim Benzema | 98.2 |
-| 29 | Radamel Falcao | 98.2 |
-| 30 | Luis Suárez | 98.1 |
-| 31 | Rodri | 98.1 |
-| 32 | Timo Werner | 98.0 |
-| 33 | Manuel Neuer | 98.0 |
-| 34 | Mats Hummels | 98.0 |
-| 35 | Mateo Kovacic | 98.0 |
-| 36 | İlkay Gündoğan | 97.9 |
-| 37 | Dominik Szoboszlai | 97.9 |
-| 38 | Antonio Rüdiger | 97.9 |
-| 39 | Hakan Çalhanoğlu | 97.9 |
-| 40 | Álvaro Morata | 97.8 |
-| 41 | Mohamed Salah | 97.8 |
-| 42 | Mario Götze | 97.8 |
-| 43 | Rúben Dias | 97.7 |
-| 44 | Jan Oblak | 97.7 |
-| 45 | Ivan Perišić | 97.7 |
-| 46 | Andrew Robertson | 97.7 |
-| 47 | Kalidou Koulibaly | 97.7 |
-| 48 | João Cancelo | 97.7 |
-| 49 | Marcel Sabitzer | 97.6 |
-| 50 | Ángel Di María | 97.6 |
+| 1 | Cristiano Ronaldo | 99.9 |
+| 2 | Lionel Messi | 99.9 |
+| 3 | Harry Kane | 99.8 |
+| 4 | Robert Lewandowski | 99.4 |
+| 5 | Romelu Lukaku | 99.3 |
+| 6 | Antoine Griezmann | 99.2 |
+| 7 | Luka Modrić | 99.2 |
+| 8 | Kevin De Bruyne | 99.0 |
+| 9 | James Rodríguez | 98.9 |
+| 10 | Bruno Fernandes | 98.9 |
+| 11 | Mohamed Salah | 98.8 |
+| 12 | Heung-min Son | 98.8 |
+| 13 | Virgil van Dijk | 98.8 |
+| 14 | Kylian Mbappé | 98.7 |
+| 15 | Sergio Ramos | 98.6 |
+| 16 | Karim Benzema | 98.5 |
+| 17 | Neymar | 98.5 |
+| 18 | Ousmane Dembélé | 98.4 |
+| 19 | Paul Pogba | 98.4 |
+| 20 | Thibaut Courtois | 98.3 |
+| 21 | Bukayo Saka | 98.3 |
+| 22 | Manuel Neuer | 98.2 |
+| 23 | Bernardo Silva | 98.2 |
+| 24 | Thomas Müller | 98.2 |
+| 25 | Raheem Sterling | 98.0 |
+| 26 | Granit Xhaka | 97.7 |
+| 27 | Casemiro | 97.7 |
+| 28 | João Cancelo | 97.5 |
+| 29 | Declan Rice | 97.4 |
+| 30 | Edin Dzeko | 97.4 |
+| 31 | Raúl Jiménez | 97.4 |
+| 32 | Michael Olise | 97.3 |
+| 33 | Diogo Jota | 97.3 |
+| 34 | Christian Eriksen | 97.3 |
+| 35 | Ángel Di María | 97.2 |
+| 36 | Pierre-Emerick Aubameyang | 97.2 |
+| 37 | Kai Havertz | 97.2 |
+| 38 | Mikel Oyarzabal | 97.2 |
+| 39 | Jordan Henderson | 97.2 |
+| 40 | John Stones | 97.1 |
+| 41 | Marcus Rashford | 97.1 |
+| 42 | Sadio Mané | 97.0 |
+| 43 | N'Golo Kanté | 96.9 |
+| 44 | Jamal Musiala | 96.9 |
+| 45 | Erling Haaland | 96.9 |
+| 46 | João Félix | 96.8 |
+| 47 | Emiliano Martínez | 96.8 |
+| 48 | Andrew Robertson | 96.7 |
+| 49 | Jack Grealish | 96.7 |
+| 50 | Christian Pulisic | 96.7 |
 
-## Medium (900 players)
-
-| # | Player | Fame |
-|---|---|---|
-| 1 | Nico Williams | 92.6 |
-| 2 | Pape Gueye | 92.6 |
-| 3 | Nacho Fernández | 92.6 |
-| 4 | Florian Grillitsch | 92.6 |
-| 5 | Nikola Milenković | 92.6 |
-| 6 | Milos Kerkez | 92.6 |
-| 7 | Giorgi Mamardashvili | 92.6 |
-| 8 | Luis Díaz | 92.6 |
-| 9 | Timothy Castagne | 92.5 |
-| 10 | Ferdi Kadıoğlu | 92.5 |
-| 11 | Rodrigo Bentancur | 92.5 |
-| 12 | Manuel Locatelli | 92.5 |
-| 13 | André Gomes | 92.5 |
-| 14 | Marc Cucurella | 92.5 |
-| 15 | Gonçalo Ramos | 92.4 |
-| 16 | Cody Gakpo | 92.4 |
-| 17 | Lorenzo Pellegrini | 92.4 |
-| 18 | Matías Vecino | 92.4 |
-| 19 | Robin Gosens | 92.4 |
-| 20 | Luis Muriel | 92.4 |
-| 21 | Aleksandar Pavlovic | 92.4 |
-| 22 | Aaron Ramsey | 92.3 |
-| 23 | Cristian Romero | 92.3 |
-| 24 | Amir Rrahmani | 92.3 |
-| 25 | Viktor Gyökeres | 92.3 |
-| 26 | Renato Tapia | 92.3 |
-| 27 | Richarlison | 92.3 |
-| 28 | Jules Koundé | 92.3 |
-| 29 | Armando Broja | 92.3 |
-| 30 | Lamine Yamal | 92.3 |
-| 31 | Frank Anguissa | 92.3 |
-| 32 | André Ayew | 92.3 |
-| 33 | Giovani Lo Celso | 92.2 |
-| 34 | Loïs Openda | 92.2 |
-| 35 | Aïssa Mandi | 92.2 |
-| 36 | Giovanni Di Lorenzo | 92.2 |
-| 37 | Leander Dendoncker | 92.2 |
-| 38 | Kang-in Lee | 92.2 |
-| 39 | Séamus Coleman | 92.2 |
-| 40 | Stephan El Shaarawy | 92.2 |
-| 41 | Berat Djimsiti | 92.2 |
-| 42 | Xherdan Shaqiri | 92.2 |
-| 43 | Jesse Lingard | 92.2 |
-| 44 | Eberechi Eze | 92.2 |
-| 45 | Lukas Klostermann | 92.1 |
-| 46 | Antonee Robinson | 92.1 |
-| 47 | Hirving Lozano | 92.1 |
-| 48 | Ferran Torres | 92.1 |
-| 49 | Fabinho | 92.1 |
-| 50 | Nahuel Molina | 92.1 |
-
-## Hard (9387 players)
+## Medium (901 players)
 
 | # | Player | Fame |
 |---|---|---|
-| 1 | Carles Aleñá | 82.2 |
-| 2 | Wilfried Singo | 82.2 |
-| 3 | Simon Adingra | 82.2 |
-| 4 | Abdoulaye Doucouré | 82.2 |
-| 5 | Senne Lammens | 82.2 |
-| 6 | Matt Targett | 82.1 |
-| 7 | Matt Turner | 82.1 |
-| 8 | Kristjan Asllani | 82.1 |
-| 9 | Maya Yoshida | 82.1 |
-| 10 | Marin Pongracic | 82.1 |
-| 11 | Jaydee Canvot | 82.1 |
-| 12 | Niklas Stark | 82.1 |
-| 13 | Jorrel Hato | 82.1 |
-| 14 | Lasse Schöne | 82.1 |
-| 15 | Roman Bürki | 82.1 |
-| 16 | Karl Toko Ekambi | 82.1 |
-| 17 | Savinho | 82.1 |
-| 18 | Mark Flekken | 82.0 |
-| 19 | André Carrillo | 82.0 |
-| 20 | Oli McBurnie | 82.0 |
-| 21 | Steven Berghuis | 82.0 |
-| 22 | Éderson | 82.0 |
-| 23 | Bryan Gil | 82.0 |
-| 24 | Vincenzo Grifo | 82.0 |
-| 25 | Tim Lemperle | 82.0 |
-| 26 | Scott McKenna | 81.9 |
-| 27 | Liam Delap | 81.9 |
-| 28 | Jonjo Shelvey | 81.9 |
-| 29 | Enzo Millot | 81.9 |
-| 30 | Ilias Akhomach | 81.9 |
-| 31 | Kamil Grosicki | 81.9 |
-| 32 | Nemanja Gudelj | 81.9 |
-| 33 | Ricardo Pepi | 81.9 |
-| 34 | Jota | 81.9 |
-| 35 | Jhon Durán | 81.9 |
-| 36 | Rony Lopes | 81.8 |
-| 37 | Sepp van den Berg | 81.8 |
-| 38 | Antoni Milambo | 81.8 |
-| 39 | Angeliño | 81.8 |
-| 40 | Angus Gunn | 81.8 |
-| 41 | Pablo Barrios | 81.8 |
-| 42 | Myrto Uzuni | 81.8 |
-| 43 | Fraser Forster | 81.8 |
-| 44 | Emil Audero | 81.8 |
-| 45 | Daniel Podence | 81.8 |
-| 46 | Mason Holgate | 81.8 |
-| 47 | Zack Steffen | 81.7 |
-| 48 | Teemu Pukki | 81.7 |
-| 49 | Niklas Dorsch | 81.7 |
-| 50 | Rodrigo Riquelme | 81.7 |
+| 1 | Kenan Yıldız | 92.9 |
+| 2 | Niklas Süle | 90.1 |
+| 3 | Aleksandar Pavlovic | 90.1 |
+| 4 | Georginio Wijnaldum | 90.1 |
+| 5 | Mauro Icardi | 90.1 |
+| 6 | Kasper Schmeichel | 90.0 |
+| 7 | Ross Barkley | 90.0 |
+| 8 | Eduardo Camavinga | 90.0 |
+| 9 | Jordi Alba | 89.9 |
+| 10 | Ricardo Rodríguez | 89.9 |
+| 11 | Jurriën Timber | 89.9 |
+| 12 | Micky van de Ven | 89.8 |
+| 13 | Yasin Ayari | 89.8 |
+| 14 | Mats Hummels | 89.8 |
+| 15 | Álex Baena | 89.8 |
+| 16 | Brennan Johnson | 89.7 |
+| 17 | Jean-Philippe Mateta | 89.7 |
+| 18 | Federico Chiesa | 89.6 |
+| 19 | César Azpilicueta | 89.6 |
+| 20 | Jobe Bellingham | 89.6 |
+| 21 | Arturo Vidal | 89.5 |
+| 22 | João Pedro | 89.5 |
+| 23 | Willian | 89.5 |
+| 24 | Felix Nmecha | 89.5 |
+| 25 | Nico O'Reilly | 89.5 |
+| 26 | Antonio Nusa | 89.5 |
+| 27 | Ivan Rakitic | 89.5 |
+| 28 | Liam Delap | 89.5 |
+| 29 | Nicolás Tagliafico | 89.4 |
+| 30 | Danilo | 89.4 |
+| 31 | João Palhinha | 89.4 |
+| 32 | Alejandro Garnacho | 89.3 |
+| 33 | Dan Burn | 89.3 |
+| 34 | Alex Iwobi | 89.3 |
+| 35 | Takefusa Kubo | 89.3 |
+| 36 | Mehdi Taremi | 89.2 |
+| 37 | Jørgen Strand Larsen | 89.2 |
+| 38 | Vitinha | 89.2 |
+| 39 | James Maddison | 89.2 |
+| 40 | Igor Thiago | 89.1 |
+| 41 | Crysencio Summerville | 89.1 |
+| 42 | Marcel Sabitzer | 89.1 |
+| 43 | Keylor Navas | 89.1 |
+| 44 | Jordan Ayew | 89.1 |
+| 45 | Santi Cazorla | 89.1 |
+| 46 | Nico Schlotterbeck | 89.1 |
+| 47 | Moisés Caicedo | 89.0 |
+| 48 | Tyler Adams | 89.0 |
+| 49 | Séamus Coleman | 89.0 |
+| 50 | Mason Greenwood | 89.0 |
+
+## Hard (9386 players)
+
+| # | Player | Fame |
+|---|---|---|
+| 1 | Johan Manzambi | 88.7 |
+| 2 | Thierno Barry | 86.0 |
+| 3 | Lennart Karl | 85.8 |
+| 4 | Toni Kroos | 85.4 |
+| 5 | Jamie Gittens | 85.0 |
+| 6 | Marco Palestra | 85.0 |
+| 7 | Beto | 84.1 |
+| 8 | Carney Chukwuemeka | 83.6 |
+| 9 | Brajan Gruda | 83.4 |
+| 10 | Ermedin Demirovic | 82.8 |
+| 11 | Mateus Mané | 81.5 |
+| 12 | Thiago Pitarch | 81.4 |
+| 13 | Carlos Espí | 81.0 |
+| 14 | Merih Demiral | 80.6 |
+| 15 | Lucas Da Cunha | 80.0 |
+| 16 | Said El Mala | 79.9 |
+| 17 | Stevan Jovetić | 79.5 |
+| 18 | Giovanni Leoni | 79.4 |
+| 19 | Jens Castrop | 79.3 |
+| 20 | Marc Casadó | 78.5 |
+| 21 | Dro Fernández | 78.5 |
+| 22 | Tyler Dibling | 78.5 |
+| 23 | Tom Bischof | 78.5 |
+| 24 | Obed Vargas | 78.4 |
+| 25 | Julián Araujo | 78.0 |
+| 26 | Daniel Maldini | 77.3 |
+| 27 | Youssef Chermiti | 76.7 |
+| 28 | Wesley | 75.8 |
+| 29 | Andrea Belotti | 75.7 |
+| 30 | Josh Acheampong | 75.5 |
+| 31 | Chema Andrés | 75.4 |
+| 32 | Fran García | 74.9 |
+| 33 | Arne Engels | 74.8 |
+| 34 | Lorenzo Insigne | 74.7 |
+| 35 | Facundo Buonanotte | 74.7 |
+| 36 | Merlin Röhl | 74.7 |
+| 37 | Andreas Skov Olsen | 74.5 |
+| 38 | Jacobo Ramón | 74.5 |
+| 39 | Pablo Barrios | 74.5 |
+| 40 | Giorgio Chiellini | 74.2 |
+| 41 | Arijon Ibrahimovic | 73.9 |
+| 42 | Estéban Lepaul | 73.3 |
+| 43 | Can Uzun | 72.9 |
+| 44 | Jürgen Locadia | 72.9 |
+| 45 | Amir Rrahmani | 71.6 |
+| 46 | Edoardo Bove | 71.4 |
+| 47 | Honest Ahanor | 71.3 |
+| 48 | Duje Caleta-Car | 70.9 |
+| 49 | James Hill | 70.9 |
+| 50 | Kieron Bowie | 70.9 |

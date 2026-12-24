@@ -38,7 +38,7 @@
    "minutes": 669.0,
    "value": 30000000.0
   },
-  "overall_rating": 77,
+  "overall_rating": 71,
   "player_id": 100131,
   "position": "DM",
   "rarity": "Common",
@@ -87,7 +87,7 @@
    "minutes": 1910.0,
    "value": 35000000.0
   },
-  "overall_rating": 85,
+  "overall_rating": 81,
   "player_id": 100986,
   "position": "FB",
   "rarity": "Uncommon",
@@ -147,7 +147,7 @@
   "team_at_edition": 11
  },
  {
-  "artwork_key": "am-legend",
+  "artwork_key": "am-peak",
   "attributes": [
    {
     "label": "Goals",
@@ -175,7 +175,7 @@
    }
   ],
   "card_id": "102226:legend:career",
-  "card_series": "Legend",
+  "card_series": "Peak Season",
   "display_name": "Thorgan Hazard",
   "inputs": {
    "appearances": 234.0,
@@ -185,10 +185,10 @@
    "goals": 43.0,
    "value": 45000000.0
   },
-  "overall_rating": 90,
+  "overall_rating": 86,
   "player_id": 102226,
   "position": "AM",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": null,
@@ -278,7 +278,7 @@
    "goals": 7.0,
    "value": 50000000.0
   },
-  "overall_rating": 85,
+  "overall_rating": 82,
   "player_id": 105521,
   "position": "ST",
   "rarity": "Uncommon",
@@ -327,7 +327,7 @@
    "goals": 36.0,
    "value": 50000000.0
   },
-  "overall_rating": 95,
+  "overall_rating": 92,
   "player_id": 105521,
   "position": "ST",
   "rarity": "Elite",
@@ -376,7 +376,7 @@
    "minutes": 1823.0,
    "value": 42000000.0
   },
-  "overall_rating": 85,
+  "overall_rating": 81,
   "player_id": 106987,
   "position": "CM",
   "rarity": "Uncommon",
@@ -387,7 +387,7 @@
   "team_at_edition": 16
  },
  {
-  "artwork_key": "cb-legend",
+  "artwork_key": "cb-peak",
   "attributes": [
    {
     "label": "Games",
@@ -415,7 +415,7 @@
    }
   ],
   "card_id": "107010:legend:career",
-  "card_series": "Legend",
+  "card_series": "Peak Season",
   "display_name": "Stefan Savic",
   "inputs": {
    "appearances": 303.0,
@@ -425,10 +425,10 @@
    "mpg": 85.23,
    "value": 40000000.0
   },
-  "overall_rating": 92,
+  "overall_rating": 85,
   "player_id": 107010,
   "position": "CB",
-  "rarity": "Elite",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": null,
@@ -480,6 +480,55 @@
   "team_at_edition": 418
  },
  {
+  "artwork_key": "st-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 97
+   },
+   {
+    "label": "Goals/90",
+    "value": 90
+   },
+   {
+    "label": "Assists",
+    "value": 74
+   },
+   {
+    "label": "Games",
+    "value": 95
+   },
+   {
+    "label": "Caps",
+    "value": 93
+   },
+   {
+    "label": "Market value",
+    "value": 62
+   }
+  ],
+  "card_id": "108725:base:2024",
+  "card_series": "Base",
+  "display_name": "Chris Wood",
+  "inputs": {
+   "appearances": 36.0,
+   "assists": 3.0,
+   "caps": 93.0,
+   "g90": 0.6,
+   "goals": 20.0,
+   "value": 18000000.0
+  },
+  "overall_rating": 84,
+  "player_id": 108725,
+  "position": "ST",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 108725",
+  "team_at_edition": 703
+ },
+ {
   "artwork_key": "w-peak",
   "attributes": [
    {
@@ -518,10 +567,10 @@
    "goals": 8.0,
    "value": 28000000.0
   },
-  "overall_rating": 88,
+  "overall_rating": 82,
   "player_id": 111078,
   "position": "W",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2016,
@@ -567,10 +616,10 @@
    "goals": 8.0,
    "value": 28000000.0
   },
-  "overall_rating": 88,
+  "overall_rating": 82,
   "player_id": 111078,
   "position": "W",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2016,
@@ -616,10 +665,10 @@
    "mpg": 66.12,
    "value": 60000000.0
   },
-  "overall_rating": 83,
+  "overall_rating": 78,
   "player_id": 111196,
   "position": "CB",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
@@ -665,7 +714,7 @@
    "minutes": 2891.0,
    "value": 50000000.0
   },
-  "overall_rating": 95,
+  "overall_rating": 94,
   "player_id": 111455,
   "position": "DM",
   "rarity": "Elite",
@@ -709,7 +758,7 @@
    "mpg": 86.35,
    "value": 35000000.0
   },
-  "overall_rating": 84,
+  "overall_rating": 85,
   "player_id": 111873,
   "position": "GK",
   "rarity": "Uncommon",
@@ -758,7 +807,7 @@
    "mpg": 67.81,
    "value": 40000000.0
   },
-  "overall_rating": 84,
+  "overall_rating": 81,
   "player_id": 119296,
   "position": "CB",
   "rarity": "Uncommon",
@@ -802,10 +851,10 @@
    "mpg": 90.0,
    "value": 100000000.0
   },
-  "overall_rating": 94,
+  "overall_rating": 91,
   "player_id": 121483,
   "position": "GK",
-  "rarity": "Elite",
+  "rarity": "Rare",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
@@ -851,7 +900,7 @@
    "minutes": 1896.0,
    "value": 100000000.0
   },
-  "overall_rating": 91,
+  "overall_rating": 90,
   "player_id": 122153,
   "position": "CM",
   "rarity": "Rare",
@@ -900,7 +949,7 @@
    "mpg": 81.76,
    "value": 25000000.0
   },
-  "overall_rating": 84,
+  "overall_rating": 81,
   "player_id": 12282,
   "position": "CB",
   "rarity": "Uncommon",
@@ -949,10 +998,10 @@
    "mpg": 88.62,
    "value": 35000000.0
   },
-  "overall_rating": 90,
+  "overall_rating": 82,
   "player_id": 124502,
   "position": "CB",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2025,
@@ -998,7 +1047,7 @@
    "goals": 2.0,
    "value": 30000000.0
   },
-  "overall_rating": 70,
+  "overall_rating": 65,
   "player_id": 125165,
   "position": "W",
   "rarity": "Common",
@@ -1047,7 +1096,7 @@
    "goals": 8.0,
    "value": 150000000.0
   },
-  "overall_rating": 90,
+  "overall_rating": 89,
   "player_id": 125781,
   "position": "ST",
   "rarity": "Rare",
@@ -1145,7 +1194,7 @@
    "minutes": 1963.0,
    "value": 45000000.0
   },
-  "overall_rating": 90,
+  "overall_rating": 87,
   "player_id": 126414,
   "position": "DM",
   "rarity": "Rare",
@@ -1194,10 +1243,10 @@
    "mpg": 88.23,
    "value": 70000000.0
   },
-  "overall_rating": 89,
+  "overall_rating": 86,
   "player_id": 126540,
   "position": "CB",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2014,
@@ -1292,7 +1341,7 @@
    "minutes": 3070.0,
    "value": 30000000.0
   },
-  "overall_rating": 91,
+  "overall_rating": 89,
   "player_id": 126665,
   "position": "DM",
   "rarity": "Rare",
@@ -1341,7 +1390,7 @@
    "goals": 2.0,
    "value": 25000000.0
   },
-  "overall_rating": 74,
+  "overall_rating": 71,
   "player_id": 127048,
   "position": "ST",
   "rarity": "Common",
@@ -1390,7 +1439,7 @@
    "goals": 5.0,
    "value": 65000000.0
   },
-  "overall_rating": 82,
+  "overall_rating": 81,
   "player_id": 128223,
   "position": "ST",
   "rarity": "Uncommon",
@@ -1434,7 +1483,7 @@
    "mpg": 90.0,
    "value": 40000000.0
   },
-  "overall_rating": 94,
+  "overall_rating": 95,
   "player_id": 130164,
   "position": "GK",
   "rarity": "Elite",
@@ -1483,10 +1532,10 @@
    "minutes": 1904.0,
    "value": 35000000.0
   },
-  "overall_rating": 81,
+  "overall_rating": 79,
   "player_id": 131225,
   "position": "FB",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
@@ -1532,7 +1581,7 @@
    "goals": 16.0,
    "value": 90000000.0
   },
-  "overall_rating": 89,
+  "overall_rating": 88,
   "player_id": 131789,
   "position": "ST",
   "rarity": "Rare",
@@ -1728,10 +1777,10 @@
    "minutes": 3058.0,
    "value": 24000000.0
   },
-  "overall_rating": 88,
+  "overall_rating": 83,
   "player_id": 133179,
   "position": "DM",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
@@ -1777,10 +1826,10 @@
    "goals": 8.0,
    "value": 160000000.0
   },
-  "overall_rating": 91,
+  "overall_rating": 92,
   "player_id": 134425,
   "position": "W",
-  "rarity": "Rare",
+  "rarity": "Elite",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2023,
@@ -1826,7 +1875,7 @@
    "minutes": 2175.0,
    "value": 60000000.0
   },
-  "overall_rating": 90,
+  "overall_rating": 89,
   "player_id": 138927,
   "position": "FB",
   "rarity": "Rare",
@@ -1835,6 +1884,55 @@
   "season_year": 2023,
   "source_reference": "transfermarkt-datasets 2023/24 league stats of 138927",
   "team_at_edition": 418
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 97
+   },
+   {
+    "label": "Assists",
+    "value": 96
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 95
+   },
+   {
+    "label": "Games",
+    "value": 85
+   },
+   {
+    "label": "Caps",
+    "value": 66
+   },
+   {
+    "label": "Market value",
+    "value": 97
+   }
+  ],
+  "card_id": "1390649:base:2025",
+  "card_series": "Base",
+  "display_name": "Yan Diomande",
+  "inputs": {
+   "appearances": 33.0,
+   "assists": 9.0,
+   "caps": 14.0,
+   "ga90": 0.76,
+   "goals": 12.0,
+   "value": 90000000.0
+  },
+  "overall_rating": 75,
+  "player_id": 1390649,
+  "position": "W",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 1390649",
+  "team_at_edition": 23826
  },
  {
   "artwork_key": "cb-base",
@@ -1924,7 +2022,7 @@
    "mpg": 89.08,
    "value": 100000000.0
   },
-  "overall_rating": 98,
+  "overall_rating": 97,
   "player_id": 139208,
   "position": "CB",
   "rarity": "Iconic",
@@ -1935,7 +2033,7 @@
   "team_at_edition": 31
  },
  {
-  "artwork_key": "w-legend",
+  "artwork_key": "w-peak",
   "attributes": [
    {
     "label": "Goals",
@@ -1963,7 +2061,7 @@
    }
   ],
   "card_id": "140776:legend:career",
-  "card_series": "Legend",
+  "card_series": "Peak Season",
   "display_name": "Yannick Carrasco",
   "inputs": {
    "appearances": 252.0,
@@ -1973,10 +2071,10 @@
    "goals": 46.0,
    "value": 40000000.0
   },
-  "overall_rating": 91,
+  "overall_rating": 86,
   "player_id": 140776,
   "position": "W",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": null,
@@ -2071,7 +2169,7 @@
    "mpg": 73.06,
    "value": 30000000.0
   },
-  "overall_rating": 80,
+  "overall_rating": 74,
   "player_id": 141050,
   "position": "CB",
   "rarity": "Common",
@@ -2080,6 +2178,104 @@
   "season_year": 2022,
   "source_reference": "transfermarkt-datasets 2022/23 league stats of 141050",
   "team_at_edition": 583
+ },
+ {
+  "artwork_key": "am-peak",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 90
+   },
+   {
+    "label": "Assists",
+    "value": 83
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 91
+   },
+   {
+    "label": "Games",
+    "value": 86
+   },
+   {
+    "label": "Caps",
+    "value": 73
+   },
+   {
+    "label": "Market value",
+    "value": 78
+   }
+  ],
+  "card_id": "141660:peak:2017",
+  "card_series": "Peak Season",
+  "display_name": "Jesse Lingard",
+  "inputs": {
+   "appearances": 33.0,
+   "assists": 6.0,
+   "caps": 32.0,
+   "ga90": 0.69,
+   "goals": 8.0,
+   "value": 40000000.0
+  },
+  "overall_rating": 82,
+  "player_id": 141660,
+  "position": "AM",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2017,
+  "source_reference": "transfermarkt-datasets 2017/18 league stats of 141660",
+  "team_at_edition": 985
+ },
+ {
+  "artwork_key": "cm-peak",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 92
+   },
+   {
+    "label": "Minutes",
+    "value": 52
+   },
+   {
+    "label": "Assists",
+    "value": 96
+   },
+   {
+    "label": "Goals",
+    "value": 82
+   },
+   {
+    "label": "Caps",
+    "value": 81
+   },
+   {
+    "label": "Market value",
+    "value": 86
+   }
+  ],
+  "card_id": "143424:peak:2017",
+  "card_series": "Peak Season",
+  "display_name": "Alex Oxlade-Chamberlain",
+  "inputs": {
+   "appearances": 35.0,
+   "assists": 7.0,
+   "caps": 35.0,
+   "goals": 3.0,
+   "minutes": 1726.0,
+   "value": 40000000.0
+  },
+  "overall_rating": 85,
+  "player_id": 143424,
+  "position": "CM",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2017,
+  "source_reference": "transfermarkt-datasets 2017/18 league stats of 143424",
+  "team_at_edition": 31
  },
  {
   "artwork_key": "w-base",
@@ -2169,7 +2365,7 @@
    "mpg": 84.52,
    "value": 25000000.0
   },
-  "overall_rating": 83,
+  "overall_rating": 82,
   "player_id": 145707,
   "position": "CB",
   "rarity": "Uncommon",
@@ -2218,7 +2414,7 @@
    "goals": 14.0,
    "value": 55000000.0
   },
-  "overall_rating": 84,
+  "overall_rating": 83,
   "player_id": 145988,
   "position": "W",
   "rarity": "Uncommon",
@@ -2262,7 +2458,7 @@
    "mpg": 86.56,
    "value": 20000000.0
   },
-  "overall_rating": 72,
+  "overall_rating": 67,
   "player_id": 146227,
   "position": "GK",
   "rarity": "Common",
@@ -2311,10 +2507,10 @@
    "minutes": 3214.0,
    "value": 25000000.0
   },
-  "overall_rating": 85,
+  "overall_rating": 79,
   "player_id": 148252,
   "position": "CM",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
@@ -2458,7 +2654,7 @@
    "minutes": 1363.0,
    "value": 90000000.0
   },
-  "overall_rating": 86,
+  "overall_rating": 82,
   "player_id": 148928,
   "position": "CM",
   "rarity": "Uncommon",
@@ -2507,7 +2703,7 @@
    "goals": 3.0,
    "value": 35000000.0
   },
-  "overall_rating": 73,
+  "overall_rating": 69,
   "player_id": 149729,
   "position": "AM",
   "rarity": "Common",
@@ -2556,10 +2752,10 @@
    "goals": 11.0,
    "value": 23000000.0
   },
-  "overall_rating": 81,
+  "overall_rating": 80,
   "player_id": 15185,
   "position": "ST",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2012,
@@ -2605,7 +2801,7 @@
    "minutes": 1954.0,
    "value": 70000000.0
   },
-  "overall_rating": 91,
+  "overall_rating": 90,
   "player_id": 153084,
   "position": "CM",
   "rarity": "Rare",
@@ -2616,7 +2812,7 @@
   "team_at_edition": 27
  },
  {
-  "artwork_key": "dm-legend",
+  "artwork_key": "dm-peak",
   "attributes": [
    {
     "label": "Games",
@@ -2644,7 +2840,7 @@
    }
   ],
   "card_id": "156617:legend:career",
-  "card_series": "Legend",
+  "card_series": "Peak Season",
   "display_name": "Marcelo Brozovi\u0107",
   "inputs": {
    "appearances": 261.0,
@@ -2654,10 +2850,10 @@
    "minutes": 19768.0,
    "value": 60000000.0
   },
-  "overall_rating": 94,
+  "overall_rating": 89,
   "player_id": 156617,
   "position": "DM",
-  "rarity": "Elite",
+  "rarity": "Rare",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": null,
@@ -2703,7 +2899,7 @@
    "goals": 2.0,
    "value": 35000000.0
   },
-  "overall_rating": 73,
+  "overall_rating": 68,
   "player_id": 157635,
   "position": "ST",
   "rarity": "Common",
@@ -2752,7 +2948,7 @@
    "minutes": 2457.0,
    "value": 30000000.0
   },
-  "overall_rating": 90,
+  "overall_rating": 87,
   "player_id": 15799,
   "position": "CM",
   "rarity": "Rare",
@@ -2801,10 +2997,10 @@
    "goals": 7.0,
    "value": 90000000.0
   },
-  "overall_rating": 88,
+  "overall_rating": 85,
   "player_id": 159471,
   "position": "ST",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
@@ -2850,7 +3046,7 @@
    "goals": 0.0,
    "value": 30000000.0
   },
-  "overall_rating": 72,
+  "overall_rating": 69,
   "player_id": 15956,
   "position": "W",
   "rarity": "Common",
@@ -2899,7 +3095,7 @@
    "goals": 0.0,
    "value": 40000000.0
   },
-  "overall_rating": 79,
+  "overall_rating": 73,
   "player_id": 161011,
   "position": "W",
   "rarity": "Common",
@@ -2948,10 +3144,10 @@
    "minutes": 2847.0,
    "value": 90000000.0
   },
-  "overall_rating": 96,
+  "overall_rating": 94,
   "player_id": 161056,
   "position": "DM",
-  "rarity": "Iconic",
+  "rarity": "Elite",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
@@ -2997,7 +3193,7 @@
    "minutes": 2589.0,
    "value": 80000000.0
   },
-  "overall_rating": 93,
+  "overall_rating": 94,
   "player_id": 16306,
   "position": "DM",
   "rarity": "Elite",
@@ -3046,10 +3242,10 @@
    "mpg": 81.64,
    "value": 80000000.0
   },
-  "overall_rating": 93,
+  "overall_rating": 91,
   "player_id": 164770,
   "position": "CB",
-  "rarity": "Elite",
+  "rarity": "Rare",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": null,
@@ -3095,7 +3291,7 @@
    "minutes": 2644.0,
    "value": 40000000.0
   },
-  "overall_rating": 88,
+  "overall_rating": 90,
   "player_id": 166237,
   "position": "DM",
   "rarity": "Rare",
@@ -3144,7 +3340,7 @@
    "mpg": 70.53,
    "value": 60000000.0
   },
-  "overall_rating": 77,
+  "overall_rating": 75,
   "player_id": 166601,
   "position": "CB",
   "rarity": "Common",
@@ -3193,10 +3389,10 @@
    "goals": 6.0,
    "value": 40000000.0
   },
-  "overall_rating": 82,
+  "overall_rating": 76,
   "player_id": 167727,
   "position": "ST",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2023,
@@ -3242,10 +3438,10 @@
    "minutes": 2715.0,
    "value": 45000000.0
   },
-  "overall_rating": 93,
+  "overall_rating": 88,
   "player_id": 167799,
   "position": "DM",
-  "rarity": "Elite",
+  "rarity": "Rare",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2025,
@@ -3291,7 +3487,7 @@
    "goals": 87.0,
    "value": 55000000.0
   },
-  "overall_rating": 93,
+  "overall_rating": 92,
   "player_id": 167850,
   "position": "ST",
   "rarity": "Elite",
@@ -3340,10 +3536,10 @@
    "goals": 4.0,
    "value": 80000000.0
   },
-  "overall_rating": 82,
+  "overall_rating": 80,
   "player_id": 170527,
   "position": "ST",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2023,
@@ -3389,7 +3585,7 @@
    "minutes": 1583.0,
    "value": 40000000.0
   },
-  "overall_rating": 86,
+  "overall_rating": 82,
   "player_id": 170986,
   "position": "FB",
   "rarity": "Uncommon",
@@ -3531,7 +3727,7 @@
    "mpg": 69.57,
    "value": 40000000.0
   },
-  "overall_rating": 79,
+  "overall_rating": 78,
   "player_id": 175722,
   "position": "CB",
   "rarity": "Common",
@@ -3629,10 +3825,10 @@
    "goals": 10.0,
    "value": 40000000.0
   },
-  "overall_rating": 82,
+  "overall_rating": 76,
   "player_id": 177467,
   "position": "ST",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2025,
@@ -3678,7 +3874,7 @@
    "mpg": 38.22,
    "value": 42000000.0
   },
-  "overall_rating": 76,
+  "overall_rating": 74,
   "player_id": 177476,
   "position": "CB",
   "rarity": "Common",
@@ -3776,7 +3972,7 @@
    "goals": 2.0,
    "value": 40000000.0
   },
-  "overall_rating": 74,
+  "overall_rating": 71,
   "player_id": 179184,
   "position": "ST",
   "rarity": "Common",
@@ -3820,10 +4016,10 @@
    "mpg": 89.26,
    "value": 30000000.0
   },
-  "overall_rating": 92,
+  "overall_rating": 90,
   "player_id": 17965,
   "position": "GK",
-  "rarity": "Elite",
+  "rarity": "Rare",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": null,
@@ -3869,10 +4065,10 @@
    "minutes": 2045.0,
    "value": 50000000.0
   },
-  "overall_rating": 91,
+  "overall_rating": 85,
   "player_id": 181136,
   "position": "CM",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2025,
@@ -3918,10 +4114,10 @@
    "goals": 9.0,
    "value": 45000000.0
   },
-  "overall_rating": 82,
+  "overall_rating": 78,
   "player_id": 181375,
   "position": "ST",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2022,
@@ -3967,7 +4163,7 @@
    "mpg": 78.41,
    "value": 75000000.0
   },
-  "overall_rating": 84,
+  "overall_rating": 83,
   "player_id": 181767,
   "position": "CB",
   "rarity": "Uncommon",
@@ -4109,10 +4305,10 @@
    "mpg": 89.05,
    "value": 45000000.0
   },
-  "overall_rating": 87,
+  "overall_rating": 86,
   "player_id": 182906,
   "position": "GK",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
@@ -4158,7 +4354,7 @@
    "minutes": 2483.0,
    "value": 50000000.0
   },
-  "overall_rating": 91,
+  "overall_rating": 90,
   "player_id": 182913,
   "position": "CM",
   "rarity": "Rare",
@@ -4167,6 +4363,55 @@
   "season_year": 2024,
   "source_reference": "transfermarkt-datasets 2024/25 league stats of 182913",
   "team_at_edition": 244
+ },
+ {
+  "artwork_key": "fb-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 99
+   },
+   {
+    "label": "Minutes",
+    "value": 98
+   },
+   {
+    "label": "Assists",
+    "value": 54
+   },
+   {
+    "label": "Goals",
+    "value": 81
+   },
+   {
+    "label": "Caps",
+    "value": 85
+   },
+   {
+    "label": "Market value",
+    "value": 94
+   }
+  ],
+  "card_id": "183288:base:2025",
+  "card_series": "Base",
+  "display_name": "Luke Shaw",
+  "inputs": {
+   "appearances": 38.0,
+   "assists": 1.0,
+   "caps": 34.0,
+   "goals": 1.0,
+   "minutes": 3233.0,
+   "value": 42000000.0
+  },
+  "overall_rating": 87,
+  "player_id": 183288,
+  "position": "FB",
+  "rarity": "Rare",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 183288",
+  "team_at_edition": 985
  },
  {
   "artwork_key": "cb-base",
@@ -4207,7 +4452,7 @@
    "mpg": 55.53,
    "value": 35000000.0
   },
-  "overall_rating": 75,
+  "overall_rating": 73,
   "player_id": 184573,
   "position": "CB",
   "rarity": "Common",
@@ -4305,10 +4550,10 @@
    "goals": 5.0,
    "value": 50000000.0
   },
-  "overall_rating": 89,
+  "overall_rating": 85,
   "player_id": 187492,
   "position": "AM",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
@@ -4354,7 +4599,7 @@
    "goals": 3.0,
    "value": 40000000.0
   },
-  "overall_rating": 80,
+  "overall_rating": 74,
   "player_id": 187587,
   "position": "W",
   "rarity": "Common",
@@ -4403,7 +4648,7 @@
    "goals": 171.0,
    "value": 60000000.0
   },
-  "overall_rating": 96,
+  "overall_rating": 97,
   "player_id": 18922,
   "position": "ST",
   "rarity": "Iconic",
@@ -4452,10 +4697,10 @@
    "minutes": 2333.0,
    "value": 45000000.0
   },
-  "overall_rating": 88,
+  "overall_rating": 83,
   "player_id": 190393,
   "position": "CM",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
@@ -4501,7 +4746,7 @@
    "goals": 7.0,
    "value": 40000000.0
   },
-  "overall_rating": 80,
+  "overall_rating": 75,
   "player_id": 191891,
   "position": "ST",
   "rarity": "Common",
@@ -4510,6 +4755,50 @@
   "season_year": 2022,
   "source_reference": "transfermarkt-datasets 2022/23 league stats of 191891",
   "team_at_edition": 506
+ },
+ {
+  "artwork_key": "gk-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 54
+   },
+   {
+    "label": "Minutes",
+    "value": 54
+   },
+   {
+    "label": "Minutes/game",
+    "value": 99
+   },
+   {
+    "label": "Caps",
+    "value": 74
+   },
+   {
+    "label": "Market value",
+    "value": 96
+   }
+  ],
+  "card_id": "192279:base:2024",
+  "card_series": "Base",
+  "display_name": "Kepa Arrizabalaga",
+  "inputs": {
+   "appearances": 31.0,
+   "caps": 13.0,
+   "minutes": 2790.0,
+   "mpg": 90.0,
+   "value": 60000000.0
+  },
+  "overall_rating": 83,
+  "player_id": 192279,
+  "position": "GK",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 192279",
+  "team_at_edition": 989
  },
  {
   "artwork_key": "w-base",
@@ -4550,7 +4839,7 @@
    "goals": 8.0,
    "value": 100000000.0
   },
-  "overall_rating": 94,
+  "overall_rating": 92,
   "player_id": 192565,
   "position": "W",
   "rarity": "Elite",
@@ -4599,10 +4888,10 @@
    "mpg": 89.91,
    "value": 35000000.0
   },
-  "overall_rating": 89,
+  "overall_rating": 84,
   "player_id": 192635,
   "position": "CB",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2025,
@@ -4648,10 +4937,10 @@
    "minutes": 2649.0,
    "value": 40000000.0
   },
-  "overall_rating": 85,
+  "overall_rating": 77,
   "player_id": 192735,
   "position": "DM",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
@@ -4697,7 +4986,7 @@
    "mpg": 78.24,
    "value": 25000000.0
   },
-  "overall_rating": 77,
+  "overall_rating": 75,
   "player_id": 192765,
   "position": "CB",
   "rarity": "Common",
@@ -4795,7 +5084,7 @@
    "mpg": 90.0,
    "value": 40000000.0
   },
-  "overall_rating": 91,
+  "overall_rating": 90,
   "player_id": 196357,
   "position": "CB",
   "rarity": "Rare",
@@ -4844,10 +5133,10 @@
    "mpg": 66.37,
    "value": 40000000.0
   },
-  "overall_rating": 83,
+  "overall_rating": 80,
   "player_id": 196948,
   "position": "CB",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2023,
@@ -4893,7 +5182,7 @@
    "goals": 4.0,
    "value": 45000000.0
   },
-  "overall_rating": 80,
+  "overall_rating": 75,
   "player_id": 197300,
   "position": "W",
   "rarity": "Common",
@@ -4902,6 +5191,55 @@
   "season_year": 2025,
   "source_reference": "transfermarkt-datasets 2025/26 league stats of 197300",
   "team_at_edition": 1025
+ },
+ {
+  "artwork_key": "st-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 76
+   },
+   {
+    "label": "Goals/90",
+    "value": 46
+   },
+   {
+    "label": "Assists",
+    "value": 83
+   },
+   {
+    "label": "Games",
+    "value": 92
+   },
+   {
+    "label": "Caps",
+    "value": 73
+   },
+   {
+    "label": "Market value",
+    "value": 67
+   }
+  ],
+  "card_id": "197838:base:2024",
+  "card_series": "Base",
+  "display_name": "Jamie Vardy",
+  "inputs": {
+   "appearances": 35.0,
+   "assists": 4.0,
+   "caps": 26.0,
+   "g90": 0.29,
+   "goals": 9.0,
+   "value": 20000000.0
+  },
+  "overall_rating": 83,
+  "player_id": 197838,
+  "position": "ST",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 197838",
+  "team_at_edition": 1003
  },
  {
   "artwork_key": "st-base",
@@ -4942,10 +5280,10 @@
    "goals": 10.0,
    "value": 45000000.0
   },
-  "overall_rating": 84,
+  "overall_rating": 79,
   "player_id": 198008,
   "position": "ST",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2025,
@@ -4991,7 +5329,7 @@
    "minutes": 1192.0,
    "value": 25000000.0
   },
-  "overall_rating": 78,
+  "overall_rating": 71,
   "player_id": 200056,
   "position": "FB",
   "rarity": "Common",
@@ -5040,10 +5378,10 @@
    "goals": 118.0,
    "value": 150000000.0
   },
-  "overall_rating": 95,
+  "overall_rating": 96,
   "player_id": 200512,
   "position": "W",
-  "rarity": "Elite",
+  "rarity": "Iconic",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": null,
@@ -5089,7 +5427,7 @@
    "goals": 2.0,
    "value": 100000000.0
   },
-  "overall_rating": 82,
+  "overall_rating": 83,
   "player_id": 203460,
   "position": "W",
   "rarity": "Uncommon",
@@ -5138,7 +5476,7 @@
    "goals": 2.0,
    "value": 70000000.0
   },
-  "overall_rating": 79,
+  "overall_rating": 75,
   "player_id": 203496,
   "position": "AM",
   "rarity": "Common",
@@ -5187,10 +5525,10 @@
    "minutes": 1725.0,
    "value": 42000000.0
   },
-  "overall_rating": 82,
+  "overall_rating": 80,
   "player_id": 203853,
   "position": "FB",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2023,
@@ -5236,15 +5574,64 @@
    "mpg": 84.33,
    "value": 65000000.0
   },
-  "overall_rating": 83,
+  "overall_rating": 78,
   "player_id": 204069,
   "position": "CB",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2022,
   "source_reference": "transfermarkt-datasets 2022/23 league stats of 204069",
   "team_at_edition": 46
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 51
+   },
+   {
+    "label": "Assists",
+    "value": 91
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 73
+   },
+   {
+    "label": "Games",
+    "value": 96
+   },
+   {
+    "label": "Caps",
+    "value": 58
+   },
+   {
+    "label": "Market value",
+    "value": 86
+   }
+  ],
+  "card_id": "204103:base:2024",
+  "card_series": "Base",
+  "display_name": "Adama Traor\u00e9",
+  "inputs": {
+   "appearances": 36.0,
+   "assists": 7.0,
+   "caps": 8.0,
+   "ga90": 0.46,
+   "goals": 2.0,
+   "value": 40000000.0
+  },
+  "overall_rating": 79,
+  "player_id": 204103,
+  "position": "W",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 204103",
+  "team_at_edition": 931
  },
  {
   "artwork_key": "am-base",
@@ -5285,7 +5672,7 @@
    "goals": 1.0,
    "value": 70000000.0
   },
-  "overall_rating": 76,
+  "overall_rating": 73,
   "player_id": 205562,
   "position": "AM",
   "rarity": "Common",
@@ -5334,7 +5721,7 @@
    "minutes": 1970.0,
    "value": 28000000.0
   },
-  "overall_rating": 86,
+  "overall_rating": 81,
   "player_id": 205938,
   "position": "CM",
   "rarity": "Uncommon",
@@ -5443,6 +5830,50 @@
   "team_at_edition": 12
  },
  {
+  "artwork_key": "gk-peak",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 64
+   },
+   {
+    "label": "Minutes",
+    "value": 65
+   },
+   {
+    "label": "Minutes/game",
+    "value": 99
+   },
+   {
+    "label": "Caps",
+    "value": 94
+   },
+   {
+    "label": "Market value",
+    "value": 76
+   }
+  ],
+  "card_id": "207834:peak:2020",
+  "card_series": "Peak Season",
+  "display_name": "Yassine Bounou",
+  "inputs": {
+   "appearances": 33.0,
+   "caps": 96.0,
+   "minutes": 2970.0,
+   "mpg": 90.0,
+   "value": 18000000.0
+  },
+  "overall_rating": 82,
+  "player_id": 207834,
+  "position": "GK",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2020,
+  "source_reference": "transfermarkt-datasets 2020/21 league stats of 207834",
+  "team_at_edition": 368
+ },
+ {
   "artwork_key": "cm-base",
   "attributes": [
    {
@@ -5481,10 +5912,10 @@
    "minutes": 2251.0,
    "value": 30000000.0
   },
-  "overall_rating": 86,
+  "overall_rating": 78,
   "player_id": 207877,
   "position": "CM",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2025,
@@ -5530,7 +5961,7 @@
    "goals": 0.0,
    "value": 100000000.0
   },
-  "overall_rating": 67,
+  "overall_rating": 68,
   "player_id": 207929,
   "position": "AM",
   "rarity": "Common",
@@ -5579,7 +6010,7 @@
    "goals": 4.0,
    "value": 50000000.0
   },
-  "overall_rating": 77,
+  "overall_rating": 75,
   "player_id": 217111,
   "position": "W",
   "rarity": "Common",
@@ -5628,10 +6059,10 @@
    "mpg": 82.35,
    "value": 30000000.0
   },
-  "overall_rating": 84,
+  "overall_rating": 74,
   "player_id": 221150,
   "position": "CB",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
@@ -5677,10 +6108,10 @@
    "minutes": 1997.0,
    "value": 32000000.0
   },
-  "overall_rating": 87,
+  "overall_rating": 83,
   "player_id": 223967,
   "position": "FB",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2025,
@@ -5726,7 +6157,7 @@
    "minutes": 2484.0,
    "value": 28000000.0
   },
-  "overall_rating": 79,
+  "overall_rating": 75,
   "player_id": 223979,
   "position": "CM",
   "rarity": "Common",
@@ -5775,7 +6206,7 @@
    "minutes": 21611.0,
    "value": 100000000.0
   },
-  "overall_rating": 93,
+  "overall_rating": 94,
   "player_id": 225083,
   "position": "DM",
   "rarity": "Elite",
@@ -5824,7 +6255,7 @@
    "goals": 8.0,
    "value": 40000000.0
   },
-  "overall_rating": 86,
+  "overall_rating": 82,
   "player_id": 225122,
   "position": "W",
   "rarity": "Uncommon",
@@ -5873,7 +6304,7 @@
    "minutes": 3009.0,
    "value": 50000000.0
   },
-  "overall_rating": 89,
+  "overall_rating": 88,
   "player_id": 225161,
   "position": "DM",
   "rarity": "Rare",
@@ -5882,6 +6313,55 @@
   "season_year": 2018,
   "source_reference": "transfermarkt-datasets 2018/19 league stats of 225161",
   "team_at_edition": 543
+ },
+ {
+  "artwork_key": "dm-legend",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 97
+   },
+   {
+    "label": "Minutes",
+    "value": 98
+   },
+   {
+    "label": "Assists",
+    "value": 97
+   },
+   {
+    "label": "Goals",
+    "value": 99
+   },
+   {
+    "label": "Caps",
+    "value": 87
+   },
+   {
+    "label": "Market value",
+    "value": 98
+   }
+  ],
+  "card_id": "225693:legend:career",
+  "card_series": "Legend",
+  "display_name": "Fabinho",
+  "inputs": {
+   "appearances": 319.0,
+   "assists": 25.0,
+   "caps": 36.0,
+   "goals": 31.0,
+   "minutes": 25930.0,
+   "value": 70000000.0
+  },
+  "overall_rating": 92,
+  "player_id": 225693,
+  "position": "DM",
+  "rarity": "Elite",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": null,
+  "source_reference": "transfermarkt-datasets career league stats of 225693",
+  "team_at_edition": 162
  },
  {
   "artwork_key": "st-peak",
@@ -5922,10 +6402,10 @@
    "goals": 20.0,
    "value": 30000000.0
   },
-  "overall_rating": 87,
+  "overall_rating": 85,
   "player_id": 228645,
   "position": "ST",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2020,
@@ -5971,10 +6451,10 @@
    "mpg": 88.3,
    "value": 35000000.0
   },
-  "overall_rating": 83,
+  "overall_rating": 78,
   "player_id": 228948,
   "position": "CB",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
@@ -6069,10 +6549,10 @@
    "minutes": 2896.0,
    "value": 40000000.0
   },
-  "overall_rating": 89,
+  "overall_rating": 86,
   "player_id": 231572,
   "position": "FB",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
@@ -6113,7 +6593,7 @@
    "mpg": 90.0,
    "value": 45000000.0
   },
-  "overall_rating": 88,
+  "overall_rating": 87,
   "player_id": 234509,
   "position": "GK",
   "rarity": "Rare",
@@ -6304,10 +6784,10 @@
    "goals": 20.0,
    "value": 25000000.0
   },
-  "overall_rating": 86,
+  "overall_rating": 87,
   "player_id": 238407,
   "position": "ST",
-  "rarity": "Uncommon",
+  "rarity": "Rare",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
@@ -6353,7 +6833,7 @@
    "goals": 3.0,
    "value": 30000000.0
   },
-  "overall_rating": 79,
+  "overall_rating": 74,
   "player_id": 238752,
   "position": "W",
   "rarity": "Common",
@@ -6451,7 +6931,7 @@
    "goals": 18.0,
    "value": 90000000.0
   },
-  "overall_rating": 97,
+  "overall_rating": 96,
   "player_id": 240306,
   "position": "AM",
   "rarity": "Iconic",
@@ -6598,10 +7078,10 @@
    "goals": 21.0,
    "value": 50000000.0
   },
-  "overall_rating": 90,
+  "overall_rating": 86,
   "player_id": 242086,
   "position": "ST",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
@@ -6647,7 +7127,7 @@
    "goals": 9.0,
    "value": 32000000.0
   },
-  "overall_rating": 86,
+  "overall_rating": 84,
   "player_id": 242631,
   "position": "W",
   "rarity": "Uncommon",
@@ -6696,10 +7176,10 @@
    "goals": 5.0,
    "value": 65000000.0
   },
-  "overall_rating": 88,
+  "overall_rating": 86,
   "player_id": 243714,
   "position": "W",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
@@ -6745,7 +7225,7 @@
    "minutes": 3032.0,
    "value": 55000000.0
   },
-  "overall_rating": 92,
+  "overall_rating": 93,
   "player_id": 249565,
   "position": "CM",
   "rarity": "Elite",
@@ -6794,15 +7274,113 @@
    "mpg": 73.85,
    "value": 70000000.0
   },
-  "overall_rating": 83,
+  "overall_rating": 79,
   "player_id": 250845,
   "position": "CB",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
   "source_reference": "transfermarkt-datasets 2024/25 league stats of 250845",
   "team_at_edition": 13
+ },
+ {
+  "artwork_key": "st-peak",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 97
+   },
+   {
+    "label": "Goals/90",
+    "value": 90
+   },
+   {
+    "label": "Assists",
+    "value": 83
+   },
+   {
+    "label": "Games",
+    "value": 83
+   },
+   {
+    "label": "Caps",
+    "value": 61
+   },
+   {
+    "label": "Market value",
+    "value": 89
+   }
+  ],
+  "card_id": "251664:peak:2022",
+  "card_series": "Peak Season",
+  "display_name": "Ivan Toney",
+  "inputs": {
+   "appearances": 33.0,
+   "assists": 4.0,
+   "caps": 8.0,
+   "g90": 0.61,
+   "goals": 20.0,
+   "value": 50000000.0
+  },
+  "overall_rating": 73,
+  "player_id": 251664,
+  "position": "ST",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2022,
+  "source_reference": "transfermarkt-datasets 2022/23 league stats of 251664",
+  "team_at_edition": 1148
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 84
+   },
+   {
+    "label": "Assists",
+    "value": 94
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 75
+   },
+   {
+    "label": "Games",
+    "value": 92
+   },
+   {
+    "label": "Caps",
+    "value": 75
+   },
+   {
+    "label": "Market value",
+    "value": 90
+   }
+  ],
+  "card_id": "255508:base:2024",
+  "card_series": "Base",
+  "display_name": "I\u00f1aki Williams",
+  "inputs": {
+   "appearances": 35.0,
+   "assists": 8.0,
+   "caps": 28.0,
+   "ga90": 0.47,
+   "goals": 6.0,
+   "value": 50000000.0
+  },
+  "overall_rating": 88,
+  "player_id": 255508,
+  "position": "W",
+  "rarity": "Rare",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 255508",
+  "team_at_edition": 621
  },
  {
   "artwork_key": "cb-legend",
@@ -6941,10 +7519,10 @@
    "minutes": 2533.0,
    "value": 80000000.0
   },
-  "overall_rating": 90,
+  "overall_rating": 85,
   "player_id": 255942,
   "position": "CM",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2025,
@@ -6990,7 +7568,7 @@
    "minutes": 2198.0,
    "value": 60000000.0
   },
-  "overall_rating": 83,
+  "overall_rating": 81,
   "player_id": 257455,
   "position": "DM",
   "rarity": "Uncommon",
@@ -7039,10 +7617,10 @@
    "goals": 6.0,
    "value": 60000000.0
   },
-  "overall_rating": 81,
+  "overall_rating": 78,
   "player_id": 257462,
   "position": "ST",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2023,
@@ -7088,7 +7666,7 @@
    "mpg": 84.04,
    "value": 80000000.0
   },
-  "overall_rating": 85,
+  "overall_rating": 84,
   "player_id": 258004,
   "position": "CB",
   "rarity": "Uncommon",
@@ -7137,10 +7715,10 @@
    "goals": 8.0,
    "value": 85000000.0
   },
-  "overall_rating": 91,
+  "overall_rating": 93,
   "player_id": 258923,
   "position": "W",
-  "rarity": "Rare",
+  "rarity": "Elite",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2025,
@@ -7186,15 +7764,103 @@
    "mpg": 87.18,
    "value": 35000000.0
   },
-  "overall_rating": 87,
+  "overall_rating": 80,
   "player_id": 260827,
   "position": "CB",
-  "rarity": "Rare",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2025,
   "source_reference": "transfermarkt-datasets 2025/26 league stats of 260827",
   "team_at_edition": 931
+ },
+ {
+  "artwork_key": "gk-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 90
+   },
+   {
+    "label": "Minutes",
+    "value": 90
+   },
+   {
+    "label": "Minutes/game",
+    "value": 99
+   },
+   {
+    "label": "Caps",
+    "value": 88
+   },
+   {
+    "label": "Market value",
+    "value": 87
+   }
+  ],
+  "card_id": "262396:base:2025",
+  "card_series": "Base",
+  "display_name": "Unai Sim\u00f3n",
+  "inputs": {
+   "appearances": 37.0,
+   "caps": 64.0,
+   "minutes": 3330.0,
+   "mpg": 90.0,
+   "value": 30000000.0
+  },
+  "overall_rating": 82,
+  "player_id": 262396,
+  "position": "GK",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 262396",
+  "team_at_edition": 621
+ },
+ {
+  "artwork_key": "gk-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 99
+   },
+   {
+    "label": "Minutes",
+    "value": 99
+   },
+   {
+    "label": "Minutes/game",
+    "value": 99
+   },
+   {
+    "label": "Caps",
+    "value": 74
+   },
+   {
+    "label": "Market value",
+    "value": 93
+   }
+  ],
+  "card_id": "262749:base:2024",
+  "card_series": "Base",
+  "display_name": "David Raya",
+  "inputs": {
+   "appearances": 38.0,
+   "caps": 13.0,
+   "minutes": 3420.0,
+   "mpg": 90.0,
+   "value": 40000000.0
+  },
+  "overall_rating": 89,
+  "player_id": 262749,
+  "position": "GK",
+  "rarity": "Rare",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 262749",
+  "team_at_edition": 11
  },
  {
   "artwork_key": "cm-legend",
@@ -7235,10 +7901,10 @@
    "minutes": 21564.0,
    "value": 90000000.0
   },
-  "overall_rating": 95,
+  "overall_rating": 90,
   "player_id": 266302,
   "position": "CM",
-  "rarity": "Elite",
+  "rarity": "Rare",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": null,
@@ -7284,15 +7950,64 @@
    "goals": 21.0,
    "value": 45000000.0
   },
-  "overall_rating": 88,
+  "overall_rating": 85,
   "player_id": 270541,
   "position": "ST",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
   "source_reference": "transfermarkt-datasets 2024/25 league stats of 270541",
   "team_at_edition": 16
+ },
+ {
+  "artwork_key": "cb-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 38
+   },
+   {
+    "label": "Minutes",
+    "value": 26
+   },
+   {
+    "label": "Minutes/game",
+    "value": 10
+   },
+   {
+    "label": "Goals",
+    "value": 46
+   },
+   {
+    "label": "Caps",
+    "value": 67
+   },
+   {
+    "label": "Market value",
+    "value": 87
+   }
+  ],
+  "card_id": "272622:base:2024",
+  "card_series": "Base",
+  "display_name": "Issa Diop",
+  "inputs": {
+   "appearances": 21.0,
+   "caps": 9.0,
+   "goals": 0.0,
+   "minutes": 1335.0,
+   "mpg": 63.57,
+   "value": 35000000.0
+  },
+  "overall_rating": 75,
+  "player_id": 272622,
+  "position": "CB",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 272622",
+  "team_at_edition": 931
  },
  {
   "artwork_key": "w-base",
@@ -7333,7 +8048,7 @@
    "goals": 11.0,
    "value": 35000000.0
   },
-  "overall_rating": 79,
+  "overall_rating": 78,
   "player_id": 272999,
   "position": "W",
   "rarity": "Common",
@@ -7342,6 +8057,55 @@
   "season_year": 2022,
   "source_reference": "transfermarkt-datasets 2022/23 league stats of 272999",
   "team_at_edition": 762
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 95
+   },
+   {
+    "label": "Assists",
+    "value": 91
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 85
+   },
+   {
+    "label": "Games",
+    "value": 96
+   },
+   {
+    "label": "Caps",
+    "value": 92
+   },
+   {
+    "label": "Market value",
+    "value": 72
+   }
+  ],
+  "card_id": "279455:base:2025",
+  "card_series": "Base",
+  "display_name": "Harry Wilson",
+  "inputs": {
+   "appearances": 36.0,
+   "assists": 7.0,
+   "caps": 69.0,
+   "ga90": 0.57,
+   "goals": 10.0,
+   "value": 25000000.0
+  },
+  "overall_rating": 74,
+  "player_id": 279455,
+  "position": "W",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 279455",
+  "team_at_edition": 931
  },
  {
   "artwork_key": "cm-base",
@@ -7529,7 +8293,7 @@
    "minutes": 1746.0,
    "value": 70000000.0
   },
-  "overall_rating": 83,
+  "overall_rating": 82,
   "player_id": 281963,
   "position": "FB",
   "rarity": "Uncommon",
@@ -7578,7 +8342,7 @@
    "minutes": 2513.0,
    "value": 80000000.0
   },
-  "overall_rating": 91,
+  "overall_rating": 89,
   "player_id": 282411,
   "position": "FB",
   "rarity": "Rare",
@@ -7627,10 +8391,10 @@
    "minutes": 2571.0,
    "value": 45000000.0
   },
-  "overall_rating": 91,
+  "overall_rating": 86,
   "player_id": 283628,
   "position": "DM",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
@@ -7725,7 +8489,7 @@
    "goals": 1.0,
    "value": 35000000.0
   },
-  "overall_rating": 72,
+  "overall_rating": 69,
   "player_id": 284165,
   "position": "W",
   "rarity": "Common",
@@ -7785,6 +8549,55 @@
   "team_at_edition": 46
  },
  {
+  "artwork_key": "fb-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 98
+   },
+   {
+    "label": "Minutes",
+    "value": 94
+   },
+   {
+    "label": "Assists",
+    "value": 72
+   },
+   {
+    "label": "Goals",
+    "value": 99
+   },
+   {
+    "label": "Caps",
+    "value": 83
+   },
+   {
+    "label": "Market value",
+    "value": 97
+   }
+  ],
+  "card_id": "284857:base:2024",
+  "card_series": "Base",
+  "display_name": "Marc Cucurella",
+  "inputs": {
+   "appearances": 36.0,
+   "assists": 2.0,
+   "caps": 30.0,
+   "goals": 5.0,
+   "minutes": 2992.0,
+   "value": 55000000.0
+  },
+  "overall_rating": 91,
+  "player_id": 284857,
+  "position": "FB",
+  "rarity": "Rare",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 284857",
+  "team_at_edition": 631
+ },
+ {
   "artwork_key": "dm-base",
   "attributes": [
    {
@@ -7823,7 +8636,7 @@
    "minutes": 932.0,
    "value": 30000000.0
   },
-  "overall_rating": 74,
+  "overall_rating": 72,
   "player_id": 287579,
   "position": "DM",
   "rarity": "Common",
@@ -7872,7 +8685,7 @@
    "goals": 21.0,
    "value": 120000000.0
   },
-  "overall_rating": 92,
+  "overall_rating": 93,
   "player_id": 288230,
   "position": "ST",
   "rarity": "Elite",
@@ -7921,7 +8734,7 @@
    "minutes": 1424.0,
    "value": 55000000.0
   },
-  "overall_rating": 74,
+  "overall_rating": 72,
   "player_id": 288255,
   "position": "CM",
   "rarity": "Common",
@@ -7970,7 +8783,7 @@
    "goals": 2.0,
    "value": 25000000.0
   },
-  "overall_rating": 70,
+  "overall_rating": 67,
   "player_id": 292246,
   "position": "ST",
   "rarity": "Common",
@@ -8068,7 +8881,7 @@
    "goals": 8.0,
    "value": 30000000.0
   },
-  "overall_rating": 78,
+  "overall_rating": 73,
   "player_id": 293200,
   "position": "AM",
   "rarity": "Common",
@@ -8128,7 +8941,7 @@
   "team_at_edition": 131
  },
  {
-  "artwork_key": "cm-legend",
+  "artwork_key": "cm-peak",
   "attributes": [
    {
     "label": "Games",
@@ -8156,7 +8969,7 @@
    }
   ],
   "card_id": "29364:legend:career",
-  "card_series": "Legend",
+  "card_series": "Peak Season",
   "display_name": "Jo\u00e3o Moutinho",
   "inputs": {
    "appearances": 333.0,
@@ -8166,7 +8979,7 @@
    "minutes": 25858.0,
    "value": 30000000.0
   },
-  "overall_rating": 91,
+  "overall_rating": 87,
   "player_id": 29364,
   "position": "CM",
   "rarity": "Rare",
@@ -8175,6 +8988,50 @@
   "season_year": null,
   "source_reference": "transfermarkt-datasets career league stats of 29364",
   "team_at_edition": 543
+ },
+ {
+  "artwork_key": "gk-peak",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 99
+   },
+   {
+    "label": "Minutes",
+    "value": 99
+   },
+   {
+    "label": "Minutes/game",
+    "value": 99
+   },
+   {
+    "label": "Caps",
+    "value": 99
+   },
+   {
+    "label": "Market value",
+    "value": 43
+   }
+  ],
+  "card_id": "29559:peak:2016",
+  "card_series": "Peak Season",
+  "display_name": "Guillermo Ochoa",
+  "inputs": {
+   "appearances": 38.0,
+   "caps": 153.0,
+   "minutes": 3420.0,
+   "mpg": 90.0,
+   "value": 8000000.0
+  },
+  "overall_rating": 82,
+  "player_id": 29559,
+  "position": "GK",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2016,
+  "source_reference": "transfermarkt-datasets 2016/17 league stats of 29559",
+  "team_at_edition": 16795
  },
  {
   "artwork_key": "am-base",
@@ -8215,7 +9072,7 @@
    "goals": 5.0,
    "value": 90000000.0
   },
-  "overall_rating": 85,
+  "overall_rating": 84,
   "player_id": 296622,
   "position": "AM",
   "rarity": "Uncommon",
@@ -8224,6 +9081,55 @@
   "season_year": 2024,
   "source_reference": "transfermarkt-datasets 2024/25 league stats of 296622",
   "team_at_edition": 405
+ },
+ {
+  "artwork_key": "st-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 90
+   },
+   {
+    "label": "Goals/90",
+    "value": 76
+   },
+   {
+    "label": "Assists",
+    "value": 44
+   },
+   {
+    "label": "Games",
+    "value": 92
+   },
+   {
+    "label": "Caps",
+    "value": 65
+   },
+   {
+    "label": "Market value",
+    "value": 86
+   }
+  ],
+  "card_id": "306024:base:2025",
+  "card_series": "Base",
+  "display_name": "Dominic Calvert-Lewin",
+  "inputs": {
+   "appearances": 35.0,
+   "assists": 1.0,
+   "caps": 12.0,
+   "g90": 0.46,
+   "goals": 14.0,
+   "value": 45000000.0
+  },
+  "overall_rating": 73,
+  "player_id": 306024,
+  "position": "ST",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 306024",
+  "team_at_edition": 399
  },
  {
   "artwork_key": "st-base",
@@ -8275,6 +9181,153 @@
   "team_at_edition": 11
  },
  {
+  "artwork_key": "fb-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 89
+   },
+   {
+    "label": "Minutes",
+    "value": 76
+   },
+   {
+    "label": "Assists",
+    "value": 98
+   },
+   {
+    "label": "Goals",
+    "value": 96
+   },
+   {
+    "label": "Caps",
+    "value": 85
+   },
+   {
+    "label": "Market value",
+    "value": 99
+   }
+  ],
+  "card_id": "314353:base:2024",
+  "card_series": "Base",
+  "display_name": "Trent Alexander-Arnold",
+  "inputs": {
+   "appearances": 33.0,
+   "assists": 7.0,
+   "caps": 34.0,
+   "goals": 3.0,
+   "minutes": 2377.0,
+   "value": 110000000.0
+  },
+  "overall_rating": 88,
+  "player_id": 314353,
+  "position": "FB",
+  "rarity": "Rare",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 314353",
+  "team_at_edition": 31
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 37
+   },
+   {
+    "label": "Assists",
+    "value": 94
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 90
+   },
+   {
+    "label": "Games",
+    "value": 71
+   },
+   {
+    "label": "Caps",
+    "value": 79
+   },
+   {
+    "label": "Market value",
+    "value": 87
+   }
+  ],
+  "card_id": "314678:base:2025",
+  "card_series": "Base",
+  "display_name": "Brahim D\u00edaz",
+  "inputs": {
+   "appearances": 30.0,
+   "assists": 8.0,
+   "caps": 32.0,
+   "ga90": 0.65,
+   "goals": 1.0,
+   "value": 45000000.0
+  },
+  "overall_rating": 73,
+  "player_id": 314678,
+  "position": "W",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 314678",
+  "team_at_edition": 418
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 98
+   },
+   {
+    "label": "Assists",
+    "value": 97
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 92
+   },
+   {
+    "label": "Games",
+    "value": 89
+   },
+   {
+    "label": "Caps",
+    "value": 71
+   },
+   {
+    "label": "Market value",
+    "value": 90
+   }
+  ],
+  "card_id": "314875:base:2024",
+  "card_series": "Base",
+  "display_name": "Jarrod Bowen",
+  "inputs": {
+   "appearances": 34.0,
+   "assists": 10.0,
+   "caps": 22.0,
+   "ga90": 0.69,
+   "goals": 13.0,
+   "value": 50000000.0
+  },
+  "overall_rating": 84,
+  "player_id": 314875,
+  "position": "W",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 314875",
+  "team_at_edition": 379
+ },
+ {
   "artwork_key": "w-base",
   "attributes": [
    {
@@ -8313,7 +9366,7 @@
    "goals": 11.0,
    "value": 60000000.0
   },
-  "overall_rating": 87,
+  "overall_rating": 89,
   "player_id": 315779,
   "position": "W",
   "rarity": "Rare",
@@ -8466,6 +9519,50 @@
   "team_at_edition": 11
  },
  {
+  "artwork_key": "gk-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 15
+   },
+   {
+    "label": "Minutes",
+    "value": 15
+   },
+   {
+    "label": "Minutes/game",
+    "value": 99
+   },
+   {
+    "label": "Caps",
+    "value": 75
+   },
+   {
+    "label": "Market value",
+    "value": 87
+   }
+  ],
+  "card_id": "318470:base:2025",
+  "card_series": "Base",
+  "display_name": "Matvey Safonov",
+  "inputs": {
+   "appearances": 15.0,
+   "caps": 18.0,
+   "minutes": 1350.0,
+   "mpg": 90.0,
+   "value": 30000000.0
+  },
+  "overall_rating": 66,
+  "player_id": 318470,
+  "position": "GK",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 318470",
+  "team_at_edition": 583
+ },
+ {
   "artwork_key": "st-base",
   "attributes": [
    {
@@ -8504,7 +9601,7 @@
    "goals": 14.0,
    "value": 75000000.0
   },
-  "overall_rating": 88,
+  "overall_rating": 87,
   "player_id": 318528,
   "position": "ST",
   "rarity": "Rare",
@@ -8553,10 +9650,10 @@
    "mpg": 89.32,
    "value": 45000000.0
   },
-  "overall_rating": 87,
+  "overall_rating": 81,
   "player_id": 320141,
   "position": "CB",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2019,
@@ -8602,7 +9699,7 @@
    "minutes": 1951.0,
    "value": 35000000.0
   },
-  "overall_rating": 85,
+  "overall_rating": 84,
   "player_id": 321528,
   "position": "FB",
   "rarity": "Uncommon",
@@ -8651,15 +9748,64 @@
    "goals": 13.0,
    "value": 40000000.0
   },
-  "overall_rating": 88,
+  "overall_rating": 80,
   "player_id": 324278,
   "position": "AM",
-  "rarity": "Rare",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2025,
   "source_reference": "transfermarkt-datasets 2025/26 league stats of 324278",
   "team_at_edition": 23826
+ },
+ {
+  "artwork_key": "st-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 94
+   },
+   {
+    "label": "Goals/90",
+    "value": 86
+   },
+   {
+    "label": "Assists",
+    "value": 97
+   },
+   {
+    "label": "Games",
+    "value": 99
+   },
+   {
+    "label": "Caps",
+    "value": 71
+   },
+   {
+    "label": "Market value",
+    "value": 92
+   }
+  ],
+  "card_id": "324358:base:2024",
+  "card_series": "Base",
+  "display_name": "Ollie Watkins",
+  "inputs": {
+   "appearances": 38.0,
+   "assists": 8.0,
+   "caps": 23.0,
+   "g90": 0.55,
+   "goals": 16.0,
+   "value": 65000000.0
+  },
+  "overall_rating": 81,
+  "player_id": 324358,
+  "position": "ST",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 324358",
+  "team_at_edition": 405
  },
  {
   "artwork_key": "cm-legend",
@@ -8700,15 +9846,64 @@
    "minutes": 27329.0,
    "value": 70000000.0
   },
-  "overall_rating": 97,
+  "overall_rating": 93,
   "player_id": 32467,
   "position": "CM",
-  "rarity": "Iconic",
+  "rarity": "Elite",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": null,
   "source_reference": "transfermarkt-datasets career league stats of 32467",
   "team_at_edition": 368
+ },
+ {
+  "artwork_key": "st-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 90
+   },
+   {
+    "label": "Goals/90",
+    "value": 87
+   },
+   {
+    "label": "Assists",
+    "value": 44
+   },
+   {
+    "label": "Games",
+    "value": 95
+   },
+   {
+    "label": "Caps",
+    "value": 78
+   },
+   {
+    "label": "Market value",
+    "value": 94
+   }
+  ],
+  "card_id": "325443:base:2025",
+  "card_series": "Base",
+  "display_name": "Viktor Gy\u00f6keres",
+  "inputs": {
+   "appearances": 36.0,
+   "assists": 1.0,
+   "caps": 37.0,
+   "g90": 0.56,
+   "goals": 14.0,
+   "value": 75000000.0
+  },
+  "overall_rating": 74,
+  "player_id": 325443,
+  "position": "ST",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 325443",
+  "team_at_edition": 11
  },
  {
   "artwork_key": "st-base",
@@ -8749,7 +9944,7 @@
    "goals": 18.0,
    "value": 45000000.0
   },
-  "overall_rating": 89,
+  "overall_rating": 88,
   "player_id": 326029,
   "position": "ST",
   "rarity": "Rare",
@@ -8798,7 +9993,7 @@
    "mpg": 73.38,
    "value": 75000000.0
   },
-  "overall_rating": 84,
+  "overall_rating": 82,
   "player_id": 326031,
   "position": "CB",
   "rarity": "Uncommon",
@@ -8858,6 +10053,55 @@
   "team_at_edition": 131
  },
  {
+  "artwork_key": "st-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 40
+   },
+   {
+    "label": "Goals/90",
+    "value": 38
+   },
+   {
+    "label": "Assists",
+    "value": 88
+   },
+   {
+    "label": "Games",
+    "value": 64
+   },
+   {
+    "label": "Caps",
+    "value": 64
+   },
+   {
+    "label": "Market value",
+    "value": 89
+   }
+  ],
+  "card_id": "331726:base:2024",
+  "card_series": "Base",
+  "display_name": "Tammy Abraham",
+  "inputs": {
+   "appearances": 29.0,
+   "assists": 5.0,
+   "caps": 11.0,
+   "g90": 0.23,
+   "goals": 3.0,
+   "value": 50000000.0
+  },
+  "overall_rating": 68,
+  "player_id": 331726,
+  "position": "ST",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 331726",
+  "team_at_edition": 5
+ },
+ {
   "artwork_key": "cm-base",
   "attributes": [
    {
@@ -8896,7 +10140,7 @@
    "minutes": 2841.0,
    "value": 30000000.0
   },
-  "overall_rating": 89,
+  "overall_rating": 88,
   "player_id": 332697,
   "position": "CM",
   "rarity": "Rare",
@@ -8994,7 +10238,7 @@
    "minutes": 2148.0,
    "value": 45000000.0
   },
-  "overall_rating": 77,
+  "overall_rating": 74,
   "player_id": 334526,
   "position": "DM",
   "rarity": "Common",
@@ -9043,10 +10287,10 @@
    "goals": 5.0,
    "value": 36500000.0
   },
-  "overall_rating": 82,
+  "overall_rating": 80,
   "player_id": 33706,
   "position": "W",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2016,
@@ -9103,6 +10347,55 @@
   "team_at_edition": 11
  },
  {
+  "artwork_key": "st-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 96
+   },
+   {
+    "label": "Goals/90",
+    "value": 96
+   },
+   {
+    "label": "Assists",
+    "value": 92
+   },
+   {
+    "label": "Games",
+    "value": 64
+   },
+   {
+    "label": "Caps",
+    "value": 66
+   },
+   {
+    "label": "Market value",
+    "value": 74
+   }
+  ],
+  "card_id": "339314:base:2025",
+  "card_series": "Base",
+  "display_name": "Deniz Undav",
+  "inputs": {
+   "appearances": 29.0,
+   "assists": 6.0,
+   "caps": 13.0,
+   "g90": 0.76,
+   "goals": 19.0,
+   "value": 28000000.0
+  },
+  "overall_rating": 85,
+  "player_id": 339314,
+  "position": "ST",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 339314",
+  "team_at_edition": 79
+ },
+ {
   "artwork_key": "fb-base",
   "attributes": [
    {
@@ -9141,10 +10434,10 @@
    "minutes": 2795.0,
    "value": 60000000.0
   },
-  "overall_rating": 92,
+  "overall_rating": 91,
   "player_id": 339808,
   "position": "FB",
-  "rarity": "Elite",
+  "rarity": "Rare",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2023,
@@ -9190,7 +10483,7 @@
    "minutes": 2849.0,
    "value": 32000000.0
   },
-  "overall_rating": 82,
+  "overall_rating": 81,
   "player_id": 340456,
   "position": "FB",
   "rarity": "Uncommon",
@@ -9239,10 +10532,10 @@
    "goals": 10.0,
    "value": 60000000.0
   },
-  "overall_rating": 86,
+  "overall_rating": 87,
   "player_id": 340950,
   "position": "W",
-  "rarity": "Uncommon",
+  "rarity": "Rare",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2023,
@@ -9288,7 +10581,7 @@
    "goals": 9.0,
    "value": 70000000.0
   },
-  "overall_rating": 80,
+  "overall_rating": 78,
   "player_id": 341092,
   "position": "W",
   "rarity": "Common",
@@ -9337,7 +10630,7 @@
    "mpg": 81.77,
    "value": 60000000.0
   },
-  "overall_rating": 78,
+  "overall_rating": 75,
   "player_id": 341429,
   "position": "CB",
   "rarity": "Common",
@@ -9386,10 +10679,10 @@
    "goals": 31.0,
    "value": 200000000.0
   },
-  "overall_rating": 95,
+  "overall_rating": 96,
   "player_id": 342229,
   "position": "ST",
-  "rarity": "Elite",
+  "rarity": "Iconic",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
@@ -9435,7 +10728,7 @@
    "goals": 28.0,
    "value": 200000000.0
   },
-  "overall_rating": 96,
+  "overall_rating": 97,
   "player_id": 342229,
   "position": "ST",
   "rarity": "Iconic",
@@ -9484,10 +10777,10 @@
    "goals": 8.0,
    "value": 75000000.0
   },
-  "overall_rating": 92,
+  "overall_rating": 90,
   "player_id": 343052,
   "position": "W",
-  "rarity": "Elite",
+  "rarity": "Rare",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2025,
@@ -9533,7 +10826,7 @@
    "goals": 7.0,
    "value": 80000000.0
   },
-  "overall_rating": 84,
+  "overall_rating": 83,
   "player_id": 344381,
   "position": "ST",
   "rarity": "Uncommon",
@@ -9582,7 +10875,7 @@
    "mpg": 88.15,
    "value": 70000000.0
   },
-  "overall_rating": 78,
+  "overall_rating": 77,
   "player_id": 344695,
   "position": "CB",
   "rarity": "Common",
@@ -9591,6 +10884,55 @@
   "season_year": 2024,
   "source_reference": "transfermarkt-datasets 2024/25 league stats of 344695",
   "team_at_edition": 27
+ },
+ {
+  "artwork_key": "am-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 58
+   },
+   {
+    "label": "Assists",
+    "value": 15
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 35
+   },
+   {
+    "label": "Games",
+    "value": 39
+   },
+   {
+    "label": "Caps",
+    "value": 76
+   },
+   {
+    "label": "Market value",
+    "value": 90
+   }
+  ],
+  "card_id": "346483:base:2025",
+  "card_series": "Base",
+  "display_name": "Mason Mount",
+  "inputs": {
+   "appearances": 23.0,
+   "assists": 0.0,
+   "caps": 36.0,
+   "ga90": 0.27,
+   "goals": 3.0,
+   "value": 75000000.0
+  },
+  "overall_rating": 66,
+  "player_id": 346483,
+  "position": "AM",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 346483",
+  "team_at_edition": 985
  },
  {
   "artwork_key": "st-base",
@@ -9631,7 +10973,7 @@
    "goals": 23.0,
    "value": 140000000.0
   },
-  "overall_rating": 84,
+  "overall_rating": 85,
   "player_id": 349066,
   "position": "ST",
   "rarity": "Uncommon",
@@ -9640,6 +10982,55 @@
   "season_year": 2024,
   "source_reference": "transfermarkt-datasets 2024/25 league stats of 349066",
   "team_at_edition": 762
+ },
+ {
+  "artwork_key": "fb-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 98
+   },
+   {
+    "label": "Minutes",
+    "value": 98
+   },
+   {
+    "label": "Assists",
+    "value": 99
+   },
+   {
+    "label": "Goals",
+    "value": 56
+   },
+   {
+    "label": "Caps",
+    "value": 93
+   },
+   {
+    "label": "Market value",
+    "value": 91
+   }
+  ],
+  "card_id": "349701:base:2024",
+  "card_series": "Base",
+  "display_name": "Antonee Robinson",
+  "inputs": {
+   "appearances": 36.0,
+   "assists": 10.0,
+   "caps": 58.0,
+   "goals": 0.0,
+   "minutes": 3167.0,
+   "value": 35000000.0
+  },
+  "overall_rating": 78,
+  "player_id": 349701,
+  "position": "FB",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 349701",
+  "team_at_edition": 931
  },
  {
   "artwork_key": "cm-base",
@@ -9729,10 +11120,10 @@
    "minutes": 2533.0,
    "value": 40000000.0
   },
-  "overall_rating": 88,
+  "overall_rating": 86,
   "player_id": 35047,
   "position": "DM",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2025,
@@ -9778,7 +11169,7 @@
    "goals": 15.0,
    "value": 70000000.0
   },
-  "overall_rating": 88,
+  "overall_rating": 89,
   "player_id": 351478,
   "position": "ST",
   "rarity": "Rare",
@@ -9787,6 +11178,55 @@
   "season_year": 2025,
   "source_reference": "transfermarkt-datasets 2025/26 league stats of 351478",
   "team_at_edition": 681
+ },
+ {
+  "artwork_key": "dm-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 25
+   },
+   {
+    "label": "Minutes",
+    "value": 29
+   },
+   {
+    "label": "Assists",
+    "value": 39
+   },
+   {
+    "label": "Goals",
+    "value": 47
+   },
+   {
+    "label": "Caps",
+    "value": 76
+   },
+   {
+    "label": "Market value",
+    "value": 94
+   }
+  ],
+  "card_id": "351749:base:2024",
+  "card_series": "Base",
+  "display_name": "Kalvin Phillips",
+  "inputs": {
+   "appearances": 19.0,
+   "assists": 0.0,
+   "caps": 31.0,
+   "goals": 0.0,
+   "minutes": 1240.0,
+   "value": 50000000.0
+  },
+  "overall_rating": 65,
+  "player_id": 351749,
+  "position": "DM",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 351749",
+  "team_at_edition": 677
  },
  {
   "artwork_key": "dm-base",
@@ -9827,7 +11267,7 @@
    "minutes": 1151.0,
    "value": 40000000.0
   },
-  "overall_rating": 78,
+  "overall_rating": 74,
   "player_id": 351816,
   "position": "DM",
   "rarity": "Common",
@@ -9876,7 +11316,7 @@
    "goals": 120.0,
    "value": 50000000.0
   },
-  "overall_rating": 95,
+  "overall_rating": 92,
   "player_id": 35207,
   "position": "AM",
   "rarity": "Elite",
@@ -9925,15 +11365,162 @@
    "mpg": 72.11,
    "value": 50000000.0
   },
-  "overall_rating": 83,
+  "overall_rating": 80,
   "player_id": 353366,
   "position": "CB",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2025,
   "source_reference": "transfermarkt-datasets 2025/26 league stats of 353366",
   "team_at_edition": 244
+ },
+ {
+  "artwork_key": "cb-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 46
+   },
+   {
+    "label": "Minutes",
+    "value": 48
+   },
+   {
+    "label": "Minutes/game",
+    "value": 47
+   },
+   {
+    "label": "Goals",
+    "value": 98
+   },
+   {
+    "label": "Caps",
+    "value": 89
+   },
+   {
+    "label": "Market value",
+    "value": 97
+   }
+  ],
+  "card_id": "355915:base:2025",
+  "card_series": "Base",
+  "display_name": "Cristian Romero",
+  "inputs": {
+   "appearances": 23.0,
+   "caps": 55.0,
+   "goals": 4.0,
+   "minutes": 1873.0,
+   "mpg": 81.43,
+   "value": 65000000.0
+  },
+  "overall_rating": 78,
+  "player_id": 355915,
+  "position": "CB",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 355915",
+  "team_at_edition": 148
+ },
+ {
+  "artwork_key": "cb-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 97
+   },
+   {
+    "label": "Minutes",
+    "value": 95
+   },
+   {
+    "label": "Minutes/game",
+    "value": 71
+   },
+   {
+    "label": "Goals",
+    "value": 76
+   },
+   {
+    "label": "Caps",
+    "value": 79
+   },
+   {
+    "label": "Market value",
+    "value": 96
+   }
+  ],
+  "card_id": "357119:base:2025",
+  "card_series": "Base",
+  "display_name": "Ibrahima Konat\u00e9",
+  "inputs": {
+   "appearances": 36.0,
+   "caps": 29.0,
+   "goals": 1.0,
+   "minutes": 3100.0,
+   "mpg": 86.11,
+   "value": 60000000.0
+  },
+  "overall_rating": 80,
+  "player_id": 357119,
+  "position": "CB",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 357119",
+  "team_at_edition": 31
+ },
+ {
+  "artwork_key": "fb-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 92
+   },
+   {
+    "label": "Minutes",
+    "value": 84
+   },
+   {
+    "label": "Assists",
+    "value": 83
+   },
+   {
+    "label": "Goals",
+    "value": 81
+   },
+   {
+    "label": "Caps",
+    "value": 85
+   },
+   {
+    "label": "Market value",
+    "value": 94
+   }
+  ],
+  "card_id": "357147:base:2025",
+  "card_series": "Base",
+  "display_name": "Diogo Dalot",
+  "inputs": {
+   "appearances": 34.0,
+   "assists": 3.0,
+   "caps": 37.0,
+   "goals": 1.0,
+   "minutes": 2616.0,
+   "value": 40000000.0
+  },
+  "overall_rating": 86,
+  "player_id": 357147,
+  "position": "FB",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 357147",
+  "team_at_edition": 985
  },
  {
   "artwork_key": "w-base",
@@ -10023,7 +11610,7 @@
    "goals": 10.0,
    "value": 85000000.0
   },
-  "overall_rating": 79,
+  "overall_rating": 78,
   "player_id": 357498,
   "position": "ST",
   "rarity": "Common",
@@ -10072,7 +11659,7 @@
    "minutes": 2938.0,
    "value": 130000000.0
   },
-  "overall_rating": 95,
+  "overall_rating": 94,
   "player_id": 357565,
   "position": "DM",
   "rarity": "Elite",
@@ -10121,7 +11708,7 @@
    "minutes": 3099.0,
    "value": 120000000.0
   },
-  "overall_rating": 89,
+  "overall_rating": 90,
   "player_id": 357662,
   "position": "CM",
   "rarity": "Rare",
@@ -10130,6 +11717,55 @@
   "season_year": 2025,
   "source_reference": "transfermarkt-datasets 2025/26 league stats of 357662",
   "team_at_edition": 11
+ },
+ {
+  "artwork_key": "fb-peak",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 77
+   },
+   {
+    "label": "Minutes",
+    "value": 58
+   },
+   {
+    "label": "Assists",
+    "value": 54
+   },
+   {
+    "label": "Goals",
+    "value": 92
+   },
+   {
+    "label": "Caps",
+    "value": 88
+   },
+   {
+    "label": "Market value",
+    "value": 89
+   }
+  ],
+  "card_id": "361104:peak:2020",
+  "card_series": "Peak Season",
+  "display_name": "Sergi\u00f1o Dest",
+  "inputs": {
+   "appearances": 30.0,
+   "assists": 1.0,
+   "caps": 44.0,
+   "goals": 2.0,
+   "minutes": 1913.0,
+   "value": 30000000.0
+  },
+  "overall_rating": 75,
+  "player_id": 361104,
+  "position": "FB",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2020,
+  "source_reference": "transfermarkt-datasets 2020/21 league stats of 361104",
+  "team_at_edition": 131
  },
  {
   "artwork_key": "w-peak",
@@ -10170,7 +11806,7 @@
    "goals": 8.0,
    "value": 25000000.0
   },
-  "overall_rating": 86,
+  "overall_rating": 82,
   "player_id": 36139,
   "position": "W",
   "rarity": "Uncommon",
@@ -10219,7 +11855,7 @@
    "mpg": 83.95,
    "value": 38000000.0
   },
-  "overall_rating": 73,
+  "overall_rating": 69,
   "player_id": 361914,
   "position": "CB",
   "rarity": "Common",
@@ -10268,7 +11904,7 @@
    "goals": 3.0,
    "value": 80000000.0
   },
-  "overall_rating": 71,
+  "overall_rating": 72,
   "player_id": 363205,
   "position": "ST",
   "rarity": "Common",
@@ -10317,10 +11953,10 @@
    "goals": 19.0,
    "value": 50000000.0
   },
-  "overall_rating": 87,
+  "overall_rating": 85,
   "player_id": 364135,
   "position": "ST",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
@@ -10366,7 +12002,7 @@
    "minutes": 3034.0,
    "value": 130000000.0
   },
-  "overall_rating": 85,
+  "overall_rating": 86,
   "player_id": 369081,
   "position": "CM",
   "rarity": "Uncommon",
@@ -10374,6 +12010,104 @@
   "rating_source": "custom",
   "season_year": 2024,
   "source_reference": "transfermarkt-datasets 2024/25 league stats of 369081",
+  "team_at_edition": 418
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 78
+   },
+   {
+    "label": "Assists",
+    "value": 66
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 71
+   },
+   {
+    "label": "Games",
+    "value": 71
+   },
+   {
+    "label": "Caps",
+    "value": 88
+   },
+   {
+    "label": "Market value",
+    "value": 66
+   }
+  ],
+  "card_id": "370846:base:2024",
+  "card_series": "Base",
+  "display_name": "Timothy Weah",
+  "inputs": {
+   "appearances": 30.0,
+   "assists": 3.0,
+   "caps": 53.0,
+   "ga90": 0.44,
+   "goals": 5.0,
+   "value": 20000000.0
+  },
+  "overall_rating": 67,
+  "player_id": 370846,
+  "position": "W",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 370846",
+  "team_at_edition": 506
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 96
+   },
+   {
+    "label": "Assists",
+    "value": 97
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 97
+   },
+   {
+    "label": "Games",
+    "value": 71
+   },
+   {
+    "label": "Caps",
+    "value": 88
+   },
+   {
+    "label": "Market value",
+    "value": 99
+   }
+  ],
+  "card_id": "371998:base:2024",
+  "card_series": "Base",
+  "display_name": "Vinicius Junior",
+  "inputs": {
+   "appearances": 30.0,
+   "assists": 10.0,
+   "caps": 54.0,
+   "ga90": 0.84,
+   "goals": 11.0,
+   "value": 200000000.0
+  },
+  "overall_rating": 89,
+  "player_id": 371998,
+  "position": "W",
+  "rarity": "Rare",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 371998",
   "team_at_edition": 418
  },
  {
@@ -10415,15 +12149,64 @@
    "minutes": 17885.0,
    "value": 45000000.0
   },
-  "overall_rating": 93,
+  "overall_rating": 90,
   "player_id": 37666,
   "position": "CM",
-  "rarity": "Elite",
+  "rarity": "Rare",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": null,
   "source_reference": "transfermarkt-datasets career league stats of 37666",
   "team_at_edition": 131
+ },
+ {
+  "artwork_key": "st-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 83
+   },
+   {
+    "label": "Goals/90",
+    "value": 82
+   },
+   {
+    "label": "Assists",
+    "value": 83
+   },
+   {
+    "label": "Games",
+    "value": 78
+   },
+   {
+    "label": "Caps",
+    "value": 85
+   },
+   {
+    "label": "Market value",
+    "value": 92
+   }
+  ],
+  "card_id": "378710:base:2025",
+  "card_series": "Base",
+  "display_name": "Richarlison",
+  "inputs": {
+   "appearances": 32.0,
+   "assists": 4.0,
+   "caps": 54.0,
+   "g90": 0.51,
+   "goals": 11.0,
+   "value": 65000000.0
+  },
+  "overall_rating": 77,
+  "player_id": 378710,
+  "position": "ST",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 378710",
+  "team_at_edition": 148
  },
  {
   "artwork_key": "st-base",
@@ -10611,7 +12394,7 @@
    "goals": 1.0,
    "value": 45000000.0
   },
-  "overall_rating": 77,
+  "overall_rating": 75,
   "player_id": 387626,
   "position": "W",
   "rarity": "Common",
@@ -10620,6 +12403,55 @@
   "season_year": 2024,
   "source_reference": "transfermarkt-datasets 2024/25 league stats of 387626",
   "team_at_edition": 405
+ },
+ {
+  "artwork_key": "st-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 96
+   },
+   {
+    "label": "Goals/90",
+    "value": 88
+   },
+   {
+    "label": "Assists",
+    "value": 88
+   },
+   {
+    "label": "Games",
+    "value": 92
+   },
+   {
+    "label": "Caps",
+    "value": 80
+   },
+   {
+    "label": "Market value",
+    "value": 84
+   }
+  ],
+  "card_id": "388165:base:2024",
+  "card_series": "Base",
+  "display_name": "Yoane Wissa",
+  "inputs": {
+   "appearances": 35.0,
+   "assists": 5.0,
+   "caps": 42.0,
+   "g90": 0.58,
+   "goals": 19.0,
+   "value": 42000000.0
+  },
+  "overall_rating": 75,
+  "player_id": 388165,
+  "position": "ST",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 388165",
+  "team_at_edition": 1148
  },
  {
   "artwork_key": "cb-base",
@@ -10660,7 +12492,7 @@
    "mpg": 90.0,
    "value": 55000000.0
   },
-  "overall_rating": 86,
+  "overall_rating": 84,
   "player_id": 388198,
   "position": "CB",
   "rarity": "Uncommon",
@@ -10709,7 +12541,7 @@
    "goals": 107.0,
    "value": 60000000.0
   },
-  "overall_rating": 94,
+  "overall_rating": 92,
   "player_id": 39152,
   "position": "ST",
   "rarity": "Elite",
@@ -10758,7 +12590,7 @@
    "goals": 5.0,
    "value": 55000000.0
   },
-  "overall_rating": 74,
+  "overall_rating": 70,
   "player_id": 392085,
   "position": "ST",
   "rarity": "Common",
@@ -10767,6 +12599,55 @@
   "season_year": 2025,
   "source_reference": "transfermarkt-datasets 2025/26 league stats of 392085",
   "team_at_edition": 410
+ },
+ {
+  "artwork_key": "cb-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 93
+   },
+   {
+    "label": "Minutes",
+    "value": 94
+   },
+   {
+    "label": "Minutes/game",
+    "value": 99
+   },
+   {
+    "label": "Goals",
+    "value": 96
+   },
+   {
+    "label": "Caps",
+    "value": 81
+   },
+   {
+    "label": "Market value",
+    "value": 98
+   }
+  ],
+  "card_id": "392757:base:2024",
+  "card_series": "Base",
+  "display_name": "Marc Gu\u00e9hi",
+  "inputs": {
+   "appearances": 34.0,
+   "caps": 34.0,
+   "goals": 3.0,
+   "minutes": 3060.0,
+   "mpg": 90.0,
+   "value": 70000000.0
+  },
+  "overall_rating": 84,
+  "player_id": 392757,
+  "position": "CB",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 392757",
+  "team_at_edition": 873
  },
  {
   "artwork_key": "dm-base",
@@ -10856,10 +12737,10 @@
    "mpg": 63.28,
    "value": 60000000.0
   },
-  "overall_rating": 83,
+  "overall_rating": 80,
   "player_id": 39728,
   "position": "CB",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2023,
@@ -10905,15 +12786,211 @@
    "minutes": 2068.0,
    "value": 80000000.0
   },
-  "overall_rating": 86,
+  "overall_rating": 88,
   "player_id": 398073,
   "position": "FB",
-  "rarity": "Uncommon",
+  "rarity": "Rare",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
   "source_reference": "transfermarkt-datasets 2024/25 league stats of 398073",
   "team_at_edition": 583
+ },
+ {
+  "artwork_key": "st-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 94
+   },
+   {
+    "label": "Goals/90",
+    "value": 95
+   },
+   {
+    "label": "Assists",
+    "value": 61
+   },
+   {
+    "label": "Games",
+    "value": 83
+   },
+   {
+    "label": "Caps",
+    "value": 89
+   },
+   {
+    "label": "Market value",
+    "value": 89
+   }
+  ],
+  "card_id": "398184:base:2025",
+  "card_series": "Base",
+  "display_name": "Ferran Torres",
+  "inputs": {
+   "appearances": 33.0,
+   "assists": 2.0,
+   "caps": 63.0,
+   "g90": 0.73,
+   "goals": 16.0,
+   "value": 50000000.0
+  },
+  "overall_rating": 78,
+  "player_id": 398184,
+  "position": "ST",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 398184",
+  "team_at_edition": 131
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 63
+   },
+   {
+    "label": "Assists",
+    "value": 83
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 67
+   },
+   {
+    "label": "Games",
+    "value": 76
+   },
+   {
+    "label": "Caps",
+    "value": 72
+   },
+   {
+    "label": "Market value",
+    "value": 98
+   }
+  ],
+  "card_id": "401173:base:2024",
+  "card_series": "Base",
+  "display_name": "Jadon Sancho",
+  "inputs": {
+   "appearances": 31.0,
+   "assists": 5.0,
+   "caps": 23.0,
+   "ga90": 0.41,
+   "goals": 3.0,
+   "value": 130000000.0
+  },
+  "overall_rating": 82,
+  "player_id": 401173,
+  "position": "W",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 401173",
+  "team_at_edition": 631
+ },
+ {
+  "artwork_key": "w-special",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 97
+   },
+   {
+    "label": "Assists",
+    "value": 99
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 99
+   },
+   {
+    "label": "Games",
+    "value": 89
+   },
+   {
+    "label": "Caps",
+    "value": 72
+   },
+   {
+    "label": "Market value",
+    "value": 98
+   }
+  ],
+  "card_id": "401173:special:2018",
+  "card_series": "Special",
+  "display_name": "Jadon Sancho",
+  "inputs": {
+   "appearances": 34.0,
+   "assists": 18.0,
+   "caps": 23.0,
+   "ga90": 1.1,
+   "goals": 12.0,
+   "value": 130000000.0
+  },
+  "overall_rating": 89,
+  "player_id": 401173,
+  "position": "W",
+  "rarity": "Rare",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2018,
+  "source_reference": "transfermarkt-datasets 2018/19 league stats of 401173",
+  "team_at_edition": 16
+ },
+ {
+  "artwork_key": "st-peak",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 99
+   },
+   {
+    "label": "Goals/90",
+    "value": 98
+   },
+   {
+    "label": "Assists",
+    "value": 88
+   },
+   {
+    "label": "Games",
+    "value": 78
+   },
+   {
+    "label": "Caps",
+    "value": 84
+   },
+   {
+    "label": "Market value",
+    "value": 99
+   }
+  ],
+  "card_id": "401923:peak:2022",
+  "card_series": "Peak Season",
+  "display_name": "Victor Osimhen",
+  "inputs": {
+   "appearances": 32.0,
+   "assists": 5.0,
+   "caps": 52.0,
+   "g90": 0.91,
+   "goals": 26.0,
+   "value": 120000000.0
+  },
+  "overall_rating": 82,
+  "player_id": 401923,
+  "position": "ST",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2022,
+  "source_reference": "transfermarkt-datasets 2022/23 league stats of 401923",
+  "team_at_edition": 6195
  },
  {
   "artwork_key": "st-base",
@@ -10954,7 +13031,7 @@
    "goals": 4.0,
    "value": 70000000.0
   },
-  "overall_rating": 82,
+  "overall_rating": 81,
   "player_id": 40433,
   "position": "ST",
   "rarity": "Uncommon",
@@ -11003,7 +13080,7 @@
    "goals": 19.0,
    "value": 70000000.0
   },
-  "overall_rating": 95,
+  "overall_rating": 94,
   "player_id": 40433,
   "position": "ST",
   "rarity": "Elite",
@@ -11052,7 +13129,7 @@
    "goals": 2.0,
    "value": 60000000.0
   },
-  "overall_rating": 79,
+  "overall_rating": 77,
   "player_id": 405398,
   "position": "W",
   "rarity": "Common",
@@ -11101,7 +13178,7 @@
    "goals": 6.0,
    "value": 35000000.0
   },
-  "overall_rating": 77,
+  "overall_rating": 73,
   "player_id": 405885,
   "position": "ST",
   "rarity": "Common",
@@ -11110,6 +13187,55 @@
   "season_year": 2024,
   "source_reference": "transfermarkt-datasets 2024/25 league stats of 405885",
   "team_at_edition": 6195
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 98
+   },
+   {
+    "label": "Assists",
+    "value": 83
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 95
+   },
+   {
+    "label": "Games",
+    "value": 76
+   },
+   {
+    "label": "Caps",
+    "value": 84
+   },
+   {
+    "label": "Market value",
+    "value": 93
+   }
+  ],
+  "card_id": "406040:base:2024",
+  "card_series": "Base",
+  "display_name": "Ademola Lookman",
+  "inputs": {
+   "appearances": 31.0,
+   "assists": 5.0,
+   "caps": 43.0,
+   "ga90": 0.79,
+   "goals": 15.0,
+   "value": 60000000.0
+  },
+  "overall_rating": 81,
+  "player_id": 406040,
+  "position": "W",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 406040",
+  "team_at_edition": 800
  },
  {
   "artwork_key": "st-base",
@@ -11161,6 +13287,300 @@
   "team_at_edition": 46
  },
  {
+  "artwork_key": "am-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 87
+   },
+   {
+    "label": "Assists",
+    "value": 77
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 78
+   },
+   {
+    "label": "Games",
+    "value": 86
+   },
+   {
+    "label": "Caps",
+    "value": 87
+   },
+   {
+    "label": "Market value",
+    "value": 99
+   }
+  ],
+  "card_id": "406635:base:2025",
+  "card_series": "Base",
+  "display_name": "Phil Foden",
+  "inputs": {
+   "appearances": 33.0,
+   "assists": 5.0,
+   "caps": 49.0,
+   "ga90": 0.52,
+   "goals": 7.0,
+   "value": 150000000.0
+  },
+  "overall_rating": 82,
+  "player_id": 406635,
+  "position": "AM",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 406635",
+  "team_at_edition": 281
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 91
+   },
+   {
+    "label": "Assists",
+    "value": 91
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 77
+   },
+   {
+    "label": "Games",
+    "value": 99
+   },
+   {
+    "label": "Caps",
+    "value": 96
+   },
+   {
+    "label": "Market value",
+    "value": 86
+   }
+  ],
+  "card_id": "410225:base:2024",
+  "card_series": "Base",
+  "display_name": "Isma\u00efla Sarr",
+  "inputs": {
+   "appearances": 38.0,
+   "assists": 7.0,
+   "caps": 87.0,
+   "ga90": 0.5,
+   "goals": 8.0,
+   "value": 40000000.0
+  },
+  "overall_rating": 78,
+  "player_id": 410225,
+  "position": "W",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 410225",
+  "team_at_edition": 873
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 99
+   },
+   {
+    "label": "Assists",
+    "value": 99
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 98
+   },
+   {
+    "label": "Games",
+    "value": 96
+   },
+   {
+    "label": "Caps",
+    "value": 84
+   },
+   {
+    "label": "Market value",
+    "value": 97
+   }
+  ],
+  "card_id": "411295:base:2024",
+  "card_series": "Base",
+  "display_name": "Raphinha",
+  "inputs": {
+   "appearances": 36.0,
+   "assists": 12.0,
+   "caps": 41.0,
+   "ga90": 0.95,
+   "goals": 18.0,
+   "value": 90000000.0
+  },
+  "overall_rating": 89,
+  "player_id": 411295,
+  "position": "W",
+  "rarity": "Rare",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 411295",
+  "team_at_edition": 131
+ },
+ {
+  "artwork_key": "fb-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 85
+   },
+   {
+    "label": "Minutes",
+    "value": 83
+   },
+   {
+    "label": "Assists",
+    "value": 83
+   },
+   {
+    "label": "Goals",
+    "value": 92
+   },
+   {
+    "label": "Caps",
+    "value": 92
+   },
+   {
+    "label": "Market value",
+    "value": 98
+   }
+  ],
+  "card_id": "411975:base:2024",
+  "card_series": "Base",
+  "display_name": "Jules Kound\u00e9",
+  "inputs": {
+   "appearances": 32.0,
+   "assists": 3.0,
+   "caps": 54.0,
+   "goals": 2.0,
+   "minutes": 2606.0,
+   "value": 65000000.0
+  },
+  "overall_rating": 84,
+  "player_id": 411975,
+  "position": "FB",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 411975",
+  "team_at_edition": 131
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 84
+   },
+   {
+    "label": "Assists",
+    "value": 88
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 84
+   },
+   {
+    "label": "Games",
+    "value": 71
+   },
+   {
+    "label": "Caps",
+    "value": 82
+   },
+   {
+    "label": "Market value",
+    "value": 97
+   }
+  ],
+  "card_id": "412363:base:2024",
+  "card_series": "Base",
+  "display_name": "Rodrygo",
+  "inputs": {
+   "appearances": 30.0,
+   "assists": 6.0,
+   "caps": 37.0,
+   "ga90": 0.56,
+   "goals": 6.0,
+   "value": 110000000.0
+  },
+  "overall_rating": 78,
+  "player_id": 412363,
+  "position": "W",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 412363",
+  "team_at_edition": 418
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 99
+   },
+   {
+    "label": "Assists",
+    "value": 94
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 94
+   },
+   {
+    "label": "Games",
+    "value": 99
+   },
+   {
+    "label": "Caps",
+    "value": 79
+   },
+   {
+    "label": "Market value",
+    "value": 95
+   }
+  ],
+  "card_id": "413039:base:2024",
+  "card_series": "Base",
+  "display_name": "Bryan Mbeumo",
+  "inputs": {
+   "appearances": 38.0,
+   "assists": 8.0,
+   "caps": 32.0,
+   "ga90": 0.74,
+   "goals": 20.0,
+   "value": 80000000.0
+  },
+  "overall_rating": 83,
+  "player_id": 413039,
+  "position": "W",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 413039",
+  "team_at_edition": 1148
+ },
+ {
   "artwork_key": "dm-base",
   "attributes": [
    {
@@ -11210,6 +13630,55 @@
   "team_at_edition": 418
  },
  {
+  "artwork_key": "cb-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 93
+   },
+   {
+    "label": "Minutes",
+    "value": 90
+   },
+   {
+    "label": "Minutes/game",
+    "value": 72
+   },
+   {
+    "label": "Goals",
+    "value": 90
+   },
+   {
+    "label": "Caps",
+    "value": 77
+   },
+   {
+    "label": "Market value",
+    "value": 90
+   }
+  ],
+  "card_id": "413403:base:2024",
+  "card_series": "Base",
+  "display_name": "Ezri Konsa",
+  "inputs": {
+   "appearances": 34.0,
+   "caps": 25.0,
+   "goals": 2.0,
+   "minutes": 2937.0,
+   "mpg": 86.38,
+   "value": 40000000.0
+  },
+  "overall_rating": 80,
+  "player_id": 413403,
+  "position": "CB",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 413403",
+  "team_at_edition": 405
+ },
+ {
   "artwork_key": "st-base",
   "attributes": [
    {
@@ -11248,10 +13717,10 @@
    "goals": 5.0,
    "value": 35000000.0
   },
-  "overall_rating": 82,
+  "overall_rating": 80,
   "player_id": 41384,
   "position": "ST",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2023,
@@ -11297,7 +13766,7 @@
    "goals": 27.0,
    "value": 200000000.0
   },
-  "overall_rating": 90,
+  "overall_rating": 91,
   "player_id": 418560,
   "position": "ST",
   "rarity": "Rare",
@@ -11346,10 +13815,10 @@
    "goals": 36.0,
    "value": 200000000.0
   },
-  "overall_rating": 90,
+  "overall_rating": 92,
   "player_id": 418560,
   "position": "ST",
-  "rarity": "Rare",
+  "rarity": "Elite",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2022,
@@ -11406,6 +13875,55 @@
   "team_at_edition": 681
  },
  {
+  "artwork_key": "fb-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 32
+   },
+   {
+    "label": "Minutes",
+    "value": 44
+   },
+   {
+    "label": "Assists",
+    "value": 72
+   },
+   {
+    "label": "Goals",
+    "value": 81
+   },
+   {
+    "label": "Caps",
+    "value": 94
+   },
+   {
+    "label": "Market value",
+    "value": 99
+   }
+  ],
+  "card_id": "424204:base:2024",
+  "card_series": "Base",
+  "display_name": "Alphonso Davies",
+  "inputs": {
+   "appearances": 19.0,
+   "assists": 2.0,
+   "caps": 59.0,
+   "goals": 1.0,
+   "minutes": 1562.0,
+   "value": 80000000.0
+  },
+  "overall_rating": 76,
+  "player_id": 424204,
+  "position": "FB",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 424204",
+  "team_at_edition": 27
+ },
+ {
   "artwork_key": "w-legend",
   "attributes": [
    {
@@ -11444,7 +13962,7 @@
    "goals": 74.0,
    "value": 45000000.0
   },
-  "overall_rating": 95,
+  "overall_rating": 93,
   "player_id": 42460,
   "position": "W",
   "rarity": "Elite",
@@ -11455,7 +13973,7 @@
   "team_at_edition": 46
  },
  {
-  "artwork_key": "cb-legend",
+  "artwork_key": "cb-peak",
   "attributes": [
    {
     "label": "Games",
@@ -11483,7 +14001,7 @@
    }
   ],
   "card_id": "42710:legend:career",
-  "card_series": "Legend",
+  "card_series": "Peak Season",
   "display_name": "Toby Alderweireld",
   "inputs": {
    "appearances": 212.0,
@@ -11493,10 +14011,10 @@
    "mpg": 87.23,
    "value": 40000000.0
   },
-  "overall_rating": 91,
+  "overall_rating": 86,
   "player_id": 42710,
   "position": "CB",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": null,
@@ -11504,7 +14022,51 @@
   "team_at_edition": 148
  },
  {
-  "artwork_key": "cb-legend",
+  "artwork_key": "gk-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 90
+   },
+   {
+    "label": "Minutes",
+    "value": 85
+   },
+   {
+    "label": "Minutes/game",
+    "value": 31
+   },
+   {
+    "label": "Caps",
+    "value": 79
+   },
+   {
+    "label": "Market value",
+    "value": 80
+   }
+  ],
+  "card_id": "432298:base:2024",
+  "card_series": "Base",
+  "display_name": "Zion Suzuki",
+  "inputs": {
+   "appearances": 37.0,
+   "caps": 28.0,
+   "minutes": 3315.0,
+   "mpg": 89.59,
+   "value": 20000000.0
+  },
+  "overall_rating": 70,
+  "player_id": 432298,
+  "position": "GK",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 432298",
+  "team_at_edition": 130
+ },
+ {
+  "artwork_key": "cb-peak",
   "attributes": [
    {
     "label": "Games",
@@ -11532,7 +14094,7 @@
    }
   ],
   "card_id": "43250:legend:career",
-  "card_series": "Legend",
+  "card_series": "Peak Season",
   "display_name": "Jan Vertonghen",
   "inputs": {
    "appearances": 232.0,
@@ -11542,10 +14104,10 @@
    "mpg": 86.78,
    "value": 32000000.0
   },
-  "overall_rating": 91,
+  "overall_rating": 86,
   "player_id": 43250,
   "position": "CB",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": null,
@@ -11591,7 +14153,7 @@
    "goals": 16.0,
    "value": 40000000.0
   },
-  "overall_rating": 86,
+  "overall_rating": 83,
   "player_id": 433049,
   "position": "ST",
   "rarity": "Uncommon",
@@ -11640,15 +14202,162 @@
    "goals": 6.0,
    "value": 150000000.0
   },
-  "overall_rating": 91,
+  "overall_rating": 92,
   "player_id": 433177,
   "position": "W",
-  "rarity": "Rare",
+  "rarity": "Elite",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
   "source_reference": "transfermarkt-datasets 2024/25 league stats of 433177",
   "team_at_edition": 11
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 95
+   },
+   {
+    "label": "Assists",
+    "value": 83
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 92
+   },
+   {
+    "label": "Games",
+    "value": 92
+   },
+   {
+    "label": "Caps",
+    "value": 88
+   },
+   {
+    "label": "Market value",
+    "value": 94
+   }
+  ],
+  "card_id": "434675:base:2024",
+  "card_series": "Base",
+  "display_name": "Cody Gakpo",
+  "inputs": {
+   "appearances": 35.0,
+   "assists": 5.0,
+   "caps": 54.0,
+   "ga90": 0.7,
+   "goals": 10.0,
+   "value": 70000000.0
+  },
+  "overall_rating": 77,
+  "player_id": 434675,
+  "position": "W",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 434675",
+  "team_at_edition": 31
+ },
+ {
+  "artwork_key": "cb-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 85
+   },
+   {
+    "label": "Minutes",
+    "value": 83
+   },
+   {
+    "label": "Minutes/game",
+    "value": 70
+   },
+   {
+    "label": "Goals",
+    "value": 96
+   },
+   {
+    "label": "Caps",
+    "value": 75
+   },
+   {
+    "label": "Market value",
+    "value": 99
+   }
+  ],
+  "card_id": "435338:base:2025",
+  "card_series": "Base",
+  "display_name": "Gabriel",
+  "inputs": {
+   "appearances": 32.0,
+   "caps": 22.0,
+   "goals": 3.0,
+   "minutes": 2751.0,
+   "mpg": 85.97,
+   "value": 75000000.0
+  },
+  "overall_rating": 83,
+  "player_id": 435338,
+  "position": "CB",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 435338",
+  "team_at_edition": 11
+ },
+ {
+  "artwork_key": "am-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 87
+   },
+   {
+    "label": "Assists",
+    "value": 91
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 89
+   },
+   {
+    "label": "Games",
+    "value": 96
+   },
+   {
+    "label": "Caps",
+    "value": 74
+   },
+   {
+    "label": "Market value",
+    "value": 76
+   }
+  ],
+  "card_id": "435772:base:2024",
+  "card_series": "Base",
+  "display_name": "Charles De Ketelaere",
+  "inputs": {
+   "appearances": 36.0,
+   "assists": 8.0,
+   "caps": 35.0,
+   "ga90": 0.65,
+   "goals": 7.0,
+   "value": 38000000.0
+  },
+  "overall_rating": 71,
+  "player_id": 435772,
+  "position": "AM",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 435772",
+  "team_at_edition": 800
  },
  {
   "artwork_key": "gk-base",
@@ -11684,10 +14393,10 @@
    "mpg": 90.0,
    "value": 40000000.0
   },
-  "overall_rating": 92,
+  "overall_rating": 90,
   "player_id": 44058,
   "position": "GK",
-  "rarity": "Elite",
+  "rarity": "Rare",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2023,
@@ -11695,7 +14404,7 @@
   "team_at_edition": 506
  },
  {
-  "artwork_key": "am-legend",
+  "artwork_key": "am-peak",
   "attributes": [
    {
     "label": "Goals",
@@ -11723,7 +14432,7 @@
    }
   ],
   "card_id": "44068:legend:career",
-  "card_series": "Legend",
+  "card_series": "Peak Season",
   "display_name": "Juan Mata",
   "inputs": {
    "appearances": 244.0,
@@ -11733,7 +14442,7 @@
    "goals": 46.0,
    "value": 45000000.0
   },
-  "overall_rating": 90,
+  "overall_rating": 89,
   "player_id": 44068,
   "position": "AM",
   "rarity": "Rare",
@@ -11782,15 +14491,59 @@
    "minutes": 19446.0,
    "value": 70000000.0
   },
-  "overall_rating": 95,
+  "overall_rating": 91,
   "player_id": 44162,
   "position": "CM",
-  "rarity": "Elite",
+  "rarity": "Rare",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": null,
   "source_reference": "transfermarkt-datasets career league stats of 44162",
   "team_at_edition": 12
+ },
+ {
+  "artwork_key": "gk-peak",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 99
+   },
+   {
+    "label": "Minutes",
+    "value": 99
+   },
+   {
+    "label": "Minutes/game",
+    "value": 99
+   },
+   {
+    "label": "Caps",
+    "value": 87
+   },
+   {
+    "label": "Market value",
+    "value": 88
+   }
+  ],
+  "card_id": "442531:peak:2018",
+  "card_series": "Peak Season",
+  "display_name": "Edouard Mendy",
+  "inputs": {
+   "appearances": 38.0,
+   "caps": 59.0,
+   "minutes": 3420.0,
+   "mpg": 90.0,
+   "value": 32000000.0
+  },
+  "overall_rating": 87,
+  "player_id": 442531,
+  "position": "GK",
+  "rarity": "Rare",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2018,
+  "source_reference": "transfermarkt-datasets 2018/19 league stats of 442531",
+  "team_at_edition": 1421
  },
  {
   "artwork_key": "st-legend",
@@ -11831,10 +14584,10 @@
    "goals": 230.0,
    "value": 90000000.0
   },
-  "overall_rating": 97,
+  "overall_rating": 92,
   "player_id": 44352,
   "position": "ST",
-  "rarity": "Iconic",
+  "rarity": "Elite",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": null,
@@ -11880,15 +14633,113 @@
    "goals": 40.0,
    "value": 90000000.0
   },
-  "overall_rating": 97,
+  "overall_rating": 92,
   "player_id": 44352,
   "position": "ST",
-  "rarity": "Iconic",
+  "rarity": "Elite",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2015,
   "source_reference": "transfermarkt-datasets 2015/16 league stats of 44352",
   "team_at_edition": 131
+ },
+ {
+  "artwork_key": "am-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 67
+   },
+   {
+    "label": "Assists",
+    "value": 15
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 18
+   },
+   {
+    "label": "Games",
+    "value": 86
+   },
+   {
+    "label": "Caps",
+    "value": 93
+   },
+   {
+    "label": "Market value",
+    "value": 88
+   }
+  ],
+  "card_id": "444523:base:2024",
+  "card_series": "Base",
+  "display_name": "Lucas Paquet\u00e1",
+  "inputs": {
+   "appearances": 33.0,
+   "assists": 0.0,
+   "caps": 67.0,
+   "ga90": 0.15,
+   "goals": 4.0,
+   "value": 65000000.0
+  },
+  "overall_rating": 67,
+  "player_id": 444523,
+  "position": "AM",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 444523",
+  "team_at_edition": 379
+ },
+ {
+  "artwork_key": "st-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 98
+   },
+   {
+    "label": "Goals/90",
+    "value": 96
+   },
+   {
+    "label": "Assists",
+    "value": 99
+   },
+   {
+    "label": "Games",
+    "value": 83
+   },
+   {
+    "label": "Caps",
+    "value": 86
+   },
+   {
+    "label": "Market value",
+    "value": 94
+   }
+  ],
+  "card_id": "445939:base:2024",
+  "card_series": "Base",
+  "display_name": "Omar Marmoush",
+  "inputs": {
+   "appearances": 33.0,
+   "assists": 12.0,
+   "caps": 55.0,
+   "g90": 0.75,
+   "goals": 22.0,
+   "value": 75000000.0
+  },
+  "overall_rating": 79,
+  "player_id": 445939,
+  "position": "ST",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 445939",
+  "team_at_edition": 24
  },
  {
   "artwork_key": "gk-base",
@@ -11924,10 +14775,10 @@
    "mpg": 90.0,
    "value": 20000000.0
   },
-  "overall_rating": 86,
+  "overall_rating": 80,
   "player_id": 45026,
   "position": "GK",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2022,
@@ -12022,7 +14873,7 @@
    "goals": 8.0,
    "value": 32000000.0
   },
-  "overall_rating": 79,
+  "overall_rating": 80,
   "player_id": 45146,
   "position": "ST",
   "rarity": "Common",
@@ -12031,6 +14882,55 @@
   "season_year": 2018,
   "source_reference": "transfermarkt-datasets 2018/19 league stats of 45146",
   "team_at_edition": 244
+ },
+ {
+  "artwork_key": "w-peak",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 19
+   },
+   {
+    "label": "Assists",
+    "value": 17
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 7
+   },
+   {
+    "label": "Games",
+    "value": 14
+   },
+   {
+    "label": "Caps",
+    "value": 80
+   },
+   {
+    "label": "Market value",
+    "value": 86
+   }
+  ],
+  "card_id": "451677:peak:2021",
+  "card_series": "Peak Season",
+  "display_name": "Christos Tzolis",
+  "inputs": {
+   "appearances": 14.0,
+   "assists": 0.0,
+   "caps": 34.0,
+   "ga90": 0.0,
+   "goals": 0.0,
+   "value": 40000000.0
+  },
+  "overall_rating": 59,
+  "player_id": 451677,
+  "position": "W",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2021,
+  "source_reference": "transfermarkt-datasets 2021/22 league stats of 451677",
+  "team_at_edition": 1123
  },
  {
   "artwork_key": "w-legend",
@@ -12071,7 +14971,7 @@
    "goals": 75.0,
    "value": 65000000.0
   },
-  "overall_rating": 97,
+  "overall_rating": 96,
   "player_id": 45320,
   "position": "W",
   "rarity": "Iconic",
@@ -12131,6 +15031,55 @@
   "team_at_edition": 583
  },
  {
+  "artwork_key": "st-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 86
+   },
+   {
+    "label": "Goals/90",
+    "value": 93
+   },
+   {
+    "label": "Assists",
+    "value": 61
+   },
+   {
+    "label": "Games",
+    "value": 59
+   },
+   {
+    "label": "Caps",
+    "value": 65
+   },
+   {
+    "label": "Market value",
+    "value": 93
+   }
+  ],
+  "card_id": "455661:base:2024",
+  "card_series": "Base",
+  "display_name": "Nick Woltemade",
+  "inputs": {
+   "appearances": 28.0,
+   "assists": 2.0,
+   "caps": 12.0,
+   "g90": 0.67,
+   "goals": 12.0,
+   "value": 70000000.0
+  },
+  "overall_rating": 79,
+  "player_id": 455661,
+  "position": "ST",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 455661",
+  "team_at_edition": 79
+ },
+ {
   "artwork_key": "cm-peak",
   "attributes": [
    {
@@ -12169,10 +15118,10 @@
    "minutes": 3035.0,
    "value": 25000000.0
   },
-  "overall_rating": 87,
+  "overall_rating": 83,
   "player_id": 46001,
   "position": "CM",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2013,
@@ -12267,10 +15216,10 @@
    "goals": 13.0,
    "value": 30000000.0
   },
-  "overall_rating": 86,
+  "overall_rating": 80,
   "player_id": 46104,
   "position": "ST",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2012,
@@ -12365,15 +15314,211 @@
    "goals": 14.0,
    "value": 38000000.0
   },
-  "overall_rating": 91,
+  "overall_rating": 86,
   "player_id": 46580,
   "position": "ST",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2025,
   "source_reference": "transfermarkt-datasets 2025/26 league stats of 46580",
   "team_at_edition": 533
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 96
+   },
+   {
+    "label": "Assists",
+    "value": 17
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 98
+   },
+   {
+    "label": "Games",
+    "value": 49
+   },
+   {
+    "label": "Caps",
+    "value": 61
+   },
+   {
+    "label": "Market value",
+    "value": 95
+   }
+  ],
+  "card_id": "466810:base:2025",
+  "card_series": "Base",
+  "display_name": "Ansu Fati",
+  "inputs": {
+   "appearances": 25.0,
+   "assists": 0.0,
+   "caps": 10.0,
+   "ga90": 0.91,
+   "goals": 11.0,
+   "value": 80000000.0
+  },
+  "overall_rating": 77,
+  "player_id": 466810,
+  "position": "W",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 466810",
+  "team_at_edition": 162
+ },
+ {
+  "artwork_key": "am-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 81
+   },
+   {
+    "label": "Assists",
+    "value": 31
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 56
+   },
+   {
+    "label": "Games",
+    "value": 64
+   },
+   {
+    "label": "Caps",
+    "value": 74
+   },
+   {
+    "label": "Market value",
+    "value": 75
+   }
+  ],
+  "card_id": "467437:base:2025",
+  "card_series": "Base",
+  "display_name": "Malik Tillman",
+  "inputs": {
+   "appearances": 29.0,
+   "assists": 1.0,
+   "caps": 35.0,
+   "ga90": 0.38,
+   "goals": 6.0,
+   "value": 35000000.0
+  },
+  "overall_rating": 64,
+  "player_id": 467437,
+  "position": "AM",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 467437",
+  "team_at_edition": 15
+ },
+ {
+  "artwork_key": "fb-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 73
+   },
+   {
+    "label": "Minutes",
+    "value": 60
+   },
+   {
+    "label": "Assists",
+    "value": 94
+   },
+   {
+    "label": "Goals",
+    "value": 92
+   },
+   {
+    "label": "Caps",
+    "value": 81
+   },
+   {
+    "label": "Market value",
+    "value": 99
+   }
+  ],
+  "card_id": "472423:base:2025",
+  "card_series": "Base",
+  "display_name": "Reece James",
+  "inputs": {
+   "appearances": 29.0,
+   "assists": 5.0,
+   "caps": 26.0,
+   "goals": 2.0,
+   "minutes": 1960.0,
+   "value": 70000000.0
+  },
+  "overall_rating": 77,
+  "player_id": 472423,
+  "position": "FB",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 472423",
+  "team_at_edition": 631
+ },
+ {
+  "artwork_key": "st-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 68
+   },
+   {
+    "label": "Goals/90",
+    "value": 56
+   },
+   {
+    "label": "Assists",
+    "value": 44
+   },
+   {
+    "label": "Games",
+    "value": 73
+   },
+   {
+    "label": "Caps",
+    "value": 68
+   },
+   {
+    "label": "Market value",
+    "value": 81
+   }
+  ],
+  "card_id": "473169:base:2025",
+  "card_series": "Base",
+  "display_name": "Brian Brobbey",
+  "inputs": {
+   "appearances": 31.0,
+   "assists": 1.0,
+   "caps": 16.0,
+   "g90": 0.33,
+   "goals": 7.0,
+   "value": 35000000.0
+  },
+  "overall_rating": 70,
+  "player_id": 473169,
+  "position": "ST",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 473169",
+  "team_at_edition": 289
  },
  {
   "artwork_key": "cb-base",
@@ -12414,7 +15559,7 @@
    "mpg": 88.65,
    "value": 80000000.0
   },
-  "overall_rating": 91,
+  "overall_rating": 88,
   "player_id": 475959,
   "position": "CB",
   "rarity": "Rare",
@@ -12423,6 +15568,55 @@
   "season_year": 2024,
   "source_reference": "transfermarkt-datasets 2024/25 league stats of 475959",
   "team_at_edition": 281
+ },
+ {
+  "artwork_key": "fb-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 98
+   },
+   {
+    "label": "Minutes",
+    "value": 98
+   },
+   {
+    "label": "Assists",
+    "value": 94
+   },
+   {
+    "label": "Goals",
+    "value": 92
+   },
+   {
+    "label": "Caps",
+    "value": 76
+   },
+   {
+    "label": "Market value",
+    "value": 94
+   }
+  ],
+  "card_id": "477758:base:2024",
+  "card_series": "Base",
+  "display_name": "Aaron Wan-Bissaka",
+  "inputs": {
+   "appearances": 36.0,
+   "assists": 5.0,
+   "caps": 16.0,
+   "goals": 2.0,
+   "minutes": 3155.0,
+   "value": 40000000.0
+  },
+  "overall_rating": 80,
+  "player_id": 477758,
+  "position": "FB",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 477758",
+  "team_at_edition": 379
  },
  {
   "artwork_key": "dm-base",
@@ -12463,7 +15657,7 @@
    "minutes": 3169.0,
    "value": 90000000.0
   },
-  "overall_rating": 86,
+  "overall_rating": 83,
   "player_id": 478573,
   "position": "DM",
   "rarity": "Uncommon",
@@ -12472,6 +15666,202 @@
   "season_year": 2024,
   "source_reference": "transfermarkt-datasets 2024/25 league stats of 478573",
   "team_at_edition": 31
+ },
+ {
+  "artwork_key": "am-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 90
+   },
+   {
+    "label": "Assists",
+    "value": 91
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 82
+   },
+   {
+    "label": "Games",
+    "value": 90
+   },
+   {
+    "label": "Caps",
+    "value": 65
+   },
+   {
+    "label": "Market value",
+    "value": 88
+   }
+  ],
+  "card_id": "479999:base:2024",
+  "card_series": "Base",
+  "display_name": "Eberechi Eze",
+  "inputs": {
+   "appearances": 34.0,
+   "assists": 8.0,
+   "caps": 20.0,
+   "ga90": 0.55,
+   "goals": 8.0,
+   "value": 65000000.0
+  },
+  "overall_rating": 86,
+  "player_id": 479999,
+  "position": "AM",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 479999",
+  "team_at_edition": 873
+ },
+ {
+  "artwork_key": "cb-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 51
+   },
+   {
+    "label": "Minutes",
+    "value": 16
+   },
+   {
+    "label": "Minutes/game",
+    "value": 2
+   },
+   {
+    "label": "Goals",
+    "value": 96
+   },
+   {
+    "label": "Caps",
+    "value": 78
+   },
+   {
+    "label": "Market value",
+    "value": 98
+   }
+  ],
+  "card_id": "480267:base:2025",
+  "card_series": "Base",
+  "display_name": "Ronald Araujo",
+  "inputs": {
+   "appearances": 24.0,
+   "caps": 27.0,
+   "goals": 3.0,
+   "minutes": 1061.0,
+   "mpg": 44.21,
+   "value": 70000000.0
+  },
+  "overall_rating": 70,
+  "player_id": 480267,
+  "position": "CB",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 480267",
+  "team_at_edition": 131
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 98
+   },
+   {
+    "label": "Assists",
+    "value": 91
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 94
+   },
+   {
+    "label": "Games",
+    "value": 96
+   },
+   {
+    "label": "Caps",
+    "value": 94
+   },
+   {
+    "label": "Market value",
+    "value": 96
+   }
+  ],
+  "card_id": "480692:base:2024",
+  "card_series": "Base",
+  "display_name": "Luis D\u00edaz",
+  "inputs": {
+   "appearances": 36.0,
+   "assists": 7.0,
+   "caps": 79.0,
+   "ga90": 0.75,
+   "goals": 13.0,
+   "value": 85000000.0
+  },
+  "overall_rating": 84,
+  "player_id": 480692,
+  "position": "W",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 480692",
+  "team_at_edition": 31
+ },
+ {
+  "artwork_key": "cb-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 34
+   },
+   {
+    "label": "Minutes",
+    "value": 43
+   },
+   {
+    "label": "Minutes/game",
+    "value": 80
+   },
+   {
+    "label": "Goals",
+    "value": 90
+   },
+   {
+    "label": "Caps",
+    "value": 80
+   },
+   {
+    "label": "Market value",
+    "value": 94
+   }
+  ],
+  "card_id": "480762:base:2024",
+  "card_series": "Base",
+  "display_name": "Lisandro Mart\u00ednez",
+  "inputs": {
+   "appearances": 20.0,
+   "caps": 32.0,
+   "goals": 2.0,
+   "minutes": 1754.0,
+   "mpg": 87.7,
+   "value": 50000000.0
+  },
+  "overall_rating": 70,
+  "player_id": 480762,
+  "position": "CB",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 480762",
+  "team_at_edition": 985
  },
  {
   "artwork_key": "st-legend",
@@ -12512,10 +15902,10 @@
    "goals": 184.0,
    "value": 60000000.0
   },
-  "overall_rating": 96,
+  "overall_rating": 94,
   "player_id": 48280,
   "position": "ST",
-  "rarity": "Iconic",
+  "rarity": "Elite",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": null,
@@ -12561,7 +15951,7 @@
    "goals": 35.0,
    "value": 60000000.0
   },
-  "overall_rating": 95,
+  "overall_rating": 93,
   "player_id": 48280,
   "position": "ST",
   "rarity": "Elite",
@@ -12610,7 +16000,7 @@
    "minutes": 1855.0,
    "value": 40000000.0
   },
-  "overall_rating": 79,
+  "overall_rating": 76,
   "player_id": 483046,
   "position": "FB",
   "rarity": "Common",
@@ -12619,6 +16009,55 @@
   "season_year": 2025,
   "source_reference": "transfermarkt-datasets 2025/26 league stats of 483046",
   "team_at_edition": 27
+ },
+ {
+  "artwork_key": "fb-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 55
+   },
+   {
+    "label": "Minutes",
+    "value": 53
+   },
+   {
+    "label": "Assists",
+    "value": 72
+   },
+   {
+    "label": "Goals",
+    "value": 81
+   },
+   {
+    "label": "Caps",
+    "value": 70
+   },
+   {
+    "label": "Market value",
+    "value": 89
+   }
+  ],
+  "card_id": "483348:base:2024",
+  "card_series": "Base",
+  "display_name": "Djed Spence",
+  "inputs": {
+   "appearances": 25.0,
+   "assists": 2.0,
+   "caps": 11.0,
+   "goals": 1.0,
+   "minutes": 1791.0,
+   "value": 32000000.0
+  },
+  "overall_rating": 67,
+  "player_id": 483348,
+  "position": "FB",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 483348",
+  "team_at_edition": 148
  },
  {
   "artwork_key": "w-base",
@@ -12708,7 +16147,7 @@
    "goals": 4.0,
    "value": 60000000.0
   },
-  "overall_rating": 84,
+  "overall_rating": 83,
   "player_id": 487465,
   "position": "W",
   "rarity": "Uncommon",
@@ -12757,7 +16196,7 @@
    "minutes": 2121.0,
    "value": 140000000.0
   },
-  "overall_rating": 77,
+  "overall_rating": 75,
   "player_id": 487469,
   "position": "DM",
   "rarity": "Common",
@@ -12806,7 +16245,7 @@
    "goals": 10.0,
    "value": 80000000.0
   },
-  "overall_rating": 83,
+  "overall_rating": 82,
   "player_id": 487969,
   "position": "ST",
   "rarity": "Uncommon",
@@ -12817,7 +16256,56 @@
   "team_at_edition": 506
  },
  {
-  "artwork_key": "cm-legend",
+  "artwork_key": "cm-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 78
+   },
+   {
+    "label": "Minutes",
+    "value": 49
+   },
+   {
+    "label": "Assists",
+    "value": 79
+   },
+   {
+    "label": "Goals",
+    "value": 82
+   },
+   {
+    "label": "Caps",
+    "value": 76
+   },
+   {
+    "label": "Market value",
+    "value": 92
+   }
+  ],
+  "card_id": "488362:base:2024",
+  "card_series": "Base",
+  "display_name": "Conor Gallagher",
+  "inputs": {
+   "appearances": 32.0,
+   "assists": 3.0,
+   "caps": 22.0,
+   "goals": 3.0,
+   "minutes": 1633.0,
+   "value": 50000000.0
+  },
+  "overall_rating": 71,
+  "player_id": 488362,
+  "position": "CM",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 488362",
+  "team_at_edition": 13
+ },
+ {
+  "artwork_key": "cm-peak",
   "attributes": [
    {
     "label": "Games",
@@ -12845,7 +16333,7 @@
    }
   ],
   "card_id": "49499:legend:career",
-  "card_series": "Legend",
+  "card_series": "Peak Season",
   "display_name": "Georginio Wijnaldum",
   "inputs": {
    "appearances": 262.0,
@@ -12855,10 +16343,10 @@
    "minutes": 19589.0,
    "value": 50000000.0
   },
-  "overall_rating": 92,
+  "overall_rating": 89,
   "player_id": 49499,
   "position": "CM",
-  "rarity": "Elite",
+  "rarity": "Rare",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": null,
@@ -12904,7 +16392,7 @@
    "mpg": 86.89,
    "value": 100000000.0
   },
-  "overall_rating": 84,
+  "overall_rating": 85,
   "player_id": 495666,
   "position": "CB",
   "rarity": "Uncommon",
@@ -12913,6 +16401,153 @@
   "season_year": 2024,
   "source_reference": "transfermarkt-datasets 2024/25 league stats of 495666",
   "team_at_edition": 11
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 87
+   },
+   {
+    "label": "Assists",
+    "value": 88
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 96
+   },
+   {
+    "label": "Games",
+    "value": 49
+   },
+   {
+    "label": "Caps",
+    "value": 62
+   },
+   {
+    "label": "Market value",
+    "value": 93
+   }
+  ],
+  "card_id": "496094:base:2024",
+  "card_series": "Base",
+  "display_name": "Karim Adeyemi",
+  "inputs": {
+   "appearances": 25.0,
+   "assists": 6.0,
+   "caps": 11.0,
+   "ga90": 0.81,
+   "goals": 7.0,
+   "value": 60000000.0
+  },
+  "overall_rating": 83,
+  "player_id": 496094,
+  "position": "W",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 496094",
+  "team_at_edition": 16
+ },
+ {
+  "artwork_key": "cm-legend",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 93
+   },
+   {
+    "label": "Minutes",
+    "value": 89
+   },
+   {
+    "label": "Assists",
+    "value": 98
+   },
+   {
+    "label": "Goals",
+    "value": 97
+   },
+   {
+    "label": "Caps",
+    "value": 97
+   },
+   {
+    "label": "Market value",
+    "value": 93
+   }
+  ],
+  "card_id": "50057:legend:career",
+  "card_series": "Legend",
+  "display_name": "Aaron Ramsey",
+  "inputs": {
+   "appearances": 270.0,
+   "assists": 52.0,
+   "caps": 86.0,
+   "goals": 40.0,
+   "minutes": 16713.0,
+   "value": 45000000.0
+  },
+  "overall_rating": 90,
+  "player_id": 50057,
+  "position": "CM",
+  "rarity": "Rare",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": null,
+  "source_reference": "transfermarkt-datasets career league stats of 50057",
+  "team_at_edition": 11
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 93
+   },
+   {
+    "label": "Assists",
+    "value": 88
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 90
+   },
+   {
+    "label": "Games",
+    "value": 76
+   },
+   {
+    "label": "Caps",
+    "value": 86
+   },
+   {
+    "label": "Market value",
+    "value": 98
+   }
+  ],
+  "card_id": "502670:base:2024",
+  "card_series": "Base",
+  "display_name": "Khvicha Kvaratskhelia",
+  "inputs": {
+   "appearances": 31.0,
+   "assists": 6.0,
+   "caps": 50.0,
+   "ga90": 0.64,
+   "goals": 9.0,
+   "value": 140000000.0
+  },
+  "overall_rating": 81,
+  "player_id": 502670,
+  "position": "W",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 502670",
+  "team_at_edition": 6195
  },
  {
   "artwork_key": "cb-base",
@@ -12953,15 +16588,260 @@
    "mpg": 84.78,
    "value": 60000000.0
   },
-  "overall_rating": 83,
+  "overall_rating": 80,
   "player_id": 503482,
   "position": "CB",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
   "source_reference": "transfermarkt-datasets 2024/25 league stats of 503482",
   "team_at_edition": 27
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 84
+   },
+   {
+    "label": "Assists",
+    "value": 88
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 72
+   },
+   {
+    "label": "Games",
+    "value": 89
+   },
+   {
+    "label": "Caps",
+    "value": 72
+   },
+   {
+    "label": "Market value",
+    "value": 93
+   }
+  ],
+  "card_id": "503733:base:2024",
+  "card_series": "Base",
+  "display_name": "Anthony Gordon",
+  "inputs": {
+   "appearances": 34.0,
+   "assists": 6.0,
+   "caps": 23.0,
+   "ga90": 0.44,
+   "goals": 6.0,
+   "value": 65000000.0
+  },
+  "overall_rating": 86,
+  "player_id": 503733,
+  "position": "W",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 503733",
+  "team_at_edition": 762
+ },
+ {
+  "artwork_key": "am-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 90
+   },
+   {
+    "label": "Assists",
+    "value": 97
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 81
+   },
+   {
+    "label": "Games",
+    "value": 99
+   },
+   {
+    "label": "Caps",
+    "value": 64
+   },
+   {
+    "label": "Market value",
+    "value": 94
+   }
+  ],
+  "card_id": "503743:base:2024",
+  "card_series": "Base",
+  "display_name": "Morgan Rogers",
+  "inputs": {
+   "appearances": 37.0,
+   "assists": 11.0,
+   "caps": 19.0,
+   "ga90": 0.55,
+   "goals": 8.0,
+   "value": 90000000.0
+  },
+  "overall_rating": 75,
+  "player_id": 503743,
+  "position": "AM",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 503743",
+  "team_at_edition": 405
+ },
+ {
+  "artwork_key": "st-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 89
+   },
+   {
+    "label": "Goals/90",
+    "value": 84
+   },
+   {
+    "label": "Assists",
+    "value": 88
+   },
+   {
+    "label": "Games",
+    "value": 69
+   },
+   {
+    "label": "Caps",
+    "value": 75
+   },
+   {
+    "label": "Market value",
+    "value": 84
+   }
+  ],
+  "card_id": "503770:base:2025",
+  "card_series": "Base",
+  "display_name": "Folarin Balogun",
+  "inputs": {
+   "appearances": 30.0,
+   "assists": 5.0,
+   "caps": 29.0,
+   "g90": 0.52,
+   "goals": 13.0,
+   "value": 40000000.0
+  },
+  "overall_rating": 73,
+  "player_id": 503770,
+  "position": "ST",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 503770",
+  "team_at_edition": 162
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 87
+   },
+   {
+    "label": "Assists",
+    "value": 75
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 76
+   },
+   {
+    "label": "Games",
+    "value": 80
+   },
+   {
+    "label": "Caps",
+    "value": 67
+   },
+   {
+    "label": "Market value",
+    "value": 90
+   }
+  ],
+  "card_id": "503987:base:2024",
+  "card_series": "Base",
+  "display_name": "Noni Madueke",
+  "inputs": {
+   "appearances": 32.0,
+   "assists": 4.0,
+   "caps": 15.0,
+   "ga90": 0.48,
+   "goals": 7.0,
+   "value": 50000000.0
+  },
+  "overall_rating": 70,
+  "player_id": 503987,
+  "position": "W",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 503987",
+  "team_at_edition": 631
+ },
+ {
+  "artwork_key": "st-peak",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 95
+   },
+   {
+    "label": "Goals/90",
+    "value": 94
+   },
+   {
+    "label": "Assists",
+    "value": 74
+   },
+   {
+    "label": "Games",
+    "value": 64
+   },
+   {
+    "label": "Caps",
+    "value": 95
+   },
+   {
+    "label": "Market value",
+    "value": 73
+   }
+  ],
+  "card_id": "50935:peak:2015",
+  "card_series": "Peak Season",
+  "display_name": "Chicharito",
+  "inputs": {
+   "appearances": 29.0,
+   "assists": 3.0,
+   "caps": 109.0,
+   "g90": 0.7,
+   "goals": 17.0,
+   "value": 25000000.0
+  },
+  "overall_rating": 85,
+  "player_id": 50935,
+  "position": "ST",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2015,
+  "source_reference": "transfermarkt-datasets 2015/16 league stats of 50935",
+  "team_at_edition": 15
  },
  {
   "artwork_key": "st-peak",
@@ -13002,7 +16882,7 @@
    "goals": 9.0,
    "value": 28000000.0
   },
-  "overall_rating": 80,
+  "overall_rating": 78,
   "player_id": 51152,
   "position": "ST",
   "rarity": "Common",
@@ -13051,7 +16931,7 @@
    "minutes": 2203.0,
    "value": 45000000.0
   },
-  "overall_rating": 89,
+  "overall_rating": 87,
   "player_id": 51471,
   "position": "CM",
   "rarity": "Rare",
@@ -13060,6 +16940,104 @@
   "season_year": 2024,
   "source_reference": "transfermarkt-datasets 2024/25 league stats of 51471",
   "team_at_edition": 281
+ },
+ {
+  "artwork_key": "st-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 92
+   },
+   {
+    "label": "Goals/90",
+    "value": 84
+   },
+   {
+    "label": "Assists",
+    "value": 92
+   },
+   {
+    "label": "Games",
+    "value": 83
+   },
+   {
+    "label": "Caps",
+    "value": 74
+   },
+   {
+    "label": "Market value",
+    "value": 94
+   }
+  ],
+  "card_id": "517894:base:2024",
+  "card_series": "Base",
+  "display_name": "Matheus Cunha",
+  "inputs": {
+   "appearances": 33.0,
+   "assists": 6.0,
+   "caps": 28.0,
+   "g90": 0.52,
+   "goals": 15.0,
+   "value": 75000000.0
+  },
+  "overall_rating": 78,
+  "player_id": 517894,
+  "position": "ST",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 517894",
+  "team_at_edition": 543
+ },
+ {
+  "artwork_key": "cm-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 99
+   },
+   {
+    "label": "Minutes",
+    "value": 99
+   },
+   {
+    "label": "Assists",
+    "value": 94
+   },
+   {
+    "label": "Goals",
+    "value": 92
+   },
+   {
+    "label": "Caps",
+    "value": 85
+   },
+   {
+    "label": "Market value",
+    "value": 98
+   }
+  ],
+  "card_id": "520624:base:2024",
+  "card_series": "Base",
+  "display_name": "Bruno Guimar\u00e3es",
+  "inputs": {
+   "appearances": 38.0,
+   "assists": 6.0,
+   "caps": 48.0,
+   "goals": 5.0,
+   "minutes": 3287.0,
+   "value": 85000000.0
+  },
+  "overall_rating": 84,
+  "player_id": 520624,
+  "position": "CM",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 520624",
+  "team_at_edition": 762
  },
  {
   "artwork_key": "w-base",
@@ -13100,15 +17078,64 @@
    "goals": 4.0,
    "value": 50000000.0
   },
-  "overall_rating": 83,
+  "overall_rating": 80,
   "player_id": 52769,
   "position": "W",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2023,
   "source_reference": "transfermarkt-datasets 2023/24 league stats of 52769",
   "team_at_edition": 931
+ },
+ {
+  "artwork_key": "st-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 94
+   },
+   {
+    "label": "Goals/90",
+    "value": 87
+   },
+   {
+    "label": "Assists",
+    "value": 88
+   },
+   {
+    "label": "Games",
+    "value": 78
+   },
+   {
+    "label": "Caps",
+    "value": 92
+   },
+   {
+    "label": "Market value",
+    "value": 91
+   }
+  ],
+  "card_id": "533738:base:2024",
+  "card_series": "Base",
+  "display_name": "Jonathan David",
+  "inputs": {
+   "appearances": 32.0,
+   "assists": 5.0,
+   "caps": 82.0,
+   "g90": 0.56,
+   "goals": 16.0,
+   "value": 60000000.0
+  },
+  "overall_rating": 81,
+  "player_id": 533738,
+  "position": "ST",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 533738",
+  "team_at_edition": 1082
  },
  {
   "artwork_key": "cm-base",
@@ -13149,7 +17176,7 @@
    "minutes": 2609.0,
    "value": 100000000.0
   },
-  "overall_rating": 81,
+  "overall_rating": 82,
   "player_id": 534033,
   "position": "CM",
   "rarity": "Uncommon",
@@ -13198,7 +17225,7 @@
    "minutes": 2998.0,
    "value": 50000000.0
   },
-  "overall_rating": 95,
+  "overall_rating": 92,
   "player_id": 53622,
   "position": "CM",
   "rarity": "Elite",
@@ -13207,6 +17234,398 @@
   "season_year": 2023,
   "source_reference": "transfermarkt-datasets 2023/24 league stats of 53622",
   "team_at_edition": 131
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 91
+   },
+   {
+    "label": "Assists",
+    "value": 94
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 95
+   },
+   {
+    "label": "Games",
+    "value": 53
+   },
+   {
+    "label": "Caps",
+    "value": 72
+   },
+   {
+    "label": "Market value",
+    "value": 90
+   }
+  ],
+  "card_id": "536835:base:2024",
+  "card_series": "Base",
+  "display_name": "Amad Diallo",
+  "inputs": {
+   "appearances": 26.0,
+   "assists": 8.0,
+   "caps": 23.0,
+   "ga90": 0.76,
+   "goals": 8.0,
+   "value": 50000000.0
+  },
+  "overall_rating": 71,
+  "player_id": 536835,
+  "position": "W",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 536835",
+  "team_at_edition": 985
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 78
+   },
+   {
+    "label": "Assists",
+    "value": 54
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 64
+   },
+   {
+    "label": "Games",
+    "value": 76
+   },
+   {
+    "label": "Caps",
+    "value": 75
+   },
+   {
+    "label": "Market value",
+    "value": 93
+   }
+  ],
+  "card_id": "537860:base:2023",
+  "card_series": "Base",
+  "display_name": "Mykhaylo Mudryk",
+  "inputs": {
+   "appearances": 31.0,
+   "assists": 2.0,
+   "caps": 28.0,
+   "ga90": 0.4,
+   "goals": 5.0,
+   "value": 60000000.0
+  },
+  "overall_rating": 67,
+  "player_id": 537860,
+  "position": "W",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2023,
+  "source_reference": "transfermarkt-datasets 2023/24 league stats of 537860",
+  "team_at_edition": 631
+ },
+ {
+  "artwork_key": "st-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 83
+   },
+   {
+    "label": "Goals/90",
+    "value": 79
+   },
+   {
+    "label": "Assists",
+    "value": 97
+   },
+   {
+    "label": "Games",
+    "value": 95
+   },
+   {
+    "label": "Caps",
+    "value": 80
+   },
+   {
+    "label": "Market value",
+    "value": 93
+   }
+  ],
+  "card_id": "546543:base:2023",
+  "card_series": "Base",
+  "display_name": "Darwin N\u00fa\u00f1ez",
+  "inputs": {
+   "appearances": 36.0,
+   "assists": 8.0,
+   "caps": 41.0,
+   "g90": 0.48,
+   "goals": 11.0,
+   "value": 70000000.0
+  },
+  "overall_rating": 74,
+  "player_id": 546543,
+  "position": "ST",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2023,
+  "source_reference": "transfermarkt-datasets 2023/24 league stats of 546543",
+  "team_at_edition": 31
+ },
+ {
+  "artwork_key": "cb-peak",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 95
+   },
+   {
+    "label": "Minutes",
+    "value": 95
+   },
+   {
+    "label": "Minutes/game",
+    "value": 86
+   },
+   {
+    "label": "Goals",
+    "value": 99
+   },
+   {
+    "label": "Caps",
+    "value": 99
+   },
+   {
+    "label": "Market value",
+    "value": 87
+   }
+  ],
+  "card_id": "54781:peak:2014",
+  "card_series": "Peak Season",
+  "display_name": "Nicol\u00e1s Otamendi",
+  "inputs": {
+   "appearances": 35.0,
+   "caps": 136.0,
+   "goals": 6.0,
+   "minutes": 3098.0,
+   "mpg": 88.51,
+   "value": 35000000.0
+  },
+  "overall_rating": 89,
+  "player_id": 54781,
+  "position": "CB",
+  "rarity": "Rare",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2014,
+  "source_reference": "transfermarkt-datasets 2014/15 league stats of 54781",
+  "team_at_edition": 1049
+ },
+ {
+  "artwork_key": "st-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 80
+   },
+   {
+    "label": "Goals/90",
+    "value": 98
+   },
+   {
+    "label": "Assists",
+    "value": 74
+   },
+   {
+    "label": "Games",
+    "value": 36
+   },
+   {
+    "label": "Caps",
+    "value": 74
+   },
+   {
+    "label": "Market value",
+    "value": 89
+   }
+  ],
+  "card_id": "550550:base:2024",
+  "card_series": "Base",
+  "display_name": "Gon\u00e7alo Ramos",
+  "inputs": {
+   "appearances": 22.0,
+   "assists": 3.0,
+   "caps": 27.0,
+   "g90": 0.85,
+   "goals": 10.0,
+   "value": 50000000.0
+  },
+  "overall_rating": 80,
+  "player_id": 550550,
+  "position": "ST",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 550550",
+  "team_at_edition": 583
+ },
+ {
+  "artwork_key": "st-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 55
+   },
+   {
+    "label": "Goals/90",
+    "value": 82
+   },
+   {
+    "label": "Assists",
+    "value": 61
+   },
+   {
+    "label": "Games",
+    "value": 12
+   },
+   {
+    "label": "Caps",
+    "value": 83
+   },
+   {
+    "label": "Market value",
+    "value": 89
+   }
+  ],
+  "card_id": "552955:base:2024",
+  "card_series": "Base",
+  "display_name": "Santiago Gimenez",
+  "inputs": {
+   "appearances": 14.0,
+   "assists": 2.0,
+   "caps": 51.0,
+   "g90": 0.5,
+   "goals": 5.0,
+   "value": 50000000.0
+  },
+  "overall_rating": 65,
+  "player_id": 552955,
+  "position": "ST",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 552955",
+  "team_at_edition": 5
+ },
+ {
+  "artwork_key": "fb-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 89
+   },
+   {
+    "label": "Minutes",
+    "value": 84
+   },
+   {
+    "label": "Assists",
+    "value": 97
+   },
+   {
+    "label": "Goals",
+    "value": 92
+   },
+   {
+    "label": "Caps",
+    "value": 79
+   },
+   {
+    "label": "Market value",
+    "value": 95
+   }
+  ],
+  "card_id": "553875:base:2024",
+  "card_series": "Base",
+  "display_name": "Pedro Porro",
+  "inputs": {
+   "appearances": 33.0,
+   "assists": 6.0,
+   "caps": 22.0,
+   "goals": 2.0,
+   "minutes": 2609.0,
+   "value": 45000000.0
+  },
+  "overall_rating": 78,
+  "player_id": 553875,
+  "position": "FB",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 553875",
+  "team_at_edition": 148
+ },
+ {
+  "artwork_key": "am-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 81
+   },
+   {
+    "label": "Assists",
+    "value": 83
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 89
+   },
+   {
+    "label": "Games",
+    "value": 69
+   },
+   {
+    "label": "Caps",
+    "value": 87
+   },
+   {
+    "label": "Market value",
+    "value": 73
+   }
+  ],
+  "card_id": "557149:base:2024",
+  "card_series": "Base",
+  "display_name": "Kang-in Lee",
+  "inputs": {
+   "appearances": 30.0,
+   "assists": 6.0,
+   "caps": 50.0,
+   "ga90": 0.65,
+   "goals": 6.0,
+   "value": 30000000.0
+  },
+  "overall_rating": 81,
+  "player_id": 557149,
+  "position": "AM",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 557149",
+  "team_at_edition": 583
  },
  {
   "artwork_key": "cm-base",
@@ -13247,10 +17666,10 @@
    "minutes": 2412.0,
    "value": 37000000.0
   },
-  "overall_rating": 89,
+  "overall_rating": 86,
   "player_id": 55735,
   "position": "CM",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
@@ -13296,10 +17715,10 @@
    "minutes": 2577.0,
    "value": 37000000.0
   },
-  "overall_rating": 92,
+  "overall_rating": 89,
   "player_id": 55735,
   "position": "CM",
-  "rarity": "Elite",
+  "rarity": "Rare",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2015,
@@ -13307,7 +17726,7 @@
   "team_at_edition": 16
  },
  {
-  "artwork_key": "st-legend",
+  "artwork_key": "st-peak",
   "attributes": [
    {
     "label": "Goals",
@@ -13335,7 +17754,7 @@
    }
   ],
   "card_id": "56416:legend:career",
-  "card_series": "Legend",
+  "card_series": "Peak Season",
   "display_name": "Dries Mertens",
   "inputs": {
    "appearances": 295.0,
@@ -13345,10 +17764,10 @@
    "goals": 113.0,
    "value": 32000000.0
   },
-  "overall_rating": 93,
+  "overall_rating": 88,
   "player_id": 56416,
   "position": "ST",
-  "rarity": "Elite",
+  "rarity": "Rare",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": null,
@@ -13394,7 +17813,7 @@
    "goals": 12.0,
    "value": 150000000.0
   },
-  "overall_rating": 92,
+  "overall_rating": 93,
   "player_id": 566723,
   "position": "W",
   "rarity": "Elite",
@@ -13443,7 +17862,7 @@
    "goals": 15.0,
    "value": 150000000.0
   },
-  "overall_rating": 92,
+  "overall_rating": 93,
   "player_id": 566723,
   "position": "W",
   "rarity": "Elite",
@@ -13492,7 +17911,7 @@
    "goals": 10.0,
    "value": 80000000.0
   },
-  "overall_rating": 84,
+  "overall_rating": 83,
   "player_id": 566931,
   "position": "AM",
   "rarity": "Uncommon",
@@ -13501,6 +17920,104 @@
   "season_year": 2024,
   "source_reference": "transfermarkt-datasets 2024/25 league stats of 566931",
   "team_at_edition": 23826
+ },
+ {
+  "artwork_key": "cm-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 99
+   },
+   {
+    "label": "Minutes",
+    "value": 90
+   },
+   {
+    "label": "Assists",
+    "value": 94
+   },
+   {
+    "label": "Goals",
+    "value": 71
+   },
+   {
+    "label": "Caps",
+    "value": 71
+   },
+   {
+    "label": "Market value",
+    "value": 97
+   }
+  ],
+  "card_id": "567576:base:2024",
+  "card_series": "Base",
+  "display_name": "Elliot Anderson",
+  "inputs": {
+   "appearances": 37.0,
+   "assists": 6.0,
+   "caps": 14.0,
+   "goals": 2.0,
+   "minutes": 2743.0,
+   "value": 75000000.0
+  },
+  "overall_rating": 74,
+  "player_id": 567576,
+  "position": "CM",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 567576",
+  "team_at_edition": 703
+ },
+ {
+  "artwork_key": "am-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 99
+   },
+   {
+    "label": "Assists",
+    "value": 94
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 90
+   },
+   {
+    "label": "Games",
+    "value": 99
+   },
+   {
+    "label": "Caps",
+    "value": 61
+   },
+   {
+    "label": "Market value",
+    "value": 97
+   }
+  ],
+  "card_id": "568177:base:2024",
+  "card_series": "Base",
+  "display_name": "Cole Palmer",
+  "inputs": {
+   "appearances": 37.0,
+   "assists": 9.0,
+   "caps": 14.0,
+   "ga90": 0.67,
+   "goals": 15.0,
+   "value": 130000000.0
+  },
+  "overall_rating": 80,
+  "player_id": 568177,
+  "position": "AM",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 568177",
+  "team_at_edition": 631
  },
  {
   "artwork_key": "cb-base",
@@ -13541,7 +18058,7 @@
    "mpg": 71.65,
    "value": 40000000.0
   },
-  "overall_rating": 77,
+  "overall_rating": 76,
   "player_id": 57500,
   "position": "CB",
   "rarity": "Common",
@@ -13550,6 +18067,55 @@
   "season_year": 2025,
   "source_reference": "transfermarkt-datasets 2025/26 league stats of 57500",
   "team_at_edition": 368
+ },
+ {
+  "artwork_key": "st-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 95
+   },
+   {
+    "label": "Goals/90",
+    "value": 90
+   },
+   {
+    "label": "Assists",
+    "value": 83
+   },
+   {
+    "label": "Games",
+    "value": 98
+   },
+   {
+    "label": "Caps",
+    "value": 86
+   },
+   {
+    "label": "Market value",
+    "value": 98
+   }
+  ],
+  "card_id": "576024:base:2024",
+  "card_series": "Base",
+  "display_name": "Juli\u00e1n Alvarez",
+  "inputs": {
+   "appearances": 37.0,
+   "assists": 4.0,
+   "caps": 56.0,
+   "g90": 0.61,
+   "goals": 17.0,
+   "value": 100000000.0
+  },
+  "overall_rating": 79,
+  "player_id": 576024,
+  "position": "ST",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 576024",
+  "team_at_edition": 13
  },
  {
   "artwork_key": "am-base",
@@ -13601,6 +18167,153 @@
   "team_at_edition": 27
  },
  {
+  "artwork_key": "am-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 93
+   },
+   {
+    "label": "Assists",
+    "value": 94
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 89
+   },
+   {
+    "label": "Games",
+    "value": 75
+   },
+   {
+    "label": "Caps",
+    "value": 89
+   },
+   {
+    "label": "Market value",
+    "value": 99
+   }
+  ],
+  "card_id": "581678:base:2024",
+  "card_series": "Base",
+  "display_name": "Jude Bellingham",
+  "inputs": {
+   "appearances": 31.0,
+   "assists": 9.0,
+   "caps": 53.0,
+   "ga90": 0.65,
+   "goals": 9.0,
+   "value": 180000000.0
+  },
+  "overall_rating": 81,
+  "player_id": 581678,
+  "position": "AM",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 581678",
+  "team_at_edition": 418
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 84
+   },
+   {
+    "label": "Assists",
+    "value": 98
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 89
+   },
+   {
+    "label": "Games",
+    "value": 99
+   },
+   {
+    "label": "Caps",
+    "value": 80
+   },
+   {
+    "label": "Market value",
+    "value": 91
+   }
+  ],
+  "card_id": "583189:base:2024",
+  "card_series": "Base",
+  "display_name": "Anthony Elanga",
+  "inputs": {
+   "appearances": 38.0,
+   "assists": 11.0,
+   "caps": 34.0,
+   "ga90": 0.61,
+   "goals": 6.0,
+   "value": 55000000.0
+  },
+  "overall_rating": 74,
+  "player_id": 583189,
+  "position": "W",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 583189",
+  "team_at_edition": 703
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 96
+   },
+   {
+    "label": "Assists",
+    "value": 88
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 75
+   },
+   {
+    "label": "Games",
+    "value": 98
+   },
+   {
+    "label": "Caps",
+    "value": 82
+   },
+   {
+    "label": "Market value",
+    "value": 95
+   }
+  ],
+  "card_id": "583255:base:2024",
+  "card_series": "Base",
+  "display_name": "Antoine Semenyo",
+  "inputs": {
+   "appearances": 37.0,
+   "assists": 6.0,
+   "caps": 38.0,
+   "ga90": 0.48,
+   "goals": 11.0,
+   "value": 80000000.0
+  },
+  "overall_rating": 77,
+  "player_id": 583255,
+  "position": "W",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 583255",
+  "team_at_edition": 989
+ },
+ {
   "artwork_key": "st-base",
   "attributes": [
    {
@@ -13639,7 +18352,7 @@
    "goals": 5.0,
    "value": 75000000.0
   },
-  "overall_rating": 85,
+  "overall_rating": 84,
   "player_id": 58358,
   "position": "ST",
   "rarity": "Uncommon",
@@ -13688,7 +18401,7 @@
    "goals": 20.0,
    "value": 75000000.0
   },
-  "overall_rating": 93,
+  "overall_rating": 92,
   "player_id": 58358,
   "position": "ST",
   "rarity": "Elite",
@@ -13786,7 +18499,7 @@
    "goals": 17.0,
    "value": 75000000.0
   },
-  "overall_rating": 95,
+  "overall_rating": 94,
   "player_id": 58864,
   "position": "ST",
   "rarity": "Elite",
@@ -13835,7 +18548,7 @@
    "goals": 31.0,
    "value": 75000000.0
   },
-  "overall_rating": 94,
+  "overall_rating": 93,
   "player_id": 58864,
   "position": "ST",
   "rarity": "Elite",
@@ -13884,10 +18597,10 @@
    "mpg": 82.57,
    "value": 65000000.0
   },
-  "overall_rating": 81,
+  "overall_rating": 80,
   "player_id": 59016,
   "position": "CB",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2023,
@@ -13933,10 +18646,10 @@
    "mpg": 88.13,
    "value": 65000000.0
   },
-  "overall_rating": 93,
+  "overall_rating": 91,
   "player_id": 59016,
   "position": "CB",
-  "rarity": "Elite",
+  "rarity": "Rare",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2021,
@@ -13977,7 +18690,7 @@
    "mpg": 90.0,
    "value": 70000000.0
   },
-  "overall_rating": 94,
+  "overall_rating": 92,
   "player_id": 59377,
   "position": "GK",
   "rarity": "Elite",
@@ -14035,6 +18748,55 @@
   "season_year": 2024,
   "source_reference": "transfermarkt-datasets 2024/25 league stats of 598577",
   "team_at_edition": 15
+ },
+ {
+  "artwork_key": "am-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 90
+   },
+   {
+    "label": "Assists",
+    "value": 97
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 96
+   },
+   {
+    "label": "Games",
+    "value": 69
+   },
+   {
+    "label": "Caps",
+    "value": 60
+   },
+   {
+    "label": "Market value",
+    "value": 94
+   }
+  ],
+  "card_id": "607223:base:2024",
+  "card_series": "Base",
+  "display_name": "Rayan Cherki",
+  "inputs": {
+   "appearances": 30.0,
+   "assists": 11.0,
+   "caps": 12.0,
+   "ga90": 0.83,
+   "goals": 8.0,
+   "value": 90000000.0
+  },
+  "overall_rating": 87,
+  "player_id": 607223,
+  "position": "AM",
+  "rarity": "Rare",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 607223",
+  "team_at_edition": 1041
  },
  {
   "artwork_key": "st-base",
@@ -14124,10 +18886,10 @@
    "minutes": 1676.0,
    "value": 80000000.0
   },
-  "overall_rating": 81,
+  "overall_rating": 80,
   "player_id": 616341,
   "position": "FB",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
@@ -14173,7 +18935,7 @@
    "minutes": 2072.0,
    "value": 35000000.0
   },
-  "overall_rating": 88,
+  "overall_rating": 89,
   "player_id": 61651,
   "position": "DM",
   "rarity": "Rare",
@@ -14222,7 +18984,7 @@
    "goals": 6.0,
    "value": 55000000.0
   },
-  "overall_rating": 78,
+  "overall_rating": 79,
   "player_id": 623570,
   "position": "W",
   "rarity": "Common",
@@ -14231,6 +18993,251 @@
   "season_year": 2025,
   "source_reference": "transfermarkt-datasets 2025/26 league stats of 623570",
   "team_at_edition": 29
+ },
+ {
+  "artwork_key": "cm-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 88
+   },
+   {
+    "label": "Minutes",
+    "value": 85
+   },
+   {
+    "label": "Assists",
+    "value": 51
+   },
+   {
+    "label": "Goals",
+    "value": 71
+   },
+   {
+    "label": "Caps",
+    "value": 73
+   },
+   {
+    "label": "Market value",
+    "value": 92
+   }
+  ],
+  "card_id": "624690:base:2024",
+  "card_series": "Base",
+  "display_name": "Manu Kon\u00e9",
+  "inputs": {
+   "appearances": 34.0,
+   "assists": 1.0,
+   "caps": 18.0,
+   "goals": 2.0,
+   "minutes": 2578.0,
+   "value": 50000000.0
+  },
+  "overall_rating": 70,
+  "player_id": 624690,
+  "position": "CM",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 624690",
+  "team_at_edition": 12
+ },
+ {
+  "artwork_key": "st-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 89
+   },
+   {
+    "label": "Goals/90",
+    "value": 79
+   },
+   {
+    "label": "Assists",
+    "value": 88
+   },
+   {
+    "label": "Games",
+    "value": 83
+   },
+   {
+    "label": "Caps",
+    "value": 82
+   },
+   {
+    "label": "Market value",
+    "value": 94
+   }
+  ],
+  "card_id": "627442:base:2024",
+  "card_series": "Base",
+  "display_name": "Benjamin Sesko",
+  "inputs": {
+   "appearances": 33.0,
+   "assists": 5.0,
+   "caps": 45.0,
+   "g90": 0.49,
+   "goals": 13.0,
+   "value": 75000000.0
+  },
+  "overall_rating": 76,
+  "player_id": 627442,
+  "position": "ST",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 627442",
+  "team_at_edition": 23826
+ },
+ {
+  "artwork_key": "am-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 81
+   },
+   {
+    "label": "Assists",
+    "value": 94
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 93
+   },
+   {
+    "label": "Games",
+    "value": 69
+   },
+   {
+    "label": "Caps",
+    "value": 54
+   },
+   {
+    "label": "Market value",
+    "value": 96
+   }
+  ],
+  "card_id": "636703:base:2025",
+  "card_series": "Base",
+  "display_name": "Ferm\u00edn L\u00f3pez",
+  "inputs": {
+   "appearances": 30.0,
+   "assists": 9.0,
+   "caps": 7.0,
+   "ga90": 0.75,
+   "goals": 6.0,
+   "value": 100000000.0
+  },
+  "overall_rating": 81,
+  "player_id": 636703,
+  "position": "AM",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 636703",
+  "team_at_edition": 131
+ },
+ {
+  "artwork_key": "cm-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 49
+   },
+   {
+    "label": "Minutes",
+    "value": 27
+   },
+   {
+    "label": "Assists",
+    "value": 51
+   },
+   {
+    "label": "Goals",
+    "value": 55
+   },
+   {
+    "label": "Caps",
+    "value": 79
+   },
+   {
+    "label": "Market value",
+    "value": 99
+   }
+  ],
+  "card_id": "646740:base:2024",
+  "card_series": "Base",
+  "display_name": "Gavi",
+  "inputs": {
+   "appearances": 26.0,
+   "assists": 1.0,
+   "caps": 32.0,
+   "goals": 1.0,
+   "minutes": 1083.0,
+   "value": 90000000.0
+  },
+  "overall_rating": 69,
+  "player_id": 646740,
+  "position": "CM",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 646740",
+  "team_at_edition": 131
+ },
+ {
+  "artwork_key": "cm-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 96
+   },
+   {
+    "label": "Minutes",
+    "value": 95
+   },
+   {
+    "label": "Assists",
+    "value": 96
+   },
+   {
+    "label": "Goals",
+    "value": 95
+   },
+   {
+    "label": "Caps",
+    "value": 84
+   },
+   {
+    "label": "Market value",
+    "value": 99
+   }
+  ],
+  "card_id": "648195:base:2024",
+  "card_series": "Base",
+  "display_name": "Enzo Fern\u00e1ndez",
+  "inputs": {
+   "appearances": 36.0,
+   "assists": 7.0,
+   "caps": 46.0,
+   "goals": 6.0,
+   "minutes": 2949.0,
+   "value": 90000000.0
+  },
+  "overall_rating": 80,
+  "player_id": 648195,
+  "position": "CM",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 648195",
+  "team_at_edition": 631
  },
  {
   "artwork_key": "dm-legend",
@@ -14271,7 +19278,7 @@
    "minutes": 28881.0,
    "value": 80000000.0
   },
-  "overall_rating": 95,
+  "overall_rating": 94,
   "player_id": 65230,
   "position": "DM",
   "rarity": "Elite",
@@ -14320,7 +19327,7 @@
    "goals": 10.0,
    "value": 30000000.0
   },
-  "overall_rating": 85,
+  "overall_rating": 84,
   "player_id": 65278,
   "position": "W",
   "rarity": "Uncommon",
@@ -14329,6 +19336,251 @@
   "season_year": 2024,
   "source_reference": "transfermarkt-datasets 2024/25 league stats of 65278",
   "team_at_edition": 398
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 91
+   },
+   {
+    "label": "Assists",
+    "value": 75
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 75
+   },
+   {
+    "label": "Games",
+    "value": 85
+   },
+   {
+    "label": "Caps",
+    "value": 74
+   },
+   {
+    "label": "Market value",
+    "value": 96
+   }
+  ],
+  "card_id": "655488:base:2024",
+  "card_series": "Base",
+  "display_name": "Gabriel Martinelli",
+  "inputs": {
+   "appearances": 33.0,
+   "assists": 4.0,
+   "caps": 27.0,
+   "ga90": 0.47,
+   "goals": 8.0,
+   "value": 85000000.0
+  },
+  "overall_rating": 77,
+  "player_id": 655488,
+  "position": "W",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 655488",
+  "team_at_edition": 11
+ },
+ {
+  "artwork_key": "cb-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 85
+   },
+   {
+    "label": "Minutes",
+    "value": 80
+   },
+   {
+    "label": "Minutes/game",
+    "value": 55
+   },
+   {
+    "label": "Goals",
+    "value": 90
+   },
+   {
+    "label": "Caps",
+    "value": 89
+   },
+   {
+    "label": "Market value",
+    "value": 94
+   }
+  ],
+  "card_id": "659813:base:2024",
+  "card_series": "Base",
+  "display_name": "Piero Hincapi\u00e9",
+  "inputs": {
+   "appearances": 32.0,
+   "caps": 56.0,
+   "goals": 2.0,
+   "minutes": 2670.0,
+   "mpg": 83.44,
+   "value": 50000000.0
+  },
+  "overall_rating": 76,
+  "player_id": 659813,
+  "position": "CB",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 659813",
+  "team_at_edition": 15
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 37
+   },
+   {
+    "label": "Assists",
+    "value": 37
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 34
+   },
+   {
+    "label": "Games",
+    "value": 14
+   },
+   {
+    "label": "Caps",
+    "value": 73
+   },
+   {
+    "label": "Market value",
+    "value": 78
+   }
+  ],
+  "card_id": "661207:base:2023",
+  "card_series": "Base",
+  "display_name": "Oscar Bobb",
+  "inputs": {
+   "appearances": 14.0,
+   "assists": 1.0,
+   "caps": 25.0,
+   "ga90": 0.2,
+   "goals": 1.0,
+   "value": 30000000.0
+  },
+  "overall_rating": 60,
+  "player_id": 661207,
+  "position": "W",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2023,
+  "source_reference": "transfermarkt-datasets 2023/24 league stats of 661207",
+  "team_at_edition": 281
+ },
+ {
+  "artwork_key": "st-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 89
+   },
+   {
+    "label": "Goals/90",
+    "value": 84
+   },
+   {
+    "label": "Assists",
+    "value": 44
+   },
+   {
+    "label": "Games",
+    "value": 98
+   },
+   {
+    "label": "Caps",
+    "value": 80
+   },
+   {
+    "label": "Market value",
+    "value": 62
+   }
+  ],
+  "card_id": "67063:base:2025",
+  "card_series": "Base",
+  "display_name": "Danny Welbeck",
+  "inputs": {
+   "appearances": 37.0,
+   "assists": 1.0,
+   "caps": 42.0,
+   "g90": 0.52,
+   "goals": 13.0,
+   "value": 18000000.0
+  },
+  "overall_rating": 82,
+  "player_id": 67063,
+  "position": "ST",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 67063",
+  "team_at_edition": 1237
+ },
+ {
+  "artwork_key": "cm-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 64
+   },
+   {
+    "label": "Minutes",
+    "value": 57
+   },
+   {
+    "label": "Assists",
+    "value": 97
+   },
+   {
+    "label": "Goals",
+    "value": 82
+   },
+   {
+    "label": "Caps",
+    "value": 77
+   },
+   {
+    "label": "Market value",
+    "value": 99
+   }
+  ],
+  "card_id": "670681:base:2024",
+  "card_series": "Base",
+  "display_name": "Jo\u00e3o Neves",
+  "inputs": {
+   "appearances": 29.0,
+   "assists": 8.0,
+   "caps": 27.0,
+   "goals": 3.0,
+   "minutes": 1851.0,
+   "value": 140000000.0
+  },
+  "overall_rating": 72,
+  "player_id": 670681,
+  "position": "CM",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 670681",
+  "team_at_edition": 583
  },
  {
   "artwork_key": "am-legend",
@@ -14369,7 +19621,7 @@
    "goals": 150.0,
    "value": 180000000.0
   },
-  "overall_rating": 96,
+  "overall_rating": 97,
   "player_id": 68290,
   "position": "AM",
   "rarity": "Iconic",
@@ -14377,6 +19629,55 @@
   "rating_source": "custom",
   "season_year": null,
   "source_reference": "transfermarkt-datasets career league stats of 68290",
+  "team_at_edition": 131
+ },
+ {
+  "artwork_key": "cm-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 99
+   },
+   {
+    "label": "Minutes",
+    "value": 93
+   },
+   {
+    "label": "Assists",
+    "value": 91
+   },
+   {
+    "label": "Goals",
+    "value": 88
+   },
+   {
+    "label": "Caps",
+    "value": 84
+   },
+   {
+    "label": "Market value",
+    "value": 99
+   }
+  ],
+  "card_id": "683840:base:2024",
+  "card_series": "Base",
+  "display_name": "Pedri",
+  "inputs": {
+   "appearances": 37.0,
+   "assists": 5.0,
+   "caps": 47.0,
+   "goals": 4.0,
+   "minutes": 2895.0,
+   "value": 150000000.0
+  },
+  "overall_rating": 80,
+  "player_id": 683840,
+  "position": "CM",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 683840",
   "team_at_edition": 131
  },
  {
@@ -14418,7 +19719,7 @@
    "goals": 3.0,
    "value": 25000000.0
   },
-  "overall_rating": 76,
+  "overall_rating": 71,
   "player_id": 69015,
   "position": "W",
   "rarity": "Common",
@@ -14427,6 +19728,55 @@
   "season_year": 2017,
   "source_reference": "transfermarkt-datasets 2017/18 league stats of 69015",
   "team_at_edition": 16
+ },
+ {
+  "artwork_key": "fb-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 89
+   },
+   {
+    "label": "Minutes",
+    "value": 85
+   },
+   {
+    "label": "Assists",
+    "value": 90
+   },
+   {
+    "label": "Goals",
+    "value": 98
+   },
+   {
+    "label": "Caps",
+    "value": 66
+   },
+   {
+    "label": "Market value",
+    "value": 94
+   }
+  ],
+  "card_id": "691892:base:2025",
+  "card_series": "Base",
+  "display_name": "Nathaniel Brown",
+  "inputs": {
+   "appearances": 33.0,
+   "assists": 4.0,
+   "caps": 8.0,
+   "goals": 4.0,
+   "minutes": 2658.0,
+   "value": 40000000.0
+  },
+  "overall_rating": 80,
+  "player_id": 691892,
+  "position": "FB",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 691892",
+  "team_at_edition": 24
  },
  {
   "artwork_key": "am-base",
@@ -14516,7 +19866,7 @@
    "minutes": 22572.0,
    "value": 70000000.0
   },
-  "overall_rating": 94,
+  "overall_rating": 93,
   "player_id": 69751,
   "position": "FB",
   "rarity": "Elite",
@@ -14525,6 +19875,153 @@
   "season_year": null,
   "source_reference": "transfermarkt-datasets career league stats of 69751",
   "team_at_edition": 131
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 98
+   },
+   {
+    "label": "Assists",
+    "value": 98
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 99
+   },
+   {
+    "label": "Games",
+    "value": 89
+   },
+   {
+    "label": "Caps",
+    "value": 74
+   },
+   {
+    "label": "Market value",
+    "value": 94
+   }
+  ],
+  "card_id": "708265:base:2024",
+  "card_series": "Base",
+  "display_name": "Bradley Barcola",
+  "inputs": {
+   "appearances": 34.0,
+   "assists": 11.0,
+   "caps": 26.0,
+   "ga90": 1.03,
+   "goals": 14.0,
+   "value": 70000000.0
+  },
+  "overall_rating": 80,
+  "player_id": 708265,
+  "position": "W",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 708265",
+  "team_at_edition": 583
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 78
+   },
+   {
+    "label": "Assists",
+    "value": 83
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 73
+   },
+   {
+    "label": "Games",
+    "value": 66
+   },
+   {
+    "label": "Caps",
+    "value": 80
+   },
+   {
+    "label": "Market value",
+    "value": 94
+   }
+  ],
+  "card_id": "709187:base:2024",
+  "card_series": "Base",
+  "display_name": "Nico Williams",
+  "inputs": {
+   "appearances": 29.0,
+   "assists": 5.0,
+   "caps": 34.0,
+   "ga90": 0.45,
+   "goals": 5.0,
+   "value": 70000000.0
+  },
+  "overall_rating": 74,
+  "player_id": 709187,
+  "position": "W",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 709187",
+  "team_at_edition": 621
+ },
+ {
+  "artwork_key": "st-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 92
+   },
+   {
+    "label": "Goals/90",
+    "value": 84
+   },
+   {
+    "label": "Assists",
+    "value": 97
+   },
+   {
+    "label": "Games",
+    "value": 83
+   },
+   {
+    "label": "Caps",
+    "value": 61
+   },
+   {
+    "label": "Market value",
+    "value": 97
+   }
+  ],
+  "card_id": "709726:base:2024",
+  "card_series": "Base",
+  "display_name": "Hugo Ekitik\u00e9",
+  "inputs": {
+   "appearances": 33.0,
+   "assists": 8.0,
+   "caps": 8.0,
+   "g90": 0.52,
+   "goals": 15.0,
+   "value": 90000000.0
+  },
+  "overall_rating": 76,
+  "player_id": 709726,
+  "position": "ST",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 709726",
+  "team_at_edition": 24
  },
  {
   "artwork_key": "st-base",
@@ -14565,15 +20062,64 @@
    "goals": 13.0,
    "value": 45000000.0
   },
-  "overall_rating": 88,
+  "overall_rating": 80,
   "player_id": 73794,
   "position": "ST",
-  "rarity": "Rare",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2023,
   "source_reference": "transfermarkt-datasets 2023/24 league stats of 73794",
   "team_at_edition": 416
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 72
+   },
+   {
+    "label": "Assists",
+    "value": 88
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 70
+   },
+   {
+    "label": "Games",
+    "value": 76
+   },
+   {
+    "label": "Caps",
+    "value": 66
+   },
+   {
+    "label": "Market value",
+    "value": 86
+   }
+  ],
+  "card_id": "742201:base:2025",
+  "card_series": "Base",
+  "display_name": "Giuliano Simeone",
+  "inputs": {
+   "appearances": 31.0,
+   "assists": 6.0,
+   "caps": 14.0,
+   "ga90": 0.43,
+   "goals": 4.0,
+   "value": 40000000.0
+  },
+  "overall_rating": 68,
+  "player_id": 742201,
+  "position": "W",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 742201",
+  "team_at_edition": 13
  },
  {
   "artwork_key": "cm-base",
@@ -14614,7 +20160,7 @@
    "minutes": 2220.0,
    "value": 70000000.0
   },
-  "overall_rating": 90,
+  "overall_rating": 87,
   "player_id": 74229,
   "position": "CM",
   "rarity": "Rare",
@@ -14663,10 +20209,10 @@
    "goals": 4.0,
    "value": 40000000.0
   },
-  "overall_rating": 84,
+  "overall_rating": 78,
   "player_id": 74230,
   "position": "AM",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2023,
@@ -14712,10 +20258,10 @@
    "minutes": 2670.0,
    "value": 40000000.0
   },
-  "overall_rating": 89,
+  "overall_rating": 85,
   "player_id": 74683,
   "position": "DM",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2025,
@@ -14761,7 +20307,7 @@
    "goals": 3.0,
    "value": 55000000.0
   },
-  "overall_rating": 80,
+  "overall_rating": 78,
   "player_id": 74842,
   "position": "AM",
   "rarity": "Common",
@@ -14816,6 +20362,55 @@
   "team_at_edition": 131
  },
  {
+  "artwork_key": "st-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 80
+   },
+   {
+    "label": "Goals/90",
+    "value": 69
+   },
+   {
+    "label": "Assists",
+    "value": 88
+   },
+   {
+    "label": "Games",
+    "value": 69
+   },
+   {
+    "label": "Caps",
+    "value": 78
+   },
+   {
+    "label": "Market value",
+    "value": 89
+   }
+  ],
+  "card_id": "776890:base:2024",
+  "card_series": "Base",
+  "display_name": "Nicolas Jackson",
+  "inputs": {
+   "appearances": 30.0,
+   "assists": 5.0,
+   "caps": 37.0,
+   "g90": 0.4,
+   "goals": 10.0,
+   "value": 55000000.0
+  },
+  "overall_rating": 73,
+  "player_id": 776890,
+  "position": "ST",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 776890",
+  "team_at_edition": 631
+ },
+ {
   "artwork_key": "gk-peak",
   "attributes": [
    {
@@ -14849,7 +20444,7 @@
    "mpg": 90.0,
    "value": 20000000.0
   },
-  "overall_rating": 86,
+  "overall_rating": 84,
   "player_id": 79422,
   "position": "GK",
   "rarity": "Uncommon",
@@ -14860,7 +20455,7 @@
   "team_at_edition": 418
  },
  {
-  "artwork_key": "fb-legend",
+  "artwork_key": "fb-peak",
   "attributes": [
    {
     "label": "Games",
@@ -14888,7 +20483,7 @@
    }
   ],
   "card_id": "79960:legend:career",
-  "card_series": "Legend",
+  "card_series": "Peak Season",
   "display_name": "Alex Sandro",
   "inputs": {
    "appearances": 230.0,
@@ -14898,10 +20493,10 @@
    "minutes": 16830.0,
    "value": 50000000.0
   },
-  "overall_rating": 92,
+  "overall_rating": 88,
   "player_id": 79960,
   "position": "FB",
-  "rarity": "Elite",
+  "rarity": "Rare",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": null,
@@ -14947,7 +20542,7 @@
    "goals": 72.0,
    "value": 150000000.0
   },
-  "overall_rating": 95,
+  "overall_rating": 94,
   "player_id": 80444,
   "position": "AM",
   "rarity": "Elite",
@@ -15192,7 +20787,7 @@
    "goals": 9.0,
    "value": 90000000.0
   },
-  "overall_rating": 89,
+  "overall_rating": 87,
   "player_id": 85288,
   "position": "AM",
   "rarity": "Rare",
@@ -15201,6 +20796,55 @@
   "season_year": 2024,
   "source_reference": "transfermarkt-datasets 2024/25 league stats of 85288",
   "team_at_edition": 150
+ },
+ {
+  "artwork_key": "am-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 67
+   },
+   {
+    "label": "Assists",
+    "value": 94
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 83
+   },
+   {
+    "label": "Games",
+    "value": 86
+   },
+   {
+    "label": "Caps",
+    "value": 73
+   },
+   {
+    "label": "Market value",
+    "value": 94
+   }
+  ],
+  "card_id": "861410:base:2025",
+  "card_series": "Base",
+  "display_name": "Arda G\u00fcler",
+  "inputs": {
+   "appearances": 33.0,
+   "assists": 9.0,
+   "caps": 33.0,
+   "ga90": 0.58,
+   "goals": 4.0,
+   "value": 90000000.0
+  },
+  "overall_rating": 72,
+  "player_id": 861410,
+  "position": "AM",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 861410",
+  "team_at_edition": 418
  },
  {
   "artwork_key": "cb-base",
@@ -15241,10 +20885,10 @@
    "mpg": 79.0,
    "value": 50000000.0
   },
-  "overall_rating": 87,
+  "overall_rating": 86,
   "player_id": 86202,
   "position": "CB",
-  "rarity": "Rare",
+  "rarity": "Uncommon",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2024,
@@ -15290,15 +20934,113 @@
    "minutes": 1546.0,
    "value": 28000000.0
   },
-  "overall_rating": 82,
+  "overall_rating": 80,
   "player_id": 86784,
   "position": "FB",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2025,
   "source_reference": "transfermarkt-datasets 2025/26 league stats of 86784",
   "team_at_edition": 150
+ },
+ {
+  "artwork_key": "am-peak",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 90
+   },
+   {
+    "label": "Assists",
+    "value": 88
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 67
+   },
+   {
+    "label": "Games",
+    "value": 96
+   },
+   {
+    "label": "Caps",
+    "value": 98
+   },
+   {
+    "label": "Market value",
+    "value": 67
+   }
+  ],
+  "card_id": "86792:peak:2017",
+  "card_series": "Peak Season",
+  "display_name": "Xherdan Shaqiri",
+  "inputs": {
+   "appearances": 36.0,
+   "assists": 7.0,
+   "caps": 125.0,
+   "ga90": 0.44,
+   "goals": 8.0,
+   "value": 25000000.0
+  },
+  "overall_rating": 84,
+  "player_id": 86792,
+  "position": "AM",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2017,
+  "source_reference": "transfermarkt-datasets 2017/18 league stats of 86792",
+  "team_at_edition": 512
+ },
+ {
+  "artwork_key": "cm-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 96
+   },
+   {
+    "label": "Minutes",
+    "value": 94
+   },
+   {
+    "label": "Assists",
+    "value": 86
+   },
+   {
+    "label": "Goals",
+    "value": 71
+   },
+   {
+    "label": "Caps",
+    "value": 75
+   },
+   {
+    "label": "Market value",
+    "value": 92
+   }
+  ],
+  "card_id": "880245:base:2024",
+  "card_series": "Base",
+  "display_name": "Mateus Fernandes",
+  "inputs": {
+   "appearances": 36.0,
+   "assists": 4.0,
+   "caps": 21.0,
+   "goals": 2.0,
+   "minutes": 2922.0,
+   "value": 50000000.0
+  },
+  "overall_rating": 71,
+  "player_id": 880245,
+  "position": "CM",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 880245",
+  "team_at_edition": 180
  },
  {
   "artwork_key": "am-base",
@@ -15550,6 +21292,55 @@
   "attributes": [
    {
     "label": "Goals",
+    "value": 84
+   },
+   {
+    "label": "Assists",
+    "value": 94
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 94
+   },
+   {
+    "label": "Games",
+    "value": 76
+   },
+   {
+    "label": "Caps",
+    "value": 65
+   },
+   {
+    "label": "Market value",
+    "value": 98
+   }
+  ],
+  "card_id": "914562:base:2024",
+  "card_series": "Base",
+  "display_name": "D\u00e9sir\u00e9 Dou\u00e9",
+  "inputs": {
+   "appearances": 31.0,
+   "assists": 8.0,
+   "caps": 13.0,
+   "ga90": 0.73,
+   "goals": 6.0,
+   "value": 120000000.0
+  },
+  "overall_rating": 75,
+  "player_id": 914562,
+  "position": "W",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 914562",
+  "team_at_edition": 583
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
     "value": 99
    },
    {
@@ -15633,7 +21424,7 @@
    "goals": 14.0,
    "value": 90000000.0
   },
-  "overall_rating": 97,
+  "overall_rating": 96,
   "player_id": 91845,
   "position": "W",
   "rarity": "Iconic",
@@ -15682,10 +21473,10 @@
    "minutes": 2796.0,
    "value": 27000000.0
   },
-  "overall_rating": 83,
+  "overall_rating": 75,
   "player_id": 91849,
   "position": "CM",
-  "rarity": "Uncommon",
+  "rarity": "Common",
   "rating_formula_version": "v1",
   "rating_source": "custom",
   "season_year": 2017,
@@ -15731,7 +21522,7 @@
    "goals": 0.0,
    "value": 32000000.0
   },
-  "overall_rating": 77,
+  "overall_rating": 74,
   "player_id": 91970,
   "position": "W",
   "rarity": "Common",
@@ -15780,7 +21571,7 @@
    "mpg": 86.92,
    "value": 75000000.0
   },
-  "overall_rating": 95,
+  "overall_rating": 92,
   "player_id": 93128,
   "position": "CB",
   "rarity": "Elite",
@@ -15829,7 +21620,7 @@
    "goals": 19.0,
    "value": 70000000.0
   },
-  "overall_rating": 89,
+  "overall_rating": 87,
   "player_id": 93720,
   "position": "ST",
   "rarity": "Rare",
@@ -15838,6 +21629,55 @@
   "season_year": 2023,
   "source_reference": "transfermarkt-datasets 2023/24 league stats of 93720",
   "team_at_edition": 1041
+ },
+ {
+  "artwork_key": "w-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 93
+   },
+   {
+    "label": "Assists",
+    "value": 99
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 94
+   },
+   {
+    "label": "Games",
+    "value": 92
+   },
+   {
+    "label": "Caps",
+    "value": 78
+   },
+   {
+    "label": "Market value",
+    "value": 99
+   }
+  ],
+  "card_id": "937958:base:2024",
+  "card_series": "Base",
+  "display_name": "Lamine Yamal",
+  "inputs": {
+   "appearances": 35.0,
+   "assists": 15.0,
+   "caps": 31.0,
+   "ga90": 0.75,
+   "goals": 9.0,
+   "value": 200000000.0
+  },
+  "overall_rating": 82,
+  "player_id": 937958,
+  "position": "W",
+  "rarity": "Uncommon",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2024,
+  "source_reference": "transfermarkt-datasets 2024/25 league stats of 937958",
+  "team_at_edition": 131
  },
  {
   "artwork_key": "cb-base",
@@ -15878,7 +21718,7 @@
    "mpg": 83.04,
    "value": 20000000.0
   },
-  "overall_rating": 78,
+  "overall_rating": 77,
   "player_id": 94005,
   "position": "CB",
   "rarity": "Common",
@@ -15887,6 +21727,55 @@
   "season_year": 2024,
   "source_reference": "transfermarkt-datasets 2024/25 league stats of 94005",
   "team_at_edition": 800
+ },
+ {
+  "artwork_key": "am-base",
+  "attributes": [
+   {
+    "label": "Goals",
+    "value": 98
+   },
+   {
+    "label": "Assists",
+    "value": 88
+   },
+   {
+    "label": "Goals+assists/90",
+    "value": 85
+   },
+   {
+    "label": "Games",
+    "value": 94
+   },
+   {
+    "label": "Caps",
+    "value": 59
+   },
+   {
+    "label": "Market value",
+    "value": 91
+   }
+  ],
+  "card_id": "948294:base:2025",
+  "card_series": "Base",
+  "display_name": "Nico Paz",
+  "inputs": {
+   "appearances": 35.0,
+   "assists": 7.0,
+   "caps": 11.0,
+   "ga90": 0.59,
+   "goals": 12.0,
+   "value": 80000000.0
+  },
+  "overall_rating": 73,
+  "player_id": 948294,
+  "position": "AM",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 948294",
+  "team_at_edition": 1047
  },
  {
   "artwork_key": "fb-base",
@@ -15976,7 +21865,7 @@
    "minutes": 1309.0,
    "value": 35000000.0
   },
-  "overall_rating": 83,
+  "overall_rating": 82,
   "player_id": 95810,
   "position": "FB",
   "rarity": "Uncommon",
@@ -15985,6 +21874,55 @@
   "season_year": 2024,
   "source_reference": "transfermarkt-datasets 2024/25 league stats of 95810",
   "team_at_edition": 762
+ },
+ {
+  "artwork_key": "cb-base",
+  "attributes": [
+   {
+    "label": "Games",
+    "value": 81
+   },
+   {
+    "label": "Minutes",
+    "value": 82
+   },
+   {
+    "label": "Minutes/game",
+    "value": 78
+   },
+   {
+    "label": "Goals",
+    "value": 76
+   },
+   {
+    "label": "Caps",
+    "value": 73
+   },
+   {
+    "label": "Market value",
+    "value": 99
+   }
+  ],
+  "card_id": "962110:base:2025",
+  "card_series": "Base",
+  "display_name": "Pau Cubars\u00ed",
+  "inputs": {
+   "appearances": 31.0,
+   "caps": 18.0,
+   "goals": 1.0,
+   "minutes": 2706.0,
+   "mpg": 87.29,
+   "value": 80000000.0
+  },
+  "overall_rating": 75,
+  "player_id": 962110,
+  "position": "CB",
+  "rarity": "Common",
+  "rating_formula_version": "v1",
+  "rating_source": "custom",
+  "season_year": 2025,
+  "source_reference": "transfermarkt-datasets 2025/26 league stats of 962110",
+  "team_at_edition": 131
  },
  {
   "artwork_key": "st-base",

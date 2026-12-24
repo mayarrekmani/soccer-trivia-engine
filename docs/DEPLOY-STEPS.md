@@ -82,8 +82,9 @@ You need: this project on your computer, set up with `npm run setup` (Docker, No
     | `CLIENT_IP_HEADER` | `CF-Connecting-IP` |
     | `PROXY_SECRET` | The secret from step 10 |
     | `PYTHON_VERSION` | `3.14.0` |
+    | `WIKIMEDIA_CONTACT` | `https://github.com/mayarrekmani/soccer-trivia-engine` (without it no photo loads) |
 
-    `FEATURES` is not needed: everything is on. `WIKIMEDIA_CONTACT` is section F.
+    `FEATURES` is not needed: everything is on.
 13. Press **Create Web Service** and wait for **Live**. Copy the service address (like `https://soccer-trivia-api.onrender.com`). Open `<that address>/health`: it must say `ok`.
 
 ## C. The website (Vercel)
@@ -106,7 +107,7 @@ You need: this project on your computer, set up with `npm run setup` (Docker, No
 19. Open the website. The first load can take up to a minute, because the free server sleeps.
 
 - [ ] **Home** lists eight modes and says **Open your first pack!**. The footer shows a data date.
-- [ ] **Who's That Player:** says photo rounds are not open yet (until section F).
+- [ ] **Who's That Player:** on **Easy** shows a photo with a credit line and four names.
 - [ ] **Career Detective:** start a round, press **Next clue**, give up, see the player.
 - [ ] **Grid:** fill one square, then **Give up**.
 - [ ] **Connections:** pick a choice, see **The connection**.
@@ -140,15 +141,15 @@ You need: this project on your computer, set up with `npm run setup` (Docker, No
 - **Forgotten passwords:** there is no reset, because no email is stored.
 - **Updating the data later:** steps 4, 6 and 7. Cards players own stay theirs.
 
-## F. Turn on player photos and pageview fame (needs your contact details)
+## F. Refresh player photos and pageview fame
 
-Wikimedia refuses requests without contact details. Nothing has been sent in your name: choose what to send (an email address or a web page you are happy to share). Do this on your computer against the **local** database first. It can be done before or after going live.
+The photo links and fame scores are already in the repository, so a new deployment gets them in step 6 and can skip this section. Use it to refresh them. Wikimedia wants a contact in every request; the repository address is enough. Do this on your computer against the **local** database first.
 
 20. In PowerShell in the project folder (Docker running, data loaded with `npm run ingest`):
 
     ```powershell
     cd backend
-    $env:WIKIMEDIA_CONTACT = "<your URL or e-mail>"
+    $env:WIKIMEDIA_CONTACT = "https://github.com/mayarrekmani/soccer-trivia-engine"
     .\.venv\Scripts\python.exe -m photos
     .\.venv\Scripts\python.exe -m fame
     .\.venv\Scripts\python.exe -m ingest --offline

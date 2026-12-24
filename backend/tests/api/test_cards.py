@@ -113,7 +113,7 @@ def test_R454_easy_players_all_have_cards_and_hard_are_never_top(db_engine: Engi
     assert {c["player_id"] for c in cards} >= {p for p, v in tiers.items() if v == "easy"}
     # the committed catalogue was validated when written; its rarity rule holds on its own
     real = json.loads(CARDS.read_text(encoding="utf-8"))
-    assert 300 <= len(real) <= 400 and all(Counter(c["card_id"] for c in real).values())
+    assert 300 <= len(real) <= 500 and all(Counter(c["card_id"] for c in real).values())
     assert len({c["card_id"] for c in real}) == len(real)
 
 

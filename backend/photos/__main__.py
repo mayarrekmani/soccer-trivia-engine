@@ -15,6 +15,7 @@ from sqlalchemy.orm import Session
 
 from app.db.models import Player
 from app.db.session import engine
+from app.soccer.photo import HOSTS
 from fame import wiki
 
 from .licenses import is_free
@@ -37,7 +38,7 @@ def record(info: dict[str, Any]) -> dict[str, str] | None:
     lic = plain(meta.get("LicenseShortName", {}).get("value", ""))
     author = plain(meta.get("Artist", {}).get("value", ""))
     url = info.get("thumburl", "")
-    if not is_free(lic) or not url.startswith("https://upload.wikimedia.org/"):
+    if not is_free(lic) or not url.startswith(HOSTS):
         return None
     if not author:
         if not lic.lower().startswith(("cc0", "public domain", "pd")):

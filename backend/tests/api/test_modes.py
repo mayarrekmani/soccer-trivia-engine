@@ -230,6 +230,7 @@ def test_R420_photo_needs_a_contact_and_wikimedia(
     monkeypatch.setattr(settings, "wikimedia_contact", "")
     assert client.get(identify_round(client)["headshot_url"]).status_code == 404
     assert calls == []
+    assert photo.fetch("https://thumb.wikimedia.org/a/500px-a.png", "c") is not None
 
 
 def test_R421_R425_detective_clues_and_points(

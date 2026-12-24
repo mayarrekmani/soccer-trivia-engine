@@ -4,7 +4,8 @@ import httpx
 
 MAX_BYTES = 5_000_000
 TYPES = ("image/jpeg", "image/png", "image/webp")
-HOST = "https://upload.wikimedia.org/"
+# originals come from upload, resized copies from thumb
+HOSTS = ("https://upload.wikimedia.org/", "https://thumb.wikimedia.org/")
 
 
 def _jpeg(data: bytes) -> bytes:
@@ -60,7 +61,7 @@ def strip_metadata(data: bytes, kind: str) -> bytes | None:
 
 def fetch(url: str, contact: str) -> tuple[bytes, str] | None:
     """(bytes, content type), or None. No redirects, a size cap, images only, nothing stored."""
-    if not contact or not url.startswith(HOST):
+    if not contact or not url.startswith(HOSTS):
         return None
     agent = f"SoccerTriviaData/1.0 ({contact})"
     try:
